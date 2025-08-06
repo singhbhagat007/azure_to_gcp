@@ -1,0 +1,506 @@
+[
+  {
+    "resourceType": "CareTeam",
+    "id": "b213efea-4357-4632-897c-0ba88ca6281f",
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "LA27976-2",
+            "display": "Encounter-focused care team"
+          }
+        ]
+      }
+    ],
+    "name": "Banate",
+    "subject": {
+      "reference": "Patient/ebf51d00-7d5b-4caa-b61b-32e544bd4515",
+      "display": "Ricardo Banate"
+    },
+    "participant": [
+      {
+        "role": [
+          {
+            "text": "care-team"
+          }
+        ],
+        "member": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "display": "Lydia Valenzuela"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-17T10:48:08.081+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "CareTeam",
+    "id": "a3f799bd-fafd-4f55-9d92-a98166038a7a",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2020-10-13T03:00:04.544+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "LA27976-2",
+            "display": "Encounter-focused care team"
+          }
+        ]
+      }
+    ],
+    "name": "Mark",
+    "subject": {
+      "reference": "Patient/75b13890-4f6e-45c9-bb01-2c1f3c96c14e",
+      "display": "Roberts Mark"
+    },
+    "participant": [
+      {
+        "role": [
+          {
+            "text": "care-team"
+          }
+        ],
+        "member": {
+          "reference": "Practitioner/63931e9f-0e41-4d39-b3cd-f3d9e40fd346",
+          "display": "Maria Carrillo"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "CareTeam",
+    "id": "c96901c3-9b3f-4167-8d45-75a4b43b6d93",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-02T14:25:27.387+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "LA27976-2",
+            "display": "Encounter-focused care team"
+          }
+        ]
+      }
+    ],
+    "name": "Testt",
+    "subject": {
+      "reference": "Patient/3b398e7f-22a0-4404-ad06-a6546153b8a9",
+      "display": "Akoss Testt"
+    },
+    "participant": [
+      {
+        "role": [
+          {
+            "text": "Patient Care Navigator"
+          }
+        ],
+        "member": {
+          "reference": "Practitioner/7cbbcd80-30eb-4cd8-95ff-6b3b75728e1d",
+          "display": "Sue Ellen Valle"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "CareTeam",
+    "id": "e59b63ed-4dda-4869-9277-8986cc654d8d",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-02T21:38:09.597+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "LA27976-2",
+            "display": "Encounter-focused care team"
+          }
+        ]
+      }
+    ],
+    "name": "Elizabeth",
+    "subject": {
+      "reference": "Patient/88258c98-05dd-4c5b-8768-eacdf84c4541",
+      "display": "Holliday Elizabeth"
+    },
+    "participant": [
+      {
+        "role": [
+          {
+            "text": "Patient Care Navigator"
+          }
+        ],
+        "member": {
+          "reference": "Practitioner/8daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+          "display": "Kami Stein"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "CareTeam",
+    "id": "a45d9b83-fec1-4a76-b149-cfeeacdb8a0a",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-07T23:54:34.72+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "LA27976-2",
+            "display": "Encounter-focused care team"
+          }
+        ]
+      }
+    ],
+    "name": "Bamber",
+    "subject": {
+      "reference": "Patient/7c3e173c-8b6d-4831-8043-8cf22f6ebb24",
+      "type": "Patient",
+      "display": "Margaret M Bamber"
+    },
+    "participant": [
+      {
+        "role": [
+          {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "LA27976-2",
+                "display": "Patient Care Navigator"
+              }
+            ],
+            "text": "care-team"
+          }
+        ],
+        "member": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "type": "Practitioner",
+          "display": "Dewanzer Dawson"
+        }
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "value": "undefined",
+        "use": "mobile"
+      }
+    ]
+  },
+  {
+    "resourceType": "CareTeam",
+    "id": "5d6b424f-3ed7-4696-aa38-7a44f84759fc",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-07T23:59:35.002+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "LA27976-2",
+            "display": "Encounter-focused care team"
+          }
+        ]
+      }
+    ],
+    "name": "Bamber",
+    "subject": {
+      "reference": "Patient/7c3e173c-8b6d-4831-8043-8cf22f6ebb24",
+      "type": "Patient",
+      "display": "Margaret M Bamber"
+    },
+    "participant": [
+      {
+        "role": [
+          {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "LA27976-2",
+                "display": "Orthopedic Surgeon"
+              }
+            ],
+            "text": "care-team"
+          }
+        ],
+        "member": {
+          "reference": "Practitioner/3276f6a2-f94e-44d9-b387-c846b887da18",
+          "type": "Practitioner",
+          "display": "Heather Cole"
+        }
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "value": "undefined",
+        "use": "mobile"
+      }
+    ]
+  },
+  {
+    "resourceType": "CareTeam",
+    "id": "64369d11-9e63-4cbe-b74b-098c21a41774",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-09T19:11:34.255+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "LA27976-2",
+            "display": "Encounter-focused care team"
+          }
+        ]
+      }
+    ],
+    "name": "Mcmahon",
+    "subject": {
+      "reference": "Patient/e3a6a8e9-3173-4ee4-8725-8894c9971d9e",
+      "type": "Patient",
+      "display": "Elva Mcmahon"
+    },
+    "participant": [
+      {
+        "role": [
+          {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "LA27976-2",
+                "display": "Patient Care Navigator"
+              }
+            ],
+            "text": "care-team"
+          }
+        ],
+        "member": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "type": "Practitioner",
+          "display": "Dewanzer Dawson"
+        }
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "value": "undefined",
+        "use": "mobile"
+      }
+    ]
+  },
+  {
+    "resourceType": "CareTeam",
+    "id": "12fe19d6-23e8-4271-83a1-69d825fd1ec1",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-09T19:11:50.016+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "LA27976-2",
+            "display": "Encounter-focused care team"
+          }
+        ]
+      }
+    ],
+    "name": "Elva",
+    "subject": {
+      "reference": "Patient/e3a6a8e9-3173-4ee4-8725-8894c9971d9e",
+      "type": "Patient",
+      "display": "Mcmahon Elva"
+    },
+    "participant": [
+      {
+        "role": [
+          {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "LA27976-2"
+              }
+            ],
+            "text": "care-team"
+          }
+        ],
+        "member": {
+          "reference": "Practitioner/e0edc51a-c350-40c5-937a-0d8dcbc6e311",
+          "type": "Practitioner",
+          "display": "Matthew Duke"
+        }
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "value": "undefined",
+        "use": "mobile"
+      }
+    ]
+  },
+  {
+    "resourceType": "CareTeam",
+    "id": "6f399789-eb8b-42e7-92b0-9f41787273c5",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-09T19:12:04.091+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "LA27976-2",
+            "display": "Encounter-focused care team"
+          }
+        ]
+      }
+    ],
+    "name": "Mcmahon",
+    "subject": {
+      "reference": "Patient/e3a6a8e9-3173-4ee4-8725-8894c9971d9e",
+      "type": "Patient",
+      "display": "Elva Mcmahon"
+    },
+    "participant": [
+      {
+        "role": [
+          {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "LA27976-2",
+                "display": "Orthopedic Surgeon"
+              }
+            ],
+            "text": "care-team"
+          }
+        ],
+        "member": {
+          "reference": "Practitioner/3276f6a2-f94e-44d9-b387-c846b887da18",
+          "type": "Practitioner",
+          "display": "Heather Cole"
+        }
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "value": "undefined",
+        "use": "mobile"
+      }
+    ]
+  },
+  {
+    "resourceType": "CareTeam",
+    "id": "cddda802-7ca1-44ac-9fbe-8209cca287ec",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-12T18:50:40.923+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "LA27976-2",
+            "display": "Encounter-focused care team"
+          }
+        ]
+      }
+    ],
+    "name": "Edward",
+    "subject": {
+      "reference": "Patient/1a6bf3cd-1149-42e5-af9b-0a552f0ea9da",
+      "type": "Patient",
+      "display": "Culley Edward"
+    },
+    "participant": [
+      {
+        "role": [
+          {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "LA27976-2"
+              }
+            ],
+            "text": "care-team"
+          }
+        ],
+        "member": {
+          "reference": "Practitioner/5ecfee47-f2b1-43a9-af49-27c6eca405ee",
+          "type": "Practitioner",
+          "display": "Jeffrey Carls"
+        }
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "value": "undefined",
+        "use": "mobile"
+      }
+    ]
+  }
+]

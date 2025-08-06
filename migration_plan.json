@@ -1,0 +1,827 @@
+{
+  "migration_plan": {
+    "generated_date": "2025-08-05T18:34:49.921740",
+    "phase": "2 - Migration Strategy & Planning",
+    "recommended_approach": "Hybrid Approach",
+    "approach_scores": {
+      "System-Wide Bulk Export": 70,
+      "Patient-Centric Migration": 65,
+      "Resource-Type Segmented": 50,
+      "Hybrid Approach": 75
+    },
+    "total_resources": 5846617,
+    "total_resource_types": 32,
+    "estimated_total_duration_hours": 4379.37116,
+    "migration_groups": [
+      {
+        "group_name": "Foundation Data",
+        "priority": 1,
+        "dependencies": [],
+        "resources": [
+          {
+            "resource_type": "Organization",
+            "count": 1443,
+            "estimated_batches": 29,
+            "estimated_hours": 2.886
+          },
+          {
+            "resource_type": "Location",
+            "count": 2354,
+            "estimated_batches": 48,
+            "estimated_hours": 4.708
+          },
+          {
+            "resource_type": "Practitioner",
+            "count": 6813,
+            "estimated_batches": 137,
+            "estimated_hours": 13.626
+          },
+          {
+            "resource_type": "PractitionerRole",
+            "count": 4806,
+            "estimated_batches": 97,
+            "estimated_hours": 9.612000000000002
+          }
+        ],
+        "total_resources": 15416,
+        "estimated_duration": "2-4 hours",
+        "parallel_processing": false,
+        "batch_size": 50
+      },
+      {
+        "group_name": "Terminology & Reference Data",
+        "priority": 1,
+        "dependencies": [],
+        "resources": [
+          {
+            "resource_type": "ValueSet",
+            "count": 57,
+            "estimated_batches": 1,
+            "estimated_hours": 0.056999999999999995
+          }
+        ],
+        "total_resources": 57,
+        "estimated_duration": "1-2 hours",
+        "parallel_processing": true,
+        "batch_size": 100
+      },
+      {
+        "group_name": "Patient Demographics",
+        "priority": 3,
+        "dependencies": [
+          "Foundation Data"
+        ],
+        "resources": [
+          {
+            "resource_type": "Patient",
+            "count": 152567,
+            "estimated_batches": 1526,
+            "estimated_hours": 152.567
+          },
+          {
+            "resource_type": "RelatedPerson",
+            "count": 2786357,
+            "estimated_batches": 27864,
+            "estimated_hours": 2786.357
+          }
+        ],
+        "total_resources": 2938924,
+        "estimated_duration": "2-6 hours",
+        "parallel_processing": true,
+        "batch_size": 100
+      },
+      {
+        "group_name": "Financial & Administrative",
+        "priority": 4,
+        "dependencies": [
+          "Foundation Data",
+          "Patient Demographics"
+        ],
+        "resources": [
+          {
+            "resource_type": "Coverage",
+            "count": 26793,
+            "estimated_batches": 134,
+            "estimated_hours": 13.396500000000001
+          },
+          {
+            "resource_type": "Account",
+            "count": 4839,
+            "estimated_batches": 25,
+            "estimated_hours": 2.4195
+          }
+        ],
+        "total_resources": 31632,
+        "estimated_duration": "1-3 hours",
+        "parallel_processing": true,
+        "batch_size": 200
+      },
+      {
+        "group_name": "Clinical Context",
+        "priority": 5,
+        "dependencies": [
+          "Foundation Data",
+          "Patient Demographics",
+          "Financial & Administrative"
+        ],
+        "resources": [
+          {
+            "resource_type": "Encounter",
+            "count": 80535,
+            "estimated_batches": 162,
+            "estimated_hours": 16.107
+          }
+        ],
+        "total_resources": 80535,
+        "estimated_duration": "4-12 hours",
+        "parallel_processing": true,
+        "batch_size": 500
+      },
+      {
+        "group_name": "Core Clinical Data",
+        "priority": 6,
+        "dependencies": [
+          "Clinical Context"
+        ],
+        "resources": [
+          {
+            "resource_type": "Condition",
+            "count": 1516293,
+            "estimated_batches": 3033,
+            "estimated_hours": 303.2586
+          },
+          {
+            "resource_type": "Procedure",
+            "count": 6826,
+            "estimated_batches": 14,
+            "estimated_hours": 1.3652
+          },
+          {
+            "resource_type": "Observation",
+            "count": 365611,
+            "estimated_batches": 732,
+            "estimated_hours": 73.1222
+          },
+          {
+            "resource_type": "AllergyIntolerance",
+            "count": 7314,
+            "estimated_batches": 15,
+            "estimated_hours": 1.4628
+          },
+          {
+            "resource_type": "Immunization",
+            "count": 1757,
+            "estimated_batches": 4,
+            "estimated_hours": 0.3514
+          }
+        ],
+        "total_resources": 1897801,
+        "estimated_duration": "8-24 hours",
+        "parallel_processing": true,
+        "batch_size": 500
+      },
+      {
+        "group_name": "Medications",
+        "priority": 6,
+        "dependencies": [
+          "Clinical Context",
+          "Terminology & Reference Data"
+        ],
+        "resources": [
+          {
+            "resource_type": "MedicationAdministration",
+            "count": 46825,
+            "estimated_batches": 157,
+            "estimated_hours": 15.608333333333334
+          }
+        ],
+        "total_resources": 46825,
+        "estimated_duration": "2-8 hours",
+        "parallel_processing": true,
+        "batch_size": 300
+      },
+      {
+        "group_name": "Care Planning",
+        "priority": 7,
+        "dependencies": [
+          "Core Clinical Data"
+        ],
+        "resources": [
+          {
+            "resource_type": "CarePlan",
+            "count": 5393,
+            "estimated_batches": 27,
+            "estimated_hours": 2.6965000000000003
+          }
+        ],
+        "total_resources": 5393,
+        "estimated_duration": "2-6 hours",
+        "parallel_processing": true,
+        "batch_size": 200
+      },
+      {
+        "group_name": "Documents & Media",
+        "priority": 8,
+        "dependencies": [
+          "Clinical Context"
+        ],
+        "resources": [
+          {
+            "resource_type": "DocumentReference",
+            "count": 203520,
+            "estimated_batches": 4071,
+            "estimated_hours": 407.04
+          }
+        ],
+        "total_resources": 203520,
+        "estimated_duration": "4-12 hours",
+        "parallel_processing": false,
+        "batch_size": 50
+      },
+      {
+        "group_name": "Workflow & Scheduling",
+        "priority": 9,
+        "dependencies": [
+          "Foundation Data",
+          "Patient Demographics"
+        ],
+        "resources": [
+          {
+            "resource_type": "Task",
+            "count": 255293,
+            "estimated_batches": 1277,
+            "estimated_hours": 127.6465
+          },
+          {
+            "resource_type": "Appointment",
+            "count": 5821,
+            "estimated_batches": 30,
+            "estimated_hours": 2.9105000000000003
+          },
+          {
+            "resource_type": "Schedule",
+            "count": 336,
+            "estimated_batches": 2,
+            "estimated_hours": 0.168
+          },
+          {
+            "resource_type": "Slot",
+            "count": 21,
+            "estimated_batches": 1,
+            "estimated_hours": 0.0105
+          }
+        ],
+        "total_resources": 261471,
+        "estimated_duration": "2-4 hours",
+        "parallel_processing": true,
+        "batch_size": 200
+      },
+      {
+        "group_name": "Financial Claims",
+        "priority": 10,
+        "dependencies": [
+          "Financial & Administrative",
+          "Core Clinical Data"
+        ],
+        "resources": [
+          {
+            "resource_type": "Claim",
+            "count": 18336,
+            "estimated_batches": 184,
+            "estimated_hours": 18.336000000000002
+          }
+        ],
+        "total_resources": 18336,
+        "estimated_duration": "2-6 hours",
+        "parallel_processing": true,
+        "batch_size": 100
+      },
+      {
+        "group_name": "Audit & Compliance",
+        "priority": 11,
+        "dependencies": [
+          "Core Clinical Data"
+        ],
+        "resources": [
+          {
+            "resource_type": "AuditEvent",
+            "count": 28,
+            "estimated_batches": 1,
+            "estimated_hours": 0.005600000000000001
+          },
+          {
+            "resource_type": "Provenance",
+            "count": 5596,
+            "estimated_batches": 12,
+            "estimated_hours": 1.1192
+          }
+        ],
+        "total_resources": 5624,
+        "estimated_duration": "1-2 hours",
+        "parallel_processing": true,
+        "batch_size": 500
+      }
+    ],
+    "batch_recommendations": {
+      "RelatedPerson": {
+        "batch_size": 100,
+        "estimated_batches": 27864,
+        "estimated_duration_hours": 2786.4
+      },
+      "Condition": {
+        "batch_size": 100,
+        "estimated_batches": 15163,
+        "estimated_duration_hours": 1516.3000000000002
+      },
+      "Observation": {
+        "batch_size": 500,
+        "estimated_batches": 732,
+        "estimated_duration_hours": 73.2
+      },
+      "Task": {
+        "batch_size": 100,
+        "estimated_batches": 2553,
+        "estimated_duration_hours": 255.3
+      },
+      "DocumentReference": {
+        "batch_size": 20,
+        "estimated_batches": 10176,
+        "estimated_duration_hours": 1017.6
+      },
+      "Patient": {
+        "batch_size": 50,
+        "estimated_batches": 3052,
+        "estimated_duration_hours": 305.2
+      },
+      "Bundle": {
+        "batch_size": 100,
+        "estimated_batches": 1221,
+        "estimated_duration_hours": 122.10000000000001
+      },
+      "MessageHeader": {
+        "batch_size": 100,
+        "estimated_batches": 958,
+        "estimated_duration_hours": 95.80000000000001
+      },
+      "CareTeam": {
+        "batch_size": 100,
+        "estimated_batches": 887,
+        "estimated_duration_hours": 88.7
+      },
+      "Encounter": {
+        "batch_size": 100,
+        "estimated_batches": 806,
+        "estimated_duration_hours": 80.60000000000001
+      },
+      "MedicationAdministration": {
+        "batch_size": 100,
+        "estimated_batches": 469,
+        "estimated_duration_hours": 46.900000000000006
+      },
+      "Coverage": {
+        "batch_size": 100,
+        "estimated_batches": 268,
+        "estimated_duration_hours": 26.8
+      },
+      "Claim": {
+        "batch_size": 100,
+        "estimated_batches": 184,
+        "estimated_duration_hours": 18.400000000000002
+      },
+      "Consent": {
+        "batch_size": 100,
+        "estimated_batches": 145,
+        "estimated_duration_hours": 14.5
+      },
+      "List": {
+        "batch_size": 100,
+        "estimated_batches": 126,
+        "estimated_duration_hours": 12.600000000000001
+      },
+      "AllergyIntolerance": {
+        "batch_size": 100,
+        "estimated_batches": 74,
+        "estimated_duration_hours": 7.4
+      },
+      "RiskAssessment": {
+        "batch_size": 100,
+        "estimated_batches": 70,
+        "estimated_duration_hours": 7.0
+      },
+      "Procedure": {
+        "batch_size": 100,
+        "estimated_batches": 69,
+        "estimated_duration_hours": 6.9
+      },
+      "Practitioner": {
+        "batch_size": 50,
+        "estimated_batches": 137,
+        "estimated_duration_hours": 13.700000000000001
+      },
+      "Appointment": {
+        "batch_size": 100,
+        "estimated_batches": 59,
+        "estimated_duration_hours": 5.9
+      },
+      "Provenance": {
+        "batch_size": 100,
+        "estimated_batches": 56,
+        "estimated_duration_hours": 5.6000000000000005
+      },
+      "CarePlan": {
+        "batch_size": 100,
+        "estimated_batches": 54,
+        "estimated_duration_hours": 5.4
+      },
+      "Account": {
+        "batch_size": 100,
+        "estimated_batches": 49,
+        "estimated_duration_hours": 4.9
+      },
+      "PractitionerRole": {
+        "batch_size": 100,
+        "estimated_batches": 49,
+        "estimated_duration_hours": 4.9
+      },
+      "Location": {
+        "batch_size": 100,
+        "estimated_batches": 24,
+        "estimated_duration_hours": 2.4000000000000004
+      },
+      "Immunization": {
+        "batch_size": 100,
+        "estimated_batches": 18,
+        "estimated_duration_hours": 1.8
+      },
+      "Organization": {
+        "batch_size": 50,
+        "estimated_batches": 29,
+        "estimated_duration_hours": 2.9000000000000004
+      },
+      "Composition": {
+        "batch_size": 41,
+        "estimated_batches": 16,
+        "estimated_duration_hours": 1.6
+      },
+      "Schedule": {
+        "batch_size": 25,
+        "estimated_batches": 14,
+        "estimated_duration_hours": 1.4000000000000001
+      },
+      "ValueSet": {
+        "batch_size": 25,
+        "estimated_batches": 3,
+        "estimated_duration_hours": 0.30000000000000004
+      },
+      "AuditEvent": {
+        "batch_size": 25,
+        "estimated_batches": 2,
+        "estimated_duration_hours": 0.2
+      },
+      "Slot": {
+        "batch_size": 25,
+        "estimated_batches": 1,
+        "estimated_duration_hours": 0.1
+      }
+    },
+    "high_volume_strategies": {
+      "RelatedPerson": {
+        "count": 2786357,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 2786.4
+      },
+      "Condition": {
+        "count": 1516293,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 1516.3000000000002
+      },
+      "Observation": {
+        "count": 365611,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing",
+          "Consider grouping by patient or encounter"
+        ],
+        "estimated_duration": 73.2
+      },
+      "Task": {
+        "count": 255293,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 255.3
+      },
+      "DocumentReference": {
+        "count": 203520,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing",
+          "Handle binary attachments separately"
+        ],
+        "estimated_duration": 1017.6
+      },
+      "Patient": {
+        "count": 152567,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 305.2
+      },
+      "Bundle": {
+        "count": 122039,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 122.10000000000001
+      },
+      "MessageHeader": {
+        "count": 95789,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 95.80000000000001
+      },
+      "CareTeam": {
+        "count": 88682,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 88.7
+      },
+      "Encounter": {
+        "count": 80535,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 80.60000000000001
+      },
+      "MedicationAdministration": {
+        "count": 46825,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 46.900000000000006
+      },
+      "Coverage": {
+        "count": 26793,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 26.8
+      },
+      "Claim": {
+        "count": 18336,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 18.400000000000002
+      },
+      "Consent": {
+        "count": 14458,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 14.5
+      },
+      "List": {
+        "count": 12579,
+        "strategies": [
+          "Use parallel processing with multiple threads",
+          "Implement progressive backoff on rate limits",
+          "Consider time-based chunking (by date ranges)",
+          "Monitor memory usage during processing"
+        ],
+        "estimated_duration": 12.600000000000001
+      },
+      "AllergyIntolerance": {
+        "count": 7314,
+        "strategies": [
+          "Use larger batch sizes",
+          "Implement retry logic with exponential backoff",
+          "Monitor API rate limits carefully"
+        ],
+        "estimated_duration": 7.4
+      },
+      "RiskAssessment": {
+        "count": 6912,
+        "strategies": [
+          "Use larger batch sizes",
+          "Implement retry logic with exponential backoff",
+          "Monitor API rate limits carefully"
+        ],
+        "estimated_duration": 7.0
+      },
+      "Procedure": {
+        "count": 6826,
+        "strategies": [
+          "Use larger batch sizes",
+          "Implement retry logic with exponential backoff",
+          "Monitor API rate limits carefully"
+        ],
+        "estimated_duration": 6.9
+      },
+      "Practitioner": {
+        "count": 6813,
+        "strategies": [
+          "Use larger batch sizes",
+          "Implement retry logic with exponential backoff",
+          "Monitor API rate limits carefully"
+        ],
+        "estimated_duration": 13.700000000000001
+      },
+      "Appointment": {
+        "count": 5821,
+        "strategies": [
+          "Use larger batch sizes",
+          "Implement retry logic with exponential backoff",
+          "Monitor API rate limits carefully"
+        ],
+        "estimated_duration": 5.9
+      },
+      "Provenance": {
+        "count": 5596,
+        "strategies": [
+          "Use larger batch sizes",
+          "Implement retry logic with exponential backoff",
+          "Monitor API rate limits carefully"
+        ],
+        "estimated_duration": 5.6000000000000005
+      },
+      "CarePlan": {
+        "count": 5393,
+        "strategies": [
+          "Use larger batch sizes",
+          "Implement retry logic with exponential backoff",
+          "Monitor API rate limits carefully"
+        ],
+        "estimated_duration": 5.4
+      },
+      "Account": {
+        "count": 4839,
+        "strategies": [
+          "Standard batch processing",
+          "Monitor for rate limiting"
+        ],
+        "estimated_duration": 4.9
+      },
+      "PractitionerRole": {
+        "count": 4806,
+        "strategies": [
+          "Standard batch processing",
+          "Monitor for rate limiting"
+        ],
+        "estimated_duration": 4.9
+      },
+      "Location": {
+        "count": 2354,
+        "strategies": [
+          "Standard batch processing",
+          "Monitor for rate limiting"
+        ],
+        "estimated_duration": 2.4000000000000004
+      },
+      "Immunization": {
+        "count": 1757,
+        "strategies": [
+          "Standard batch processing",
+          "Monitor for rate limiting"
+        ],
+        "estimated_duration": 1.8
+      },
+      "Organization": {
+        "count": 1443,
+        "strategies": [
+          "Standard batch processing",
+          "Monitor for rate limiting"
+        ],
+        "estimated_duration": 2.9000000000000004
+      }
+    },
+    "risk_profile": {
+      "total_risks": 8,
+      "high_risks": 4,
+      "medium_risks": 4,
+      "low_risks": 0,
+      "average_risk_score": 4.75,
+      "overall_risk_level": "Medium"
+    },
+    "risks": [
+      {
+        "id": "RISK-001",
+        "title": "Data Loss During Migration",
+        "category": "Data Integrity",
+        "probability": "Medium",
+        "impact": "High",
+        "risk_score": 6,
+        "owner": "Migration Team Lead"
+      },
+      {
+        "id": "RISK-002",
+        "title": "Reference Integrity Failure",
+        "category": "Data Integrity",
+        "probability": "High",
+        "impact": "Medium",
+        "risk_score": 6,
+        "owner": "Data Architect"
+      },
+      {
+        "id": "RISK-003",
+        "title": "API Rate Limiting",
+        "category": "Performance",
+        "probability": "High",
+        "impact": "Medium",
+        "risk_score": 6,
+        "owner": "DevOps Engineer"
+      },
+      {
+        "id": "RISK-004",
+        "title": "Extended System Downtime",
+        "category": "Availability",
+        "probability": "Medium",
+        "impact": "High",
+        "risk_score": 6,
+        "owner": "Operations Manager"
+      },
+      {
+        "id": "RISK-005",
+        "title": "Authentication/Authorization Failure",
+        "category": "Security",
+        "probability": "Low",
+        "impact": "High",
+        "risk_score": 3,
+        "owner": "Security Team"
+      },
+      {
+        "id": "RISK-006",
+        "title": "Data Volume Underestimation",
+        "category": "Planning",
+        "probability": "Medium",
+        "impact": "Medium",
+        "risk_score": 4,
+        "owner": "Project Manager"
+      },
+      {
+        "id": "RISK-007",
+        "title": "Compliance and Audit Failure",
+        "category": "Compliance",
+        "probability": "Low",
+        "impact": "High",
+        "risk_score": 3,
+        "owner": "Compliance Officer"
+      },
+      {
+        "id": "RISK-008",
+        "title": "Performance Degradation",
+        "category": "Performance",
+        "probability": "Medium",
+        "impact": "Medium",
+        "risk_score": 4,
+        "owner": "Performance Engineer"
+      }
+    ]
+  }
+}

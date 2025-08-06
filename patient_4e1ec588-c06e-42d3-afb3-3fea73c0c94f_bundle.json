@@ -1,0 +1,114 @@
+{
+  "resourceType": "Bundle",
+  "id": "d1ededbf-177d-45be-8a4b-c2cfb852cf6c",
+  "meta": {
+    "lastUpdated": "2025-08-05T14:45:58.5524144+00:00"
+  },
+  "type": "searchset",
+  "link": [
+    {
+      "relation": "next",
+      "url": "https://akos.azurehealthcareapis.com/Patient/4e1ec588-c06e-42d3-afb3-3fea73c0c94f/$everything?ct=er97f5lRTbVSQEZicaqSlaGOkmdeSWpRXmKOc35eSWZeaWJJZn5eSH52ap6SVV5pTo6OknNpUVFqXklwaqpjTnG%2BT2ZetmcKTC4gESQVANQEpMJSi4qBmkGySsZKtQAAAAD%2F%2Fw%3D%3D"
+    },
+    {
+      "relation": "self",
+      "url": "https://akos.azurehealthcareapis.com/Patient/4e1ec588-c06e-42d3-afb3-3fea73c0c94f/$everything"
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Patient/4e1ec588-c06e-42d3-afb3-3fea73c0c94f",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "4e1ec588-c06e-42d3-afb3-3fea73c0c94f",
+        "meta": {
+          "versionId": "3",
+          "lastUpdated": "2025-07-12T03:37:52.377+00:00",
+          "tag": [
+            {
+              "system": "https://www.akosmd.com",
+              "code": "akos"
+            },
+            {
+              "system": "https://www.akosmd.com",
+              "code": "elysian-demo"
+            }
+          ]
+        },
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "generated_Lam",
+            "given": [
+              "generated_Tammy"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "email",
+            "value": "generated_vanessacrawford@example.com",
+            "use": "home"
+          },
+          {
+            "system": "phone",
+            "value": "(620) 509-9930",
+            "use": "mobile"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1987-11-11",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "line": [
+              "generated_5422 William Oval"
+            ],
+            "city": "generated_Port Deborahburgh",
+            "state": "generated_Tennessee",
+            "postalCode": "generated_09702"
+          }
+        ],
+        "managingOrganization": {
+          "reference": "Organization/45b1e2e7-7198-4ca3-8319-f09f5fe49058",
+          "display": "Elysian Demo"
+        },
+        "link": [
+          {
+            "other": {
+              "reference": "RelatedPerson/NoReference"
+            },
+            "type": "refer"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Organization/45b1e2e7-7198-4ca3-8319-f09f5fe49058",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "45b1e2e7-7198-4ca3-8319-f09f5fe49058",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2025-05-01T05:45:14.881+00:00",
+          "tag": [
+            {
+              "system": "https://akosmd.com",
+              "code": "elysian-demo"
+            }
+          ]
+        },
+        "active": true,
+        "name": "Elysian Demo"
+      },
+      "search": {
+        "mode": "match"
+      }
+    }
+  ]
+}

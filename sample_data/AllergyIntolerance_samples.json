@@ -1,0 +1,563 @@
+[
+  {
+    "resourceType": "AllergyIntolerance",
+    "id": "1e5dd3ce-5d01-4a6b-b359-5af22512bb7d",
+    "identifier": [
+      {
+        "system": "http://acme.com/ids/patients/risks",
+        "value": "fe2a9546-f854-4e01-9867-f5bc3c9ff217"
+      }
+    ],
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed"
+        }
+      ]
+    },
+    "type": "allergy",
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "227493005",
+          "display": "penicillins"
+        }
+      ]
+    },
+    "patient": {
+      "reference": "Patient/fe2a9546-f854-4e01-9867-f5bc3c9ff217"
+    },
+    "onsetDateTime": "2004",
+    "recorder": {
+      "reference": "Practitioner/8daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+      "display": "Kami Stein"
+    },
+    "asserter": {
+      "reference": "Patient/fe2a9546-f854-4e01-9867-f5bc3c9ff217"
+    },
+    "note": [
+      {
+        "text": "Unknown or N/A"
+      }
+    ],
+    "reaction": [
+      {
+        "manifestation": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "display": "Anaphylaxis"
+              }
+            ]
+          }
+        ],
+        "description": "Anaphylaxis",
+        "onset": "2012-06-12",
+        "severity": "severe",
+        "note": [
+          {
+            "text": "Unknown or N/A"
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T15:32:50.137+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "AllergyIntolerance",
+    "id": "674b4907-6710-4a9b-b71c-c7784db1ba3c",
+    "identifier": [
+      {
+        "system": "http://acme.com/ids/patients/risks",
+        "value": "783fac59-b765-49c4-bf16-86b89bf2b4a9"
+      }
+    ],
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed",
+          "display": "Unassigned"
+        }
+      ]
+    },
+    "type": "allergy",
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "227493005",
+          "display": "alendronate sodium"
+        }
+      ]
+    },
+    "patient": {
+      "reference": "Patient/783fac59-b765-49c4-bf16-86b89bf2b4a9"
+    },
+    "onsetDateTime": "2004",
+    "recordedDate": "2018-10-25",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "asserter": {
+      "reference": "Patient/783fac59-b765-49c4-bf16-86b89bf2b4a9"
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T18:37:24.669+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "AllergyIntolerance",
+    "id": "ec0b683e-ffcf-40c9-bb7a-ce020ffd0365",
+    "identifier": [
+      {
+        "system": "http://acme.com/ids/patients/risks",
+        "value": "ba321cd5-cd91-4460-9dff-09ccf10e039a"
+      }
+    ],
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed"
+        }
+      ]
+    },
+    "type": "allergy",
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "227493005",
+          "display": "penicillin g"
+        }
+      ]
+    },
+    "patient": {
+      "reference": "Patient/ba321cd5-cd91-4460-9dff-09ccf10e039a"
+    },
+    "onsetDateTime": "2004",
+    "recordedDate": "2020-09-21",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "asserter": {
+      "reference": "Patient/ba321cd5-cd91-4460-9dff-09ccf10e039a"
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T21:29:08.121+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "AllergyIntolerance",
+    "id": "5bd3b170-ec02-40ef-aa6a-c8c9fad08af3",
+    "identifier": [
+      {
+        "system": "http://acme.com/ids/patients/risks",
+        "value": "ba321cd5-cd91-4460-9dff-09ccf10e039a"
+      }
+    ],
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed"
+        }
+      ]
+    },
+    "type": "allergy",
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "227493005",
+          "display": "pneumovax 23"
+        }
+      ]
+    },
+    "patient": {
+      "reference": "Patient/ba321cd5-cd91-4460-9dff-09ccf10e039a"
+    },
+    "onsetDateTime": "2004",
+    "recordedDate": "2020-09-21",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "asserter": {
+      "reference": "Patient/ba321cd5-cd91-4460-9dff-09ccf10e039a"
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T21:30:34.266+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "AllergyIntolerance",
+    "id": "720b0fd8-3100-4a13-8859-47ae67a88d70",
+    "identifier": [
+      {
+        "system": "http://acme.com/ids/patients/risks",
+        "value": "0f84155a-95af-401f-b852-c43410f821a8"
+      }
+    ],
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed"
+        }
+      ]
+    },
+    "type": "allergy",
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "227493005",
+          "display": "Erythromycin Base"
+        }
+      ]
+    },
+    "patient": {
+      "reference": "Patient/0f84155a-95af-401f-b852-c43410f821a8"
+    },
+    "onsetDateTime": "2004",
+    "recordedDate": "2015-02-26",
+    "recorder": {
+      "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+      "display": "Maria Carrillo"
+    },
+    "asserter": {
+      "reference": "Patient/0f84155a-95af-401f-b852-c43410f821a8"
+    },
+    "note": [
+      {
+        "text": "Chronic/Recurrent"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T22:54:13.757+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "AllergyIntolerance",
+    "id": "5143acc5-abb8-4fa9-92d2-2be137fca6d0",
+    "identifier": [
+      {
+        "system": "http://acme.com/ids/patients/risks",
+        "value": "aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+      }
+    ],
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed"
+        }
+      ]
+    },
+    "type": "allergy",
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "227493005",
+          "display": "FLUoxetine"
+        }
+      ]
+    },
+    "patient": {
+      "reference": "Patient/aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+    },
+    "onsetDateTime": "2004",
+    "recordedDate": "2015-02-24",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "asserter": {
+      "reference": "Patient/aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+    },
+    "meta": {
+      "lastUpdated": "2020-09-22T18:08:48.684+00:00",
+      "versionId": "2"
+    }
+  },
+  {
+    "resourceType": "AllergyIntolerance",
+    "id": "4126a19d-bf74-41f5-a17a-2fd0e7d1fd20",
+    "identifier": [
+      {
+        "system": "http://acme.com/ids/patients/risks",
+        "value": "aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+      }
+    ],
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed"
+        }
+      ]
+    },
+    "type": "allergy",
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "227493005",
+          "display": "pravastatin"
+        }
+      ]
+    },
+    "patient": {
+      "reference": "Patient/aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+    },
+    "onsetDateTime": "2004",
+    "recordedDate": "2014-10-02",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "asserter": {
+      "reference": "Patient/aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+    },
+    "meta": {
+      "lastUpdated": "2020-09-22T18:09:31.144+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "AllergyIntolerance",
+    "id": "926c3871-7b22-4b54-a1f7-670547a53261",
+    "identifier": [
+      {
+        "system": "http://acme.com/ids/patients/risks",
+        "value": "aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+      }
+    ],
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed"
+        }
+      ]
+    },
+    "type": "allergy",
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "227493005",
+          "display": "rosuvastatin"
+        }
+      ]
+    },
+    "patient": {
+      "reference": "Patient/aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+    },
+    "onsetDateTime": "2004",
+    "recordedDate": "2014-10-02",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "asserter": {
+      "reference": "Patient/aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+    },
+    "meta": {
+      "lastUpdated": "2020-09-22T18:09:56.578+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "AllergyIntolerance",
+    "id": "b21aa300-ef08-4346-ba34-a6ee273371cd",
+    "identifier": [
+      {
+        "system": "http://acme.com/ids/patients/risks",
+        "value": "aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+      }
+    ],
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed"
+        }
+      ]
+    },
+    "type": "allergy",
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "227493005",
+          "display": "telmisartan"
+        }
+      ]
+    },
+    "patient": {
+      "reference": "Patient/aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+    },
+    "onsetDateTime": "2004",
+    "recordedDate": "2015-04-15",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "asserter": {
+      "reference": "Patient/aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+    },
+    "meta": {
+      "lastUpdated": "2020-09-22T18:10:16.511+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "AllergyIntolerance",
+    "id": "a54616a4-0245-4ace-bb0f-970de43d820e",
+    "identifier": [
+      {
+        "system": "http://acme.com/ids/patients/risks",
+        "value": "e60dc246-b0d1-409a-a151-4dc3590fedf2"
+      }
+    ],
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed"
+        }
+      ]
+    },
+    "type": "allergy",
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "227493005",
+          "display": "NKDA"
+        }
+      ]
+    },
+    "patient": {
+      "reference": "Patient/e60dc246-b0d1-409a-a151-4dc3590fedf2"
+    },
+    "onsetDateTime": "2004",
+    "recorder": {
+      "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+      "display": "Maria Carrillo"
+    },
+    "asserter": {
+      "reference": "Patient/e60dc246-b0d1-409a-a151-4dc3590fedf2"
+    },
+    "meta": {
+      "lastUpdated": "2020-09-22T20:37:42.479+00:00",
+      "versionId": "1"
+    }
+  }
+]

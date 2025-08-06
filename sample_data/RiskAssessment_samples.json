@@ -1,0 +1,292 @@
+[
+  {
+    "resourceType": "RiskAssessment",
+    "id": "d8189200-233c-4f72-a60e-d0a381d747d1",
+    "status": "final",
+    "subject": {
+      "reference": "Patient/7c6020bd-1744-4024-9bd8-dcaef09ce112"
+    },
+    "occurrenceDateTime": "2020-09-16",
+    "performer": {
+      "reference": "Practitioner/Patient/7c6020bd-1744-4024-9bd8-dcaef09ce112",
+      "display": "Melchor Abcede"
+    },
+    "reasonReference": [
+      {
+        "reference": "DocumentReference/53bb1655-3f39-4615-b631-00c339174611",
+        "type": "DocumentReference",
+        "display": "Health Risk Assessment"
+      }
+    ],
+    "note": [
+      {
+        "text": "9-16-2020:6:23:53; Patient approached for Chronic care management, health risk assessment. ; The overall health is i don't know.(risk); The no. of prescriptions taking  <q2>.; The no. of prescriptions taking  <q2>.; medication status is .; medication status is sometimes.; The heath of mouth and teeth is good.; Dentist visits ? <q5>.; Dentist visits ? <q5>.; Emergency room in last 6 months is 0.; Hospital admissions in last 6 months is 0.; Tobacco use is no.; Alcoholic drinks in past year is 1-2.; no, help for any other type of substance abuse.; servings of fruits and vegetables is 1-2.(risk); servings of fiber and whole grain foods is 1-2.(risk); servings of meat, fish or other protein is 1-2.(risk); servings of fried or high-fat food is 1-2.; servings of sugar-sweetened drinks is 1-2.; Weekly exercise days are 1-2.(risk); Exercise duration is <q8_not>.; Exercise duration is <q8_not>.; Intense of exercise is .; Intense of exercise is light (stretching, slow walking).; Hours of sleep is 0-3.(risk); yes, snoring.(risk); often, felt sleepy during daytime.(risk); Functional status is shop for groceries,drive / use public transport,use the telephone,make meals,housework,take medications,handle funds.; Activities without help - bath,dress,eat,walk,transfer (in/out of chairs, etc.),use the restroom.; yes, leakage of urine.(risk); Ability to walk around is 5-15 mins(risk); Assistive devices used none.; Trouble with balance  - Trouble with balance; Fallen in last six month - Not fallen in past.; Problem with vision, yes.(risk); Eye glasses or contact lenses - ; Eye glasses or contact lenses - Using eyeglasses or contact leses; Problem with hearing is no.; Pain status in past 2 weeks - sometimes.(risk); Pain at <q35>.; Pain at <q35>.; Treating pain with <q36>.; Treating pain with <q36>.(risk); Pain level is <q37>.; Pain level is <q37>.; Living Status - with my spouse or other family.; Smoke alarm status - no.(risk); yes to fasten seatbelts.; Interest or pleasure in doing things is not at all.(risk); depressed or hopeless - not at all; Staying asleep or sleep too much - several days.; Feeling tired - several days.; Poor appetite - several days; Feeling as failure or let family down - not at all.; Trouble in concentration - not at all.; Being restless - not at all.; Thought of hurting self - several days.; Difficulty level of depression - not at all.; Support - no support.(risk); Frequency of get out with fmaily / friends - sometimes.; Any living will - No living will; Can share more information - Not ok to share more information.; RISK ASSESSMENT: MODERATE RISK;"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-16T06:28:46.197+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RiskAssessment",
+    "id": "2c189e15-8c34-4799-a9ef-dc56cb1322c3",
+    "status": "final",
+    "subject": {
+      "reference": "Patient/20cc8bbb-e59d-4fc0-afb3-a3e01e6087fe"
+    },
+    "occurrenceDateTime": "2020-09-16",
+    "performer": {
+      "reference": "Practitioner/daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+      "display": "Kami Stein"
+    },
+    "reasonReference": [
+      {
+        "reference": "DocumentReference/fb6b9603-8e74-4db7-a791-dd99ef49debc",
+        "type": "DocumentReference",
+        "display": "Health Risk Assessment"
+      }
+    ],
+    "note": [
+      {
+        "text": "9-16-2020:14:4:36; Patient approached for Chronic care management, health risk assessment. ; The overall health is good.; The no. of prescriptions taking  7-10.; medication status is .; medication status is yes.; The heath of mouth and teeth is good.; Dentist visits ? Visiting dentist.; Emergency room in last 6 months is 0.; Hospital admissions in last 6 months is 0.; Tobacco use is no.; Alcoholic drinks in past year is 0.; i don't use other substances, help for any other type of substance abuse.; servings of fruits and vegetables is 1-2.; servings of fiber and whole grain foods is 1-2.; servings of meat, fish or other protein is 1-2.; servings of fried or high-fat food is i don't know.; servings of sugar-sweetened drinks is i don't know.; Weekly exercise days are 3-4.; Exercise duration is <q8_not>.; Exercise duration is <q8_not>.; Intense of exercise is .; Intense of exercise is light (stretching, slow walking).; Hours of sleep is 7-10.; yes, snoring.; never, felt sleepy during daytime.; Functional status is shop for groceries,use the telephone,make meals,housework,take medications.; Activities without help - bath,dress,eat,walk,transfer (in/out of chairs, etc.),use the restroom.; no, leakage of urine.; Ability to walk around is more than 1 hour; Assistive devices used none.; Trouble with balance  - No trouble with balance; Fallen in last six month - Not fallen in past.; Problem with vision, yes.; Eye glasses or contact lenses - ; Eye glasses or contact lenses - Not using eyegalsses or contact lenses; Problem with hearing is no.; Pain status in past 2 weeks - sometimes.; Pain at <q35>.; Pain at <q35>.; Treating pain with <q36>.; Treating pain with <q36>.; Pain level is <q37>.; Pain level is <q37>.; Living Status - with my spouse or other family.; Smoke alarm status - yes.; yes to fasten seatbelts.; Interest or pleasure in doing things is not at all.; depressed or hopeless - not at all; Staying asleep or sleep too much - not at all.; Feeling tired - not at all.; Poor appetite - not at all; Feeling as failure or let family down - not at all.; Troubld in concentration - not at all.; Being restless - not at all.; Thought of hurting self - not at all.; Difficulty level of depression - not at all.; Support - have a supportive family,have supportive friends,participate in church, clubs, or other group activities.; Frequency of get out with fmaily / friends - often.; Any living will - Have a living will; Can share more information - Not ok to share more information.; ;"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-17T10:27:54.542+00:00",
+      "versionId": "3"
+    }
+  },
+  {
+    "resourceType": "RiskAssessment",
+    "id": "2f97c3bf-f71a-4bd5-97ab-30111981782e",
+    "status": "final",
+    "subject": {
+      "reference": "Patient/b27a732a-8506-48b3-960c-05fd521c0b1c"
+    },
+    "occurrenceDateTime": "2020-09-16",
+    "performer": {
+      "reference": "Practitioner/daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+      "display": "Kami Stein"
+    },
+    "reasonReference": [
+      {
+        "reference": "DocumentReference/6aa56ac1-06bf-4622-b231-f0ad222fbc27",
+        "type": "DocumentReference",
+        "display": "Health Risk Assessment"
+      }
+    ],
+    "note": [
+      {
+        "text": "9-17-2020:2:30:1; Patient approached for Chronic care management, health risk assessment. ; The overall health is fair.(risk); The no. of prescriptions taking  7-10.(risk); medication status is yes.; The heath of mouth and teeth is good.; Dentist visits ? yes.; Emergency room in last 6 months is 0.; Hospital admissions in last 6 months is 0.; Tobacco use is no.; Alcoholic drinks in past year is 0.; i don't use other substances, help for any other type of substance abuse.; servings of fruits and vegetables is 1-2.(risk); servings of fiber and whole grain foods is 1-2.(risk); servings of meat, fish or other protein is 3-4.; servings of fried or high-fat food is 0.; servings of sugar-sweetened drinks is 0.; Weekly exercise days are 0.(risk); Exercise duration is .; Exercise duration is i don't exercise.(risk); Intense of exercise is .; Intense of exercise is i don't exercise.(risk); Hours of sleep is i don't know.(risk); yes, snoring.(risk); often, felt sleepy during daytime.(risk); Functional status is shop for groceries,drive/use public transport,use the telephone,make meals,housework,take medications,handle funds.; Activities without help - bath,dress,eat,walk,transfer (in/out of chairs, etc.),use the restroom.; yes, leakage of urine.(risk); Ability to walk around is 5-15 mins(risk); Assistive devices used i don't need assistive devices.; Trouble with balance  - Trouble with balance; Fallen in last six month - Not fallen in past.; Problem with vision, yes.(risk); Eye glasses or contact lenses - ; Eye glasses or contact lenses - Using eyeglasses or contact leses; Problem with hearing is yes.(risk); Hearing aids - .; Hearing aids - Using hearing aids.; Pain status in past 2 weeks - almost all of the time.(risk); Pain at .; Pain at lower back.(risk); Treating pain with .; Treating pain with medication.; Pain level is .; Pain level is 8-10.(risk); Living Status - with my spouse or other family.; Smoke alarm status - yes.; yes to fasten seatbelts.; Interest or pleasure in doing things is not at all.(risk); depressed or hopeless - not at all; Staying asleep or sleep too much - nearly every day.(risk); Feeling tired - several days.; Poor appetite - not at all; Feeling as failure or let family down - not at all.; Trouble in concentration - not at all.; Being restless - not at all.; Thought of hurting self - not at all.; Difficulty level of depression - not at all.; Support - i have a supportive family,i have supportive friends,i participate in church, clubs, or other group activities.; Frequency of get out with fmaily / friends - never.(risk); Any living will - yes; Can share more information - Not ok to share more information.; RISK ASSESSMENT: MODERATE RISK;"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-17T10:20:48.139+00:00",
+      "versionId": "2"
+    }
+  },
+  {
+    "resourceType": "RiskAssessment",
+    "id": "bc28a7e5-00b7-4e6e-8472-d86038fa5337",
+    "status": "final",
+    "subject": {
+      "reference": "Patient/652f3ce0-0433-4069-81ba-1f230630e5e0"
+    },
+    "occurrenceDateTime": "2020-09-17",
+    "performer": {
+      "reference": "Practitioner/daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+      "display": "Kami Stein"
+    },
+    "reasonReference": [
+      {
+        "reference": "DocumentReference/e2cfa6dd-3c1f-4537-a3c8-01b124e4f969",
+        "type": "DocumentReference",
+        "display": "Health Risk Assessment"
+      }
+    ],
+    "note": [
+      {
+        "text": "9-17-2020:4:38:1; Patient approached for Chronic care management, health risk assessment. ; The overall health is fair.(risk); The no. of prescriptions taking  i don't know.(risk); medication status is yes.; The heath of mouth and teeth is good.; Dentist visits ? yes.; Emergency room in last 6 months is 0.; Hospital admissions in last 6 months is 0.; Tobacco use is no.; Alcoholic drinks in past year is 0.; i don't use other substances, help for any other type of substance abuse.; servings of fruits and vegetables is 1-2.(risk); servings of fiber and whole grain foods is 1-2.(risk); servings of meat, fish or other protein is 1-2.(risk); servings of fried or high-fat food is 0.; servings of sugar-sweetened drinks is 1-2.; Weekly exercise days are 1-2.(risk); Exercise duration is .; Exercise duration is 0-30 min.; Intense of exercise is .; Intense of exercise is light (stretching, slow walking).; Hours of sleep is 10+.(risk); yes, snoring.(risk); sometimes, felt sleepy during daytime.(risk); Functional status is drive/use public transport,use the telephone,make meals,housework,take medications,handle funds.; Activities without help - bath,dress,eat,walk,transfer (in/out of chairs, etc.),use the restroom.; no, leakage of urine.; Ability to walk around is 15-30 mins(risk); Assistive devices used walker.(risk); Trouble with balance  - Trouble with balance; Fallen in last six month - Fallen in last six months.; Problem with vision, yes.(risk); Eye glasses or contact lenses - ; Eye glasses or contact lenses - Using eyeglasses or contact leses; Problem with hearing is no.; Pain status in past 2 weeks - almost never.; Pain at .; Pain at hip,knee.(risk); Treating pain with .; Treating pain with medication,heat or cold.(risk); Pain level is .; Pain level is 1-3.; Living Status - with my spouse or other family.; Smoke alarm status - yes.; yes to fasten seatbelts.; Interest or pleasure in doing things is not at all.(risk); depressed or hopeless - not at all; Staying asleep or sleep too much - not at all.; Feeling tired - several days.; Poor appetite - not at all; Feeling as failure or let family down - not at all.; Trouble in concentration - not at all.; Being restless - not at all.; Thought of hurting self - not at all.; Difficulty level of depression - not at all.; Support - i have a supportive family,i have supportive friends,i participate in church, clubs, or other group activities.; Frequency of get out with fmaily / friends - sometimes.; Any living will - yes; Can share more information - Not ok to share more information.; RISK ASSESSMENT: MODERATE RISK;"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-17T10:18:44.209+00:00",
+      "versionId": "2"
+    }
+  },
+  {
+    "resourceType": "RiskAssessment",
+    "id": "a69e8e31-0f3c-417e-a4f3-e92d89e82ce4",
+    "status": "final",
+    "subject": {
+      "reference": "Patient/fe2a9546-f854-4e01-9867-f5bc3c9ff217"
+    },
+    "occurrenceDateTime": "2020-09-16",
+    "performer": {
+      "reference": "Practitioner/daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+      "display": "Kami Stein"
+    },
+    "reasonReference": [
+      {
+        "reference": "DocumentReference/b82b9084-a78f-4a9f-8a33-a051b40f67e0",
+        "type": "DocumentReference",
+        "display": "Health Risk Assessment"
+      }
+    ],
+    "note": [
+      {
+        "text": "9-17-2020:5:52:12; Patient approached for Chronic care management, health risk assessment. ; The overall health is good.; The no. of prescriptions taking  1-3.; medication status is yes.; The heath of mouth and teeth is excellent.; Dentist visits ? yes.; Emergency room in last 6 months is 0.; Hospital admissions in last 6 months is 0.; Tobacco use is no.; Alcoholic drinks in past year is 0.; i don't use other substances, help for any other type of substance abuse.; servings of fruits and vegetables is 1-2.(risk); servings of fiber and whole grain foods is 1-2.(risk); servings of meat, fish or other protein is 1-2.(risk); servings of fried or high-fat food is 1-2.; servings of sugar-sweetened drinks is 0.; Weekly exercise days are 5+.; Exercise duration is .; Exercise duration is 0-30 min.; Intense of exercise is .; Intense of exercise is light (stretching, slow walking).; Hours of sleep is 4-6.(risk); yes, snoring.(risk); almost never, felt sleepy during daytime.; Functional status is shop for groceries,drive/use public transport,use the telephone,make meals,housework,take medications,handle funds.; Activities without help - bath,dress,eat,walk,transfer (in/out of chairs, etc.),use the restroom.; no, leakage of urine.; Ability to walk around is more than 1 hour; Assistive devices used i don't need assistive devices.; Trouble with balance  - Trouble with balance; Fallen in last six month - Not fallen in past.; Problem with vision, yes.(risk); Eye glasses or contact lenses - ; Eye glasses or contact lenses - Using eyeglasses or contact leses; Problem with hearing is yes.(risk); Hearing aids - .; Hearing aids - Using hearing aids.; Pain status in past 2 weeks - no pain.; Living Status - with my spouse or other family.; Smoke alarm status - yes.; yes to fasten seatbelts.; Interest or pleasure in doing things is not at all.(risk); depressed or hopeless - not at all; Staying asleep or sleep too much - not at all.; Feeling tired - not at all.; Poor appetite - several days; Feeling as failure or let family down - not at all.; Trouble in concentration - not at all.; Being restless - not at all.; Thought of hurting self - not at all.; Difficulty level of depression - not at all.; Support - i have a supportive family,i have supportive friends.; Frequency of get out with fmaily / friends - sometimes.; Any living will - yes; Can share more information - Not ok to share more information.; RISK ASSESSMENT: LOW RISK;"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-17T10:03:34.286+00:00",
+      "versionId": "2"
+    }
+  },
+  {
+    "resourceType": "RiskAssessment",
+    "id": "ba5abc20-edd4-4570-bfb8-8ca39503034d",
+    "status": "final",
+    "subject": {
+      "reference": "Patient/e60dc246-b0d1-409a-a151-4dc3590fedf2"
+    },
+    "occurrenceDateTime": "2020-09-16",
+    "performer": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Valenzuela"
+    },
+    "reasonReference": [
+      {
+        "reference": "DocumentReference/c8b1916b-8265-4239-bee7-18419d1686f2",
+        "type": "DocumentReference",
+        "display": "Health Risk Assessment"
+      }
+    ],
+    "note": [
+      {
+        "text": "9-17-2020:6:0:56; Patient approached for Chronic care management, health risk assessment. ; The overall health is good.; The no. of prescriptions taking  4-6.(risk); medication status is yes.; The heath of mouth and teeth is fair.(risk); Dentist visits ? yes.; Emergency room in last 6 months is 0.; Hospital admissions in last 6 months is 0.; Tobacco use is no.; Alcoholic drinks in past year is 0.; i don't use other substances, help for any other type of substance abuse.; servings of fruits and vegetables is 1-2.(risk); servings of fiber and whole grain foods is 1-2.(risk); servings of meat, fish or other protein is 1-2.(risk); servings of fried or high-fat food is 1-2.; servings of sugar-sweetened drinks is 0.; Weekly exercise days are 0.(risk); Exercise duration is .; Exercise duration is i don't exercise.(risk); Intense of exercise is .; Intense of exercise is i don't exercise.(risk); Hours of sleep is 7-10.; no, snoring.; often, felt sleepy during daytime.(risk); Functional status is shop for groceries,drive/use public transport,use the telephone,make meals,housework,take medications,handle funds.; Activities without help - bath,dress,eat,walk,transfer (in/out of chairs, etc.),use the restroom.; yes, leakage of urine.(risk); Ability to walk around is 15-30 mins(risk); Assistive devices used i don't need assistive devices.; Trouble with balance  - Trouble with balance; Fallen in last six month - Not fallen in past.; Problem with vision, no.; Problem with hearing is yes.(risk); Hearing aids - .; Hearing aids - Using hearing aids.; Pain status in past 2 weeks - most times.(risk); Pain at .; Pain at knee,foot.(risk); Treating pain with .; Treating pain with medication.; Pain level is .; Pain level is 4-7.(risk); Living Status - with my spouse or other family.; Smoke alarm status - yes.; yes to fasten seatbelts.; Interest or pleasure in doing things is not at all.(risk); depressed or hopeless - not at all; Staying asleep or sleep too much - not at all.; Feeling tired - not at all.; Poor appetite - not at all; Feeling as failure or let family down - not at all.; Trouble in concentration - not at all.; Being restless - not at all.; Thought of hurting self - not at all.; Difficulty level of depression - not at all.; Support - i have a supportive family,i participate in church, clubs, or other group activities.; Frequency of get out with fmaily / friends - often.; Any living will - yes; Can share more information - Not ok to share more information.; RISK ASSESSMENT: MODERATE RISK;"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-17T10:05:49.057+00:00",
+      "versionId": "2"
+    }
+  },
+  {
+    "resourceType": "RiskAssessment",
+    "id": "af793610-12d8-4f64-a32d-0f7a9daa3954",
+    "status": "final",
+    "subject": {
+      "reference": "Patient/9acfbb4d-abc1-4021-a085-fd1c11ac729e"
+    },
+    "occurrenceDateTime": "2020-09-17",
+    "performer": {
+      "reference": "Practitioner/Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "reasonReference": [
+      {
+        "reference": "DocumentReference/3313b551-fa63-4f12-8b5b-64d4fac846a5",
+        "type": "DocumentReference",
+        "display": "Health Risk Assessment"
+      }
+    ],
+    "note": [
+      {
+        "text": "9-17-2020:19:30:59; Patient approached for Chronic care management, health risk assessment. ; The overall health is good.; The no. of prescriptions taking  4-6.(risk); medication status is yes.; The heath of mouth and teeth is poor.(risk); Dentist visits ? no.(risk); Emergency room in last 6 months is 1-2.; Hospital admissions in last 6 months is 0.; Tobacco use is no.; Alcoholic drinks in past year is 0.; i don't use other substances, help for any other type of substance abuse.; servings of fruits and vegetables is 1-2.(risk); servings of fiber and whole grain foods is 1-2.(risk); servings of meat, fish or other protein is 3-4.; servings of fried or high-fat food is 1-2.; servings of sugar-sweetened drinks is 3-4.(risk); Weekly exercise days are 3-4.(risk); Exercise duration is .; Exercise duration is 30 min to 1 hr.; Intense of exercise is .; Intense of exercise is moderate (brisk walking).; Hours of sleep is 7-10.; yes, snoring.(risk); sometimes, felt sleepy during daytime.(risk); Functional status is shop for groceries,drive/use public transport,use the telephone,make meals,housework,take medications,handle funds.; Activities without help - bath,dress,eat,walk,transfer (in/out of chairs, etc.),use the restroom.; no, leakage of urine.; Ability to walk around is more than 1 hour; Assistive devices used i don't need assistive devices.; Trouble with balance  - No trouble with balance; Fallen in last six month - Not fallen in past.; Problem with vision, no.; Problem with hearing is no.; Pain status in past 2 weeks - no pain.; Living Status - with my spouse or other family.; Smoke alarm status - yes.; yes to fasten seatbelts.; Interest or pleasure in doing things is more the half the days.(risk); depressed or hopeless - not at all; Staying asleep or sleep too much - not at all.; Feeling tired - not at all.; Poor appetite - not at all; Feeling as failure or let family down - not at all.; Trouble in concentration - not at all.; Being restless - not at all.; Thought of hurting self - not at all.; Difficulty level of depression - not at all.; Support - i have a supportive family,i participate in church, clubs, or other group activities.; Frequency of get out with fmaily / friends - sometimes.; Any living will - yes; Can share more information - Not ok to share more information.; RISK ASSESSMENT: LOW RISK;"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-17T19:37:19.467+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RiskAssessment",
+    "id": "40ce86ce-ff1c-4047-931e-4f49e8f890c0",
+    "status": "final",
+    "subject": {
+      "reference": "Patient/6dd0b039-6d7d-48bf-b7ec-4bc073edc750"
+    },
+    "occurrenceDateTime": "2020-09-18",
+    "performer": {
+      "reference": "Practitioner/Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "reasonReference": [
+      {
+        "reference": "DocumentReference/6516f336-e322-40f6-9018-846c01a894f3",
+        "type": "DocumentReference",
+        "display": "Health Risk Assessment"
+      }
+    ],
+    "note": [
+      {
+        "text": "9-18-2020:16:27:0; Patient approached for Chronic care management, health risk assessment. ; The overall health is good.; The no. of prescriptions taking  4-6.; medication status is yes.; The heath of mouth and teeth is good.; Dentist visits ? no.; Emergency room in last 6 months is 0.; Hospital admissions in last 6 months is 0.; Tobacco use is no.; Alcoholic drinks in past year is 0.; i don't use other substances, help for any other type of substance abuse.; servings of fruits and vegetables is 1-2.; servings of fiber and whole grain foods is 1-2.; servings of meat, fish or other protein is 1-2.; servings of fried or high-fat food is 1-2.; servings of sugar-sweetened drinks is 1-2.; Weekly exercise days are 1-2.; Exercise duration is .; Exercise duration is more than 1 hr.; Intense of exercise is .; Intense of exercise is moderate (brisk walking).; Hours of sleep is 7-10.; no, snoring.; never, felt sleepy during daytime.; Functional status is shop for groceries,drive/use public transport,use the telephone,make meals,housework,take medications,handle funds.; Activities without help - bath,dress,eat,walk,transfer (in/out of chairs, etc.),use the restroom.; no, leakage of urine.; Ability to walk around is more than 1 hour; Assistive devices used i don't need assistive devices.; Trouble with balance  - No trouble with balance; Fallen in last six month - Not fallen in past.; Problem with vision, yes.; Eye glasses or contact lenses - Using eyeglasses or contact leses; Problem with hearing is yes.; Hearing aids - Not using any hearing devices.; Pain status in past 2 weeks - no pain.; Living Status - with my spouse or other family.; Smoke alarm status - yes.; yes to fasten seatbelts.; Interest or pleasure in doing things is not at all.; depressed or hopeless - not at all; Staying asleep or sleep too much - not at all.; Feeling tired - not at all.; Poor appetite - not at all; Feeling as failure or let family down - not at all.; Trouble in concentration - not at all.; Being restless - not at all.; Thought of hurting self - not at all.; Difficulty level of depression - not at all.; Support - i have a supportive family.; Frequency of get out with fmaily / friends - often.; Any living will - yes; Can share more information - Not ok to share more information.; RISK ASSESSMENT: MODERATE RISK; ;"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-18T16:29:29.443+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RiskAssessment",
+    "id": "91bddb96-540d-46e3-878f-a140c74c2cf3",
+    "status": "final",
+    "subject": {
+      "reference": "Patient/d4ee16b5-b92f-4f33-8e70-b3dabaee4ed4"
+    },
+    "occurrenceDateTime": "2020-09-18",
+    "performer": {
+      "reference": "Practitioner/Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "reasonReference": [
+      {
+        "reference": "DocumentReference/5c4a0a5b-0ff3-4e74-8ce9-4491b5486177",
+        "type": "DocumentReference",
+        "display": "Health Risk Assessment"
+      }
+    ],
+    "note": [
+      {
+        "text": "9-18-2020:16:31:6; Patient approached for Chronic care management, health risk assessment. ; The overall health is fair.; The no. of prescriptions taking  7-10.; medication status is yes.; The heath of mouth and teeth is fair.; Dentist visits ? yes.; Emergency room in last 6 months is 0.; Hospital admissions in last 6 months is 0.; Tobacco use is no.; Alcoholic drinks in past year is 0.; i don't use other substances, help for any other type of substance abuse.; servings of fruits and vegetables is 3-4.; servings of fiber and whole grain foods is 1-2.; servings of meat, fish or other protein is 1-2.; servings of fried or high-fat food is 0.; servings of sugar-sweetened drinks is 1-2.; Weekly exercise days are 0.; Exercise duration is .; Exercise duration is i don't exercise.; Intense of exercise is .; Intense of exercise is i don't exercise.; Hours of sleep is 7-10.; yes, snoring.; sometimes, felt sleepy during daytime.; Functional status is use the telephone,make meals,housework,take medications,handle funds.; Activities without help - bath,dress,eat,walk,transfer (in/out of chairs, etc.),use the restroom.; no, leakage of urine.; Ability to walk around is 0-5 mins; Assistive devices used i don't need assistive devices.; Trouble with balance  - Trouble with balance; Fallen in last six month - Not fallen in past.; Problem with vision, yes.; Eye glasses or contact lenses - Using eyeglasses or contact leses; Problem with hearing is yes.; Hearing aids - Using hearing aids.; Pain status in past 2 weeks - sometimes.; Pain at .; Pain at neck & spine,chest,shoulder,upper back,lower back,arm.; Treating pain with .; Treating pain with medication.; Pain level is .; Pain level is 4-7.; Living Status - with my spouse or other family.; Smoke alarm status - yes.; yes to fasten seatbelts.; Interest or pleasure in doing things is not at all.; depressed or hopeless - not at all; Staying asleep or sleep too much - not at all.; Feeling tired - not at all.; Poor appetite - not at all; Feeling as failure or let family down - not at all.; Trouble in concentration - not at all.; Being restless - not at all.; Thought of hurting self - not at all.; Difficulty level of depression - not at all.; Support - i have a supportive family.; Frequency of get out with fmaily / friends - often.; Any living will - yes; Can share more information - Not ok to share more information.; RISK ASSESSMENT: MODERATE RISK; ;"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-18T16:33:52.065+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RiskAssessment",
+    "id": "956a5581-9956-4607-b067-668fff2ae530",
+    "status": "final",
+    "subject": {
+      "reference": "Patient/2fbe19c4-52ef-4a95-8e3c-25ef21d4dd1a"
+    },
+    "occurrenceDateTime": "2020-09-18",
+    "performer": {
+      "reference": "Practitioner/Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "reasonReference": [
+      {
+        "reference": "DocumentReference/7b88b504-6fb1-4888-8fc9-1cbebc45bb29",
+        "type": "DocumentReference",
+        "display": "Health Risk Assessment"
+      }
+    ],
+    "note": [
+      {
+        "text": "9-18-2020:23:30:10; Patient approached for Chronic care management, health risk assessment. ; The overall health is fair.; The no. of prescriptions taking  7-10.; medication status is yes.; The heath of mouth and teeth is fair.; Dentist visits ? yes.; Emergency room in last 6 months is 0.; Hospital admissions in last 6 months is 0.; Tobacco use is no.; Alcoholic drinks in past year is 0.; i don't use other substances, help for any other type of substance abuse.; servings of fruits and vegetables is 1-2.; servings of fiber and whole grain foods is 1-2.; servings of meat, fish or other protein is 3-4.; servings of fried or high-fat food is 1-2.; servings of sugar-sweetened drinks is 1-2.; Weekly exercise days are 0.; Exercise duration is .; Exercise duration is i don't exercise.; Intense of exercise is .; Intense of exercise is i don't exercise.; Hours of sleep is 4-6.; yes, snoring.; sometimes, felt sleepy during daytime.; Functional status is shop for groceries,drive/use public transport,use the telephone,make meals,housework,take medications,handle funds.; Activities without help - bath,dress,eat,walk,transfer (in/out of chairs, etc.),use the restroom.; yes, leakage of urine.; Ability to walk around is more than 1 hour; Assistive devices used i don't need assistive devices.; Trouble with balance  - No trouble with balance; Fallen in last six month - Not fallen in past.; Problem with vision, yes.; Eye glasses or contact lenses - Using eyeglasses or contact leses; Problem with hearing is no.; Hearing aids - Not using any hearing devices.; Pain status in past 2 weeks - most times.; Pain at .; Pain at shoulder.; Treating pain with .; Treating pain with other.; Pain level is .; Pain level is 4-7.; Living Status - alone.; Smoke alarm status - yes.; yes to fasten seatbelts.; Interest or pleasure in doing things is more the half the days.; depressed or hopeless - more the half the days; Staying asleep or sleep too much - more the half the days.; Feeling tired - more the half the days.; Poor appetite - more the half the days; Feeling as failure or let family down - not at all.; Trouble in concentration - not at all.; Being restless - not at all.; Thought of hurting self - not at all.; Difficulty level of depression - not at all.; Support - i have supportive friends.; Frequency of get out with fmaily / friends - sometimes.; Any living will - yes; Can share more information - Not ok to share more information.; RISK ASSESSMENT: MODERATE RISK; ;"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-18T23:36:47.007+00:00",
+      "versionId": "1"
+    }
+  }
+]

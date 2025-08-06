@@ -1,0 +1,317 @@
+[
+  {
+    "resourceType": "Procedure",
+    "id": "a7c45445-6bcf-4283-95d5-6cea91b1097c",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2021-07-22T13:49:58.764+00:00",
+      "tag": [
+        {
+          "system": "https://akosmd.com",
+          "code": "surgical-history"
+        }
+      ]
+    },
+    "status": "completed",
+    "code": {
+      "coding": [
+        {
+          "display": "cholecystectomy"
+        }
+      ],
+      "text": "cholecystectomy"
+    },
+    "subject": {
+      "reference": "Patient/bb4bdcbe-c01b-4e6f-ad1d-bb61789572da"
+    },
+    "performedDateTime": "2009-01-22",
+    "recorder": {
+      "reference": "Practitioner/e83b0dea-8e5a-4757-9a26-f345f00a5e00",
+      "display": "Cynthia Khan"
+    }
+  },
+  {
+    "resourceType": "Procedure",
+    "id": "d6568f1f-485d-4336-8bb1-f6039169c75d",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-07-22T13:50:56.924+00:00",
+      "tag": [
+        {
+          "system": "https://akosmd.com",
+          "code": "surgical-history"
+        }
+      ]
+    },
+    "status": "completed",
+    "code": {
+      "coding": [
+        {
+          "display": "hysterectomy"
+        }
+      ],
+      "text": "hysterectomy"
+    },
+    "subject": {
+      "reference": "Patient/bb4bdcbe-c01b-4e6f-ad1d-bb61789572da"
+    },
+    "performedDateTime": "2017-01-01",
+    "recorder": {
+      "reference": "Practitioner/e83b0dea-8e5a-4757-9a26-f345f00a5e00",
+      "display": "Cynthia Khan"
+    }
+  },
+  {
+    "resourceType": "Procedure",
+    "id": "4d233046-fe9f-4115-b849-10aed0e2fab2",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-07-22T19:30:56.849+00:00",
+      "tag": [
+        {
+          "system": "https://akosmd.com",
+          "code": "surgical-history"
+        }
+      ]
+    },
+    "status": "completed",
+    "code": {
+      "coding": [
+        {
+          "display": "hysterotomy"
+        }
+      ],
+      "text": "hysterotomy"
+    },
+    "subject": {
+      "reference": "Patient/7d0e70d1-ad9b-4729-a3aa-af97a580b322"
+    },
+    "recorder": {
+      "reference": "Practitioner/ab525bc2-90bd-4c9d-bae2-b84088984cf7",
+      "display": "Patricia Tavera"
+    }
+  },
+  {
+    "resourceType": "Procedure",
+    "id": "60d2f6a1-79ff-4240-af7e-360591c87d8d",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-07-22T19:31:16.89+00:00",
+      "tag": [
+        {
+          "system": "https://akosmd.com",
+          "code": "surgical-history"
+        }
+      ]
+    },
+    "status": "completed",
+    "code": {
+      "coding": [
+        {
+          "display": "right elbow rebuilt"
+        }
+      ],
+      "text": "right elbow rebuilt"
+    },
+    "subject": {
+      "reference": "Patient/7d0e70d1-ad9b-4729-a3aa-af97a580b322"
+    },
+    "recorder": {
+      "reference": "Practitioner/ab525bc2-90bd-4c9d-bae2-b84088984cf7",
+      "display": "Patricia Tavera"
+    }
+  },
+  {
+    "resourceType": "Procedure",
+    "id": "1e1d2d75-9e32-45f8-bfc0-dbf576db18c1",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-07-26T22:28:14.77+00:00",
+      "tag": [
+        {
+          "system": "https://akosmd.com",
+          "code": "surgical-history"
+        }
+      ]
+    },
+    "status": "completed",
+    "code": {
+      "coding": [
+        {
+          "display": "hernia sx"
+        }
+      ],
+      "text": "hernia sx"
+    },
+    "subject": {
+      "reference": "Patient/8b225ce9-3492-4b3d-b3cb-74856991103b"
+    },
+    "recorder": {
+      "reference": "Practitioner/e83b0dea-8e5a-4757-9a26-f345f00a5e00",
+      "display": "Cynthia Khan"
+    },
+    "note": [
+      {
+        "text": "<p>hernia  sx two times goin and belly button</p>"
+      }
+    ]
+  },
+  {
+    "resourceType": "Procedure",
+    "id": "ba214e1d-4ff1-4ffe-8df5-93195ad6c3e4",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2021-07-27T20:21:01.628+00:00",
+      "tag": [
+        {
+          "system": "https://akosmd.com",
+          "code": "surgical-history"
+        }
+      ]
+    },
+    "status": "completed",
+    "code": {
+      "coding": [
+        {
+          "display": "Appendectomy"
+        }
+      ],
+      "text": "Appendectomy"
+    },
+    "subject": {
+      "reference": "Patient/fa85233c-95de-4a1f-909b-8a97d01a1718"
+    },
+    "performedDateTime": "2015-10-20",
+    "recorder": {
+      "reference": "Practitioner/af205f30-ddd6-4552-aea3-1b552fb6d86e",
+      "display": "Margaret Benson"
+    }
+  },
+  {
+    "resourceType": "Procedure",
+    "id": "41cdf8f4-7c06-4c02-80b4-59046af4241d",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-07-29T21:30:16.697+00:00",
+      "tag": [
+        {
+          "system": "https://akosmd.com",
+          "code": "surgical-history"
+        }
+      ]
+    },
+    "status": "completed",
+    "code": {
+      "coding": [
+        {
+          "display": "knee replacement"
+        }
+      ],
+      "text": "knee replacement"
+    },
+    "subject": {
+      "reference": "Patient/df3fe40c-04d4-47dd-ab02-214143c6e5da"
+    },
+    "recorder": {
+      "reference": "Practitioner/e83b0dea-8e5a-4757-9a26-f345f00a5e00",
+      "display": "Cynthia Khan"
+    },
+    "note": [
+      {
+        "text": "<p>3 years ago and 7 years ago</p>"
+      }
+    ]
+  },
+  {
+    "resourceType": "Procedure",
+    "id": "69cdf8cb-e2da-4801-b076-5fc9857a6b9c",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-08-02T17:07:29.004+00:00",
+      "tag": [
+        {
+          "system": "https://akosmd.com",
+          "code": "surgical-history"
+        }
+      ]
+    },
+    "status": "completed",
+    "code": {
+      "coding": [
+        {
+          "display": "Hip replacement {L}"
+        }
+      ],
+      "text": "Hip replacement {L}"
+    },
+    "subject": {
+      "reference": "Patient/58525e02-cf72-4138-b0a6-73d1453b84b9"
+    },
+    "performedDateTime": "2019-09-05",
+    "recorder": {
+      "reference": "Practitioner/af205f30-ddd6-4552-aea3-1b552fb6d86e",
+      "display": "Margaret Benson"
+    }
+  },
+  {
+    "resourceType": "Procedure",
+    "id": "73a8fe41-0527-410b-a402-860d1915ebf9",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-08-02T18:08:21.228+00:00",
+      "tag": [
+        {
+          "system": "https://akosmd.com",
+          "code": "surgical-history"
+        }
+      ]
+    },
+    "status": "completed",
+    "code": {
+      "coding": [
+        {
+          "display": "L KNEE SX"
+        }
+      ],
+      "text": "L KNEE SX"
+    },
+    "subject": {
+      "reference": "Patient/33f9cfb2-28a7-40fe-85f3-b3a3f94d0c5a"
+    },
+    "performedDateTime": "1998",
+    "recorder": {
+      "reference": "Practitioner/3f5f0c0e-5881-4a72-9446-0110ac499fce"
+    }
+  },
+  {
+    "resourceType": "Procedure",
+    "id": "c425d54e-09f9-4f8e-8676-977d1ce1b166",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-08-03T18:35:09.753+00:00",
+      "tag": [
+        {
+          "system": "https://akosmd.com",
+          "code": "surgical-history"
+        }
+      ]
+    },
+    "status": "completed",
+    "code": {
+      "coding": [
+        {
+          "display": "(L) hip replacement"
+        }
+      ],
+      "text": "(L) hip replacement"
+    },
+    "subject": {
+      "reference": "Patient/460c6fe2-4ccd-4c57-ab54-12f6d03da173"
+    },
+    "performedDateTime": "2021-04-21",
+    "recorder": {
+      "reference": "Practitioner/af205f30-ddd6-4552-aea3-1b552fb6d86e",
+      "display": "Margaret Benson"
+    }
+  }
+]

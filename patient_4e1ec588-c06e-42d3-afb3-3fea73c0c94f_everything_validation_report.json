@@ -1,0 +1,36 @@
+{
+  "patient_id": "4e1ec588-c06e-42d3-afb3-3fea73c0c94f",
+  "export_method": "everything",
+  "migration_summary": {
+    "total_resources": 18,
+    "uploaded_successfully": 18,
+    "failed_uploads": 0,
+    "duration_seconds": 10.17758584022522
+  },
+  "resource_counts": {
+    "fetched": {
+      "Patient": 1,
+      "Organization": 1,
+      "Task": 7,
+      "Condition": 2,
+      "Encounter": 1,
+      "DocumentReference": 4,
+      "Practitioner": 2
+    },
+    "uploaded": {
+      "Organization": 1,
+      "Practitioner": 2,
+      "Patient": 1,
+      "Condition": 2,
+      "DocumentReference": 4,
+      "Encounter": 1,
+      "Task": 7
+    }
+  },
+  "validation_fixes": {
+    "added_missing_div": 9,
+    "removed_broken_contained_refs": 4
+  },
+  "failed_fetches": [],
+  "failed_uploads": []
+}

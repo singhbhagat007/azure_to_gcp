@@ -1,0 +1,364 @@
+[
+  {
+    "resourceType": "CarePlan",
+    "id": "aabe8d38-0d17-4313-8446-11e4a677c533",
+    "status": "active",
+    "intent": "plan",
+    "subject": {
+      "reference": "Group",
+      "display": "Test"
+    },
+    "meta": {
+      "lastUpdated": "2020-04-29T21:14:59.749+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "CarePlan",
+    "id": "9946ca9b-0ecb-41d5-b35a-6ab87ac3a1a1",
+    "status": "active",
+    "intent": "plan",
+    "subject": {
+      "reference": "Group",
+      "display": "Akos and Sedera"
+    },
+    "meta": {
+      "lastUpdated": "2020-05-01T16:59:36.418+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "CarePlan",
+    "id": "05e08a47-763b-4867-ad70-8d0b43e37eca",
+    "status": "active",
+    "intent": "plan",
+    "subject": {
+      "reference": "Group",
+      "display": "N/A"
+    },
+    "meta": {
+      "lastUpdated": "2020-05-27T10:35:11.829+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "CarePlan",
+    "id": "44c056ec-00d5-4e2f-9d48-93a2828adc8a",
+    "status": "active",
+    "intent": "plan",
+    "subject": {
+      "reference": "Group",
+      "display": "N/A"
+    },
+    "meta": {
+      "lastUpdated": "2020-06-17T00:56:55.512+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "CarePlan",
+    "id": "1245cfe7-913b-46ca-bc31-cec1ea866f82",
+    "status": "active",
+    "intent": "plan",
+    "subject": {
+      "reference": "Group",
+      "display": "N/A"
+    },
+    "meta": {
+      "lastUpdated": "2020-06-17T01:01:11.13+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "CarePlan",
+    "id": "88118df4-1666-4b78-ae2d-fbf54fc490f6",
+    "status": "active",
+    "intent": "plan",
+    "subject": {
+      "reference": "Group",
+      "display": "Benefit Management, LLC"
+    },
+    "meta": {
+      "lastUpdated": "2020-06-26T13:01:55.938+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "CarePlan",
+    "id": "091bf287-4fe1-44fd-a5ae-36e7fe40e780",
+    "status": "active",
+    "intent": "plan",
+    "subject": {
+      "reference": "Group",
+      "display": "N/A"
+    },
+    "meta": {
+      "lastUpdated": "2020-07-05T23:47:39.123+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "CarePlan",
+    "id": "b54d8ed8-8a06-4148-9905-069b0da9d82d",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2021-02-18T10:15:34.817+00:00"
+    },
+    "contained": [
+      {
+        "resourceType": "Goal",
+        "lifecycleStatus": "proposed",
+        "description": {
+          "text": "Education provided to patient include:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAn intake of appropriate fluids\n\nAvoiding heavy meals after 6 pm\n\nAvoiding caffeinne after 6 pm\n\nEncouraging physical activities\n\nEncouraging a consistent daily schedule to promote rest and sleep."
+        },
+        "startDate": "2020-10-05",
+        "target": [
+          {
+            "detailString": "N/A"
+          },
+          {
+            "detailString": "N/A"
+          },
+          {
+            "dueDate": "2020-10-05"
+          }
+        ],
+        "statusDate": "2021-01-13",
+        "addresses": [
+          {
+            "display": "Patient will obtain appropriate amount of sleep"
+          }
+        ],
+        "outcomeCode": [
+          {
+            "coding": [
+              {
+                "system": "http://akosmd.com",
+                "code": "New Goal",
+                "display": "New Goal"
+              }
+            ],
+            "text": "New Goal"
+          }
+        ]
+      }
+    ],
+    "status": "completed",
+    "intent": "plan",
+    "title": "Patient will obtain appropriate amount of sleep",
+    "description": "<p>Education provided to patient include:</p><p><br></p><p><br></p><p><br></p><p><br></p><ul><li>An intake of appropriate fluids</li><li>Avoiding heavy meals after 6 pm</li><li>Avoiding caffeinne after 6 pm</li><li>Encouraging physical activities</li><li>Encouraging a consistent daily schedule to promote rest and sleep.</li></ul>",
+    "subject": {
+      "reference": "Patient/f9063201-a506-41eb-ba7d-6abc3c0a96bc"
+    },
+    "period": {
+      "start": "2020-10-05"
+    },
+    "created": "2021-01-13",
+    "author": {
+      "reference": "Practitioner/130ba630-584b-4b67-9423-665937a71a81",
+      "display": "Robin Yanes"
+    },
+    "activity": [
+      {
+        "detail": {
+          "status": "scheduled",
+          "scheduledString": "2021-01-13",
+          "performer": [
+            {
+              "reference": "Practitioner/130ba630-584b-4b67-9423-665937a71a81",
+              "display": "Robin Yanes"
+            }
+          ]
+        }
+      },
+      {
+        "detail": {
+          "status": "completed",
+          "scheduledString": "2021-01-13"
+        }
+      },
+      {
+        "detail": {
+          "status": "cancelled",
+          "scheduledString": "2021-01-13"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "CarePlan",
+    "id": "d3aedee9-01bd-4921-a68e-1a4fce34c8b0",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2021-02-18T09:30:38.333+00:00"
+    },
+    "contained": [
+      {
+        "resourceType": "Goal",
+        "lifecycleStatus": "proposed",
+        "description": {
+          "text": "Dementia- Patient is currently unable to function in routine ADL's-Caregiver (daughter) will assist with routine daily schedule that patient can follow/Patient will experience less frustration by having clothes laid out on bed for her to dress, meals will be simple and prepped for her to eat, decrease amount of choices to prevent agitation/ continue Memantine as directed by PCP.\n\nHTN- Patient will decrease salt intake by continuing medication regimen, not adding salt to food, decreasing saturated fat (butter, fatty meats, whole milk ) and replacing them with canola, olive, or sunflower oil. Patient will increase intake of fish and or tuna (Omega-3 fatty foods). Patient will also continue taking Lisinopril, Amlodipine, and Hydralizine as directed by pcp.\n\nVertigo-Patient will decrease foods rich in&nbsp;sodium,&nbsp;like soy sauce, chips, and canned foods to worsen vertigo symptoms. Patient will obtain optimal amount of sleep. Decrease amount of motion. Anemia-Patient will increase a diet with iron-rich foods that can include liver, salmon, fortified cereals, and spinach. Patient to begin light exercise regimen of 1-2 times per week to increase energy and will slowly increase every 2 weeks as health permits\n\nPain- Patient will begin light stretching exercises with Care givers assistance in the morning (education to be sent to patient via mail),  Care giver will monitor facial grimacing or moaning if patient is unable to verbalize pain, Care giver will assist patient in applying hot/cold pack to knees for pain.\n\nADL's-Positive reinforcement from Care giver/family when Adl accomplished, use of walker to lesson possibility of falls when attempting to perform adl (order to be requested for DME via provider), promote independence"
+        },
+        "startDate": "2020-10-15",
+        "target": [
+          {
+            "detailString": "N/A"
+          },
+          {
+            "detailString": "N/A"
+          },
+          {
+            "dueDate": "2020-10-15"
+          }
+        ],
+        "statusDate": "2020-10-15",
+        "addresses": [
+          {
+            "display": "Dementia/HTN/Vertigo/Anemia/Pain/Adl's"
+          }
+        ],
+        "outcomeCode": [
+          {
+            "coding": [
+              {
+                "system": "http://akosmd.com",
+                "code": "New Goal",
+                "display": "New Goal"
+              }
+            ],
+            "text": "New Goal"
+          }
+        ]
+      }
+    ],
+    "status": "active",
+    "intent": "plan",
+    "title": "Dementia/HTN/Vertigo/Anemia/Pain/Adl's",
+    "description": "<p>Dementia- Patient is currently unable to function in routine ADL's-Caregiver (daughter) will assist with routine daily schedule that patient can follow/Patient will experience less frustration by having clothes laid out on bed for her to dress, meals will be simple and prepped for her to eat, decrease amount of choices to prevent agitation/ continue Memantine as directed by PCP.</p><p>HTN- Patient will decrease salt intake by continuing medication regimen, not adding salt to food, decreasing saturated fat (butter, fatty meats, whole milk ) and replacing them with canola, olive, or sunflower oil. Patient will increase intake of fish and or tuna (Omega-3 fatty foods). Patient will also continue taking Lisinopril, Amlodipine, and Hydralizine as directed by pcp.</p><p>Vertigo-Patient will decrease foods rich in&nbsp;sodium,&nbsp;like soy sauce, chips, and canned foods to worsen vertigo symptoms. Patient will obtain optimal amount of sleep. Decrease amount of motion. Anemia-Patient will increase a diet with iron-rich foods that can include liver, salmon, fortified cereals, and spinach. Patient to begin light exercise regimen of 1-2 times per week to increase energy and will slowly increase every 2 weeks as health permits</p><p>Pain- Patient will begin light stretching exercises with Care givers assistance in the morning (education to be sent to patient via mail),  Care giver will monitor facial grimacing or moaning if patient is unable to verbalize pain, Care giver will assist patient in applying hot/cold pack to knees for pain.</p><p>ADL's-Positive reinforcement from Care giver/family when Adl accomplished, use of walker to lesson possibility of falls when attempting to perform adl (order to be requested for DME via provider), promote independence</p>",
+    "subject": {
+      "reference": "Patient/b137c195-9153-4615-88ff-48b8406b7c70"
+    },
+    "period": {
+      "start": "2020-10-15"
+    },
+    "created": "2020-10-15",
+    "author": {
+      "reference": "Practitioner/63931e9f-0e41-4d39-b3cd-f3d9e40fd346",
+      "display": "Maria Carrillo"
+    },
+    "activity": [
+      {
+        "detail": {
+          "status": "scheduled",
+          "scheduledString": "2020-10-15",
+          "performer": [
+            {
+              "reference": "Practitioner/63931e9f-0e41-4d39-b3cd-f3d9e40fd346",
+              "display": "Maria Carrillo"
+            }
+          ]
+        }
+      },
+      {
+        "detail": {
+          "status": "completed",
+          "scheduledString": "2020-10-15"
+        }
+      },
+      {
+        "detail": {
+          "status": "cancelled",
+          "scheduledString": "2020-10-15"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "CarePlan",
+    "id": "7bb0e75d-ac3d-49f4-b6d5-af8e9eaf3e1e",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2021-02-18T10:15:34.829+00:00"
+    },
+    "contained": [
+      {
+        "resourceType": "Goal",
+        "lifecycleStatus": "proposed",
+        "description": {
+          "text": "HTN-Patient will reduce salt intake by not salting food at table/diet should include sweet potatoes, greens tomatoes, fish, grains (whole wheat, oats, barley), and fruits. (hypertension nutritional education to be mailed to pt). continue with Losartan.\n\nHDL deficiency- Follow low sodium diet and increase more fruits and vegetables (approx. 7-10 servings per day), incorporate exercise ,begin with walking 15-20 min/daily for the 1st month and slowly taper up in time,\n\nChronic Anemia-incorporate lean red meat, fish, chicken. and green leafy greens.\n\nInsomnia-Decrease the amount of caffeine intake in the evening hours. Patient to download app on phone that plays soothing nature/ocean sounds. Continue taking Ambien as prescribed by PCP."
+        },
+        "startDate": "2020-10-15",
+        "target": [
+          {
+            "detailString": "N/A"
+          },
+          {
+            "detailString": "N/A"
+          },
+          {
+            "dueDate": "2020-10-15"
+          }
+        ],
+        "statusDate": "2021-01-12",
+        "addresses": [
+          {
+            "display": "HTN/HDL deficiency/Chronic Anemia/Insomnia"
+          }
+        ],
+        "outcomeCode": [
+          {
+            "coding": [
+              {
+                "system": "http://akosmd.com",
+                "code": "New Goal",
+                "display": "New Goal"
+              }
+            ],
+            "text": "New Goal"
+          }
+        ]
+      }
+    ],
+    "status": "completed",
+    "intent": "plan",
+    "title": "HTN/HDL deficiency/Chronic Anemia/Insomnia",
+    "description": "<ul><li>HTN-Patient will reduce salt intake by not salting food at table/diet should include sweet potatoes, greens tomatoes, fish, grains (whole wheat, oats, barley), and fruits. (hypertension nutritional education to be mailed to pt). continue with Losartan.</li><li>HDL deficiency- Follow low sodium diet and increase more fruits and vegetables (approx. 7-10 servings per day), incorporate exercise ,begin with walking 15-20 min/daily for the 1st month and slowly taper up in time,</li><li>Chronic Anemia-incorporate lean red meat, fish, chicken. and green leafy greens.</li><li>Insomnia-Decrease the amount of caffeine intake in the evening hours. Patient to download app on phone that plays soothing nature/ocean sounds. Continue taking Ambien as prescribed by PCP.</li></ul>",
+    "subject": {
+      "reference": "Patient/2cd4b5f0-e477-48fd-a8f4-74c39fd31840"
+    },
+    "period": {
+      "start": "2020-10-15"
+    },
+    "created": "2021-01-12",
+    "author": {
+      "reference": "Practitioner/c81cfa2b-dca1-46de-9368-2272997e7075",
+      "display": "Summer Fala"
+    },
+    "activity": [
+      {
+        "detail": {
+          "status": "scheduled",
+          "scheduledString": "2021-01-12",
+          "performer": [
+            {
+              "reference": "Practitioner/c81cfa2b-dca1-46de-9368-2272997e7075",
+              "display": "Summer Fala"
+            }
+          ]
+        }
+      },
+      {
+        "detail": {
+          "status": "completed",
+          "scheduledString": "2021-01-12"
+        }
+      },
+      {
+        "detail": {
+          "status": "cancelled",
+          "scheduledString": "2021-01-12"
+        }
+      }
+    ]
+  }
+]

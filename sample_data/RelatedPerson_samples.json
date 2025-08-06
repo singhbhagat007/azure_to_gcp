@@ -1,0 +1,522 @@
+[
+  {
+    "resourceType": "RelatedPerson",
+    "id": "7e8d56de-6ae2-4ce8-b66c-b838c991471e",
+    "active": true,
+    "patient": {
+      "reference": "Patient/18d63c8e-8e52-4b9f-bf8a-26aa2979fa06",
+      "type": "Patient"
+    },
+    "relationship": [
+      {
+        "coding": [
+          {
+            "code": "ONESELF",
+            "display": "self"
+          }
+        ]
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "HEPNER",
+        "given": [
+          "AMY"
+        ]
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "use": "home"
+      },
+      {
+        "system": "email",
+        "use": "home"
+      }
+    ],
+    "birthDate": "1973-06-06T00:00:00.000000Z",
+    "address": [
+      {
+        "use": "home",
+        "type": "both",
+        "city": "TEMPE",
+        "state": "AZ",
+        "postalCode": "85283"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-07T09:28:45.345+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RelatedPerson",
+    "id": "4a30cea1-3e7e-4522-baee-c85707914ce0",
+    "active": true,
+    "patient": {
+      "reference": "Patient/fa8272e9-4df7-4438-ab0f-1986d617faf6",
+      "type": "Patient"
+    },
+    "relationship": [
+      {
+        "coding": [
+          {
+            "code": "ONESELF",
+            "display": "self"
+          }
+        ]
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "GULLA",
+        "given": [
+          "ELANA"
+        ]
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "use": "home"
+      },
+      {
+        "system": "email",
+        "use": "home"
+      }
+    ],
+    "birthDate": "1980-05-02T00:00:00.000000Z",
+    "address": [
+      {
+        "use": "home",
+        "type": "both",
+        "city": "SAN TAN VALLEY",
+        "state": "AZ",
+        "postalCode": "85140"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-07T09:28:45.321+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RelatedPerson",
+    "id": "a61bea49-12c6-415a-b907-c42c5a6c67ec",
+    "active": true,
+    "patient": {
+      "reference": "Patient/18d63c8e-8e52-4b9f-bf8a-26aa2979fa06",
+      "type": "Patient"
+    },
+    "relationship": [
+      {
+        "coding": [
+          {
+            "code": "ONESELF",
+            "display": "self"
+          }
+        ]
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "HEPNER",
+        "given": [
+          "AMY"
+        ]
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "use": "home"
+      },
+      {
+        "system": "email",
+        "use": "home"
+      }
+    ],
+    "birthDate": "1973-06-06T00:00:00.000000Z",
+    "address": [
+      {
+        "use": "home",
+        "type": "both",
+        "city": "TEMPE",
+        "state": "AZ",
+        "postalCode": "85283"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-07T09:28:46.023+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RelatedPerson",
+    "id": "62a2a696-b3bc-4a66-a3b2-a90b163cb98f",
+    "active": true,
+    "patient": {
+      "reference": "Patient/38cf3570-30df-4ab8-97c3-4b151a954520",
+      "type": "Patient"
+    },
+    "relationship": [
+      {
+        "coding": [
+          {
+            "code": "ONESELF",
+            "display": "self"
+          }
+        ]
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "GASSMAN",
+        "given": [
+          "AMY"
+        ]
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "use": "home"
+      },
+      {
+        "system": "email",
+        "use": "home"
+      }
+    ],
+    "birthDate": "1987-11-05T00:00:00.000000Z",
+    "address": [
+      {
+        "use": "home",
+        "type": "both",
+        "city": "SCOTTSDALE",
+        "state": "AZ",
+        "postalCode": "85257"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-07T09:28:46.116+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RelatedPerson",
+    "id": "169c5cde-823a-46f4-b7a2-ced2508b05f1",
+    "active": true,
+    "patient": {
+      "reference": "Patient/6e07203a-7cce-4e1b-80aa-88368b1a3ec1",
+      "type": "Patient"
+    },
+    "relationship": [
+      {
+        "coding": [
+          {
+            "code": "ONESELF",
+            "display": "self"
+          }
+        ]
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "PIETRZAK",
+        "given": [
+          "BRITNEY"
+        ]
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "use": "home"
+      },
+      {
+        "system": "email",
+        "use": "home"
+      }
+    ],
+    "birthDate": "1991-06-14T00:00:00.000000Z",
+    "address": [
+      {
+        "use": "home",
+        "type": "both",
+        "city": "GILBERT",
+        "state": "AZ",
+        "postalCode": "85295"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-07T09:28:46.316+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RelatedPerson",
+    "id": "1bef4acc-4c97-4611-9c8e-0b6c22e4fb6d",
+    "active": true,
+    "patient": {
+      "reference": "Patient/1a40588b-b153-4d96-9967-07742dbd7e1b",
+      "type": "Patient"
+    },
+    "relationship": [
+      {
+        "coding": [
+          {
+            "code": "ONESELF",
+            "display": "self"
+          }
+        ]
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "JOHNSON",
+        "given": [
+          "CARLIN"
+        ]
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "use": "home"
+      },
+      {
+        "system": "email",
+        "use": "home"
+      }
+    ],
+    "birthDate": "1995-03-19T00:00:00.000000Z",
+    "address": [
+      {
+        "use": "home",
+        "type": "both",
+        "city": "FOUNTAIN HILLS",
+        "state": "AZ",
+        "postalCode": "85268"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-07T09:28:46.432+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RelatedPerson",
+    "id": "da3312bd-4ba1-42a6-9f64-d5d64690405c",
+    "active": true,
+    "patient": {
+      "reference": "Patient/6e07203a-7cce-4e1b-80aa-88368b1a3ec1",
+      "type": "Patient"
+    },
+    "relationship": [
+      {
+        "coding": [
+          {
+            "code": "ONESELF",
+            "display": "self"
+          }
+        ]
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "PIETRZAK",
+        "given": [
+          "BRITNEY"
+        ]
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "use": "home"
+      },
+      {
+        "system": "email",
+        "use": "home"
+      }
+    ],
+    "birthDate": "1991-06-14T00:00:00.000000Z",
+    "address": [
+      {
+        "use": "home",
+        "type": "both",
+        "city": "GILBERT",
+        "state": "AZ",
+        "postalCode": "85295"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-07T09:28:46.549+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RelatedPerson",
+    "id": "20f7568e-575c-4dfe-a486-416b8f350eb9",
+    "active": true,
+    "patient": {
+      "reference": "Patient/ce7cc7c2-3394-4bee-b95d-4a6f02e14193",
+      "type": "Patient"
+    },
+    "relationship": [
+      {
+        "coding": [
+          {
+            "code": "ONESELF",
+            "display": "self"
+          }
+        ]
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "RIVAS",
+        "given": [
+          "BRANDON"
+        ]
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "use": "home"
+      },
+      {
+        "system": "email",
+        "use": "home"
+      }
+    ],
+    "birthDate": "1995-09-23T00:00:00.000000Z",
+    "address": [
+      {
+        "use": "home",
+        "type": "both",
+        "city": "GILBERT",
+        "state": "AZ",
+        "postalCode": "85297"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-07T09:28:47.204+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RelatedPerson",
+    "id": "e62acd7e-b02a-491e-acac-15c4362b0638",
+    "active": true,
+    "patient": {
+      "reference": "Patient/2312ad88-0584-4b55-b1e6-1d519e26cc0a",
+      "type": "Patient"
+    },
+    "relationship": [
+      {
+        "coding": [
+          {
+            "code": "ONESELF",
+            "display": "self"
+          }
+        ]
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "MARINER",
+        "given": [
+          "ELENI"
+        ]
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "use": "home"
+      },
+      {
+        "system": "email",
+        "use": "home"
+      }
+    ],
+    "birthDate": "1992-05-05T00:00:00.000000Z",
+    "address": [
+      {
+        "use": "home",
+        "type": "both",
+        "city": "GILBERT",
+        "state": "AZ",
+        "postalCode": "85234"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-07T09:28:46.502+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "RelatedPerson",
+    "id": "4974d006-cf3f-4c26-9d8d-89ed9f191724",
+    "active": true,
+    "patient": {
+      "reference": "Patient/684298e9-798b-4547-8a82-80267e7dc7fc",
+      "type": "Patient"
+    },
+    "relationship": [
+      {
+        "coding": [
+          {
+            "code": "ONESELF",
+            "display": "self"
+          }
+        ]
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "BUNCE",
+        "given": [
+          "AMY"
+        ]
+      }
+    ],
+    "telecom": [
+      {
+        "system": "phone",
+        "use": "home"
+      },
+      {
+        "system": "email",
+        "use": "home"
+      }
+    ],
+    "birthDate": "1991-12-07T00:00:00.000000Z",
+    "address": [
+      {
+        "use": "home",
+        "type": "both",
+        "city": "CHANDLER",
+        "state": "AZ",
+        "postalCode": "85226"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-07T09:28:47.29+00:00",
+      "versionId": "1"
+    }
+  }
+]

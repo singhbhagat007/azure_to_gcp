@@ -1,0 +1,120 @@
+[
+  {
+    "resourceType": "Organization",
+    "id": "3554df22-fea8-4cef-8c36-6d97e1eb6277",
+    "active": true,
+    "name": "FMO",
+    "meta": {
+      "lastUpdated": "2019-12-09T13:50:05.744+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Organization",
+    "id": "a6bf269e-efc6-4556-9e7d-4c8324ba77fc",
+    "active": true,
+    "name": "General Agent",
+    "meta": {
+      "lastUpdated": "2019-12-09T13:50:12.113+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Organization",
+    "id": "3fffcf92-34b0-4a0d-a750-f063ec79d9c4",
+    "active": true,
+    "name": "Arizona Benefits Plans Inc.",
+    "meta": {
+      "lastUpdated": "2019-12-09T13:50:50.679+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Organization",
+    "id": "aaf1c6ff-3e4d-4e69-ba17-223ff105aafb",
+    "active": true,
+    "name": "Premier Senior Living",
+    "partOf": {
+      "reference": "Organization/f001f29a-2dae-4022-8cde-049250af6141"
+    },
+    "meta": {
+      "lastUpdated": "2020-01-15T01:59:36.62+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Organization",
+    "id": "fdc3a05f-1936-465e-9b43-a6592d033c3d",
+    "active": true,
+    "name": "Camp Verde",
+    "partOf": {
+      "reference": "Organization/a47de8bf-f8a6-4791-9047-a5b6b732f727"
+    },
+    "meta": {
+      "lastUpdated": "2020-03-03T12:17:32.155+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Organization",
+    "id": "09314561-5361-4a4d-92f1-4668a06327d7",
+    "active": true,
+    "name": "1st Pet Vet",
+    "partOf": {
+      "reference": "Organization/a47de8bf-f8a6-4791-9047-a5b6b732f727"
+    },
+    "meta": {
+      "lastUpdated": "2020-04-01T07:17:29.312+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Organization",
+    "id": "1ba16991-24e9-438d-ac7e-3da6b4632ec7",
+    "active": true,
+    "name": "Shared Health Alliance",
+    "partOf": {
+      "reference": "Organization/a47de8bf-f8a6-4791-9047-a5b6b732f727"
+    },
+    "meta": {
+      "lastUpdated": "2020-04-17T15:18:26.285+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Organization",
+    "id": "7e873b76-276d-4963-aec3-e8a8b110f0be",
+    "active": true,
+    "name": "PureHealth - Individuals & Families",
+    "partOf": {
+      "reference": "Organization/a3186ce6-fe40-4552-863e-4ce2972f5c4a"
+    },
+    "meta": {
+      "lastUpdated": "2020-05-06T14:02:00.639+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Organization",
+    "id": "a2f6e2b8-13d1-4625-bd70-595aaa9d9ec0",
+    "active": true,
+    "name": "Precise Logistical",
+    "partOf": {
+      "reference": "Organization/3fffcf92-34b0-4a0d-a750-f063ec79d9c4"
+    },
+    "meta": {
+      "lastUpdated": "2020-06-16T02:19:14.751+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Organization",
+    "id": "ddf3d0b4-4dec-4cee-a3ef-6ad756bab69f",
+    "active": true,
+    "name": "Complete Benefit Administrators",
+    "meta": {
+      "lastUpdated": "2020-07-03T09:26:29.488+00:00",
+      "versionId": "1"
+    }
+  }
+]

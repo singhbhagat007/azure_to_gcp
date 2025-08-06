@@ -1,0 +1,488 @@
+[
+  {
+    "resourceType": "MessageHeader",
+    "id": "47106713-d695-603f-7d50-6dacb8cb3797",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2022-03-29T19:19:20.221+00:00",
+      "security": [
+        {
+          "system": "http://example.com/v2-to-fhirconverter/security-label",
+          "display": "PROD"
+        }
+      ],
+      "tag": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0103",
+          "code": "P"
+        }
+      ]
+    },
+    "eventCoding": {
+      "system": "http://terminology.hl7.org/CodeSystem/v2-0003",
+      "code": "A08",
+      "display": "ADT^A08"
+    },
+    "destination": [
+      {
+        "_endpoint": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+              "valueCode": "unknown"
+            }
+          ]
+        },
+        "receiver": {
+          "reference": "Organization/59c886a9-ff74-c0ae-a6ed-4df38e799a15"
+        }
+      }
+    ],
+    "sender": {
+      "reference": "Organization/f3d89b2d-48d7-c5e9-25e8-be4052c50446"
+    },
+    "source": {
+      "name": "HEALTHSHARE",
+      "_endpoint": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "unknown"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "resourceType": "MessageHeader",
+    "id": "2106fe2e-4d27-a0be-d7b5-f893bcdaa30e",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2022-03-29T18:36:20.019+00:00",
+      "tag": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0103",
+          "code": "P"
+        }
+      ]
+    },
+    "eventCoding": {
+      "system": "http://terminology.hl7.org/CodeSystem/v2-0003",
+      "code": "A03",
+      "display": "ADT^A03"
+    },
+    "destination": [
+      {
+        "_endpoint": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+              "valueCode": "unknown"
+            }
+          ]
+        },
+        "receiver": {
+          "reference": "Organization/59c886a9-ff74-c0ae-a6ed-4df38e799a15"
+        }
+      }
+    ],
+    "sender": {
+      "reference": "Organization/c09e6b13-1442-cb25-d17d-d0c3fb4b5e21"
+    },
+    "source": {
+      "name": "HEALTHSHARE",
+      "_endpoint": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "unknown"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "resourceType": "MessageHeader",
+    "id": "62af43cf-ba8a-c446-c194-bb19c553080d",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2022-03-29T18:36:21.559+00:00",
+      "tag": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0103",
+          "code": "P"
+        }
+      ]
+    },
+    "eventCoding": {
+      "system": "http://terminology.hl7.org/CodeSystem/v2-0003",
+      "code": "A08",
+      "display": "ADT^A08"
+    },
+    "destination": [
+      {
+        "_endpoint": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+              "valueCode": "unknown"
+            }
+          ]
+        },
+        "receiver": {
+          "reference": "Organization/59c886a9-ff74-c0ae-a6ed-4df38e799a15"
+        }
+      }
+    ],
+    "sender": {
+      "reference": "Organization/4b50b1c1-f343-f849-681a-bedfc85c580f"
+    },
+    "source": {
+      "name": "HEALTHSHARE",
+      "_endpoint": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "unknown"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "resourceType": "MessageHeader",
+    "id": "cd05deaf-228c-6b15-109c-052928c5cb4d",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2022-03-29T18:36:23.169+00:00",
+      "tag": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0103",
+          "code": "P"
+        }
+      ]
+    },
+    "eventCoding": {
+      "system": "http://terminology.hl7.org/CodeSystem/v2-0003",
+      "code": "A08",
+      "display": "ADT^A08"
+    },
+    "destination": [
+      {
+        "_endpoint": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+              "valueCode": "unknown"
+            }
+          ]
+        },
+        "receiver": {
+          "reference": "Organization/59c886a9-ff74-c0ae-a6ed-4df38e799a15"
+        }
+      }
+    ],
+    "sender": {
+      "reference": "Organization/c257b4b0-2a67-35db-fbd0-bf44e4a973f6"
+    },
+    "source": {
+      "name": "HEALTHSHARE",
+      "_endpoint": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "unknown"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "resourceType": "MessageHeader",
+    "id": "9d043bab-7a99-431f-c4ce-ed159ba023c7",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2022-03-29T18:36:24.679+00:00",
+      "tag": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0103",
+          "code": "P"
+        }
+      ]
+    },
+    "eventCoding": {
+      "system": "http://terminology.hl7.org/CodeSystem/v2-0003",
+      "code": "A08",
+      "display": "ADT^A08"
+    },
+    "destination": [
+      {
+        "_endpoint": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+              "valueCode": "unknown"
+            }
+          ]
+        },
+        "receiver": {
+          "reference": "Organization/59c886a9-ff74-c0ae-a6ed-4df38e799a15"
+        }
+      }
+    ],
+    "sender": {
+      "reference": "Organization/2df09331-75c2-49e3-10de-338136a852ef"
+    },
+    "source": {
+      "name": "HEALTHSHARE",
+      "_endpoint": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "unknown"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "resourceType": "MessageHeader",
+    "id": "2991ab86-af00-5552-29a8-d7c444329307",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2022-03-29T18:36:26.271+00:00",
+      "tag": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0103",
+          "code": "P"
+        }
+      ]
+    },
+    "eventCoding": {
+      "system": "http://terminology.hl7.org/CodeSystem/v2-0003",
+      "code": "A08",
+      "display": "ADT^A08"
+    },
+    "destination": [
+      {
+        "_endpoint": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+              "valueCode": "unknown"
+            }
+          ]
+        },
+        "receiver": {
+          "reference": "Organization/59c886a9-ff74-c0ae-a6ed-4df38e799a15"
+        }
+      }
+    ],
+    "sender": {
+      "reference": "Organization/2df09331-75c2-49e3-10de-338136a852ef"
+    },
+    "source": {
+      "name": "HEALTHSHARE",
+      "_endpoint": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "unknown"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "resourceType": "MessageHeader",
+    "id": "2041e6c1-f213-7d2a-2714-31318b82a359",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2022-03-29T18:36:27.847+00:00",
+      "tag": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0103",
+          "code": "P"
+        }
+      ]
+    },
+    "eventCoding": {
+      "system": "http://terminology.hl7.org/CodeSystem/v2-0003",
+      "code": "A08",
+      "display": "ADT^A08"
+    },
+    "destination": [
+      {
+        "_endpoint": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+              "valueCode": "unknown"
+            }
+          ]
+        },
+        "receiver": {
+          "reference": "Organization/59c886a9-ff74-c0ae-a6ed-4df38e799a15"
+        }
+      }
+    ],
+    "sender": {
+      "reference": "Organization/2df09331-75c2-49e3-10de-338136a852ef"
+    },
+    "source": {
+      "name": "HEALTHSHARE",
+      "_endpoint": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "unknown"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "resourceType": "MessageHeader",
+    "id": "a1069ca7-ebf8-5487-99c4-7f5da4ca8775",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2022-03-29T18:36:29.893+00:00",
+      "tag": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0103",
+          "code": "P"
+        }
+      ]
+    },
+    "eventCoding": {
+      "system": "http://terminology.hl7.org/CodeSystem/v2-0003",
+      "code": "A04",
+      "display": "ADT^A04"
+    },
+    "destination": [
+      {
+        "_endpoint": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+              "valueCode": "unknown"
+            }
+          ]
+        },
+        "receiver": {
+          "reference": "Organization/59c886a9-ff74-c0ae-a6ed-4df38e799a15"
+        }
+      }
+    ],
+    "sender": {
+      "reference": "Organization/fef40381-271e-99e6-601e-6bbd0edfde7b"
+    },
+    "source": {
+      "name": "HEALTHSHARE",
+      "_endpoint": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "unknown"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "resourceType": "MessageHeader",
+    "id": "27779556-d9c5-b74e-d8cf-5eb996c0e7ba",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2022-03-29T18:36:32.664+00:00",
+      "tag": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0103",
+          "code": "P"
+        }
+      ]
+    },
+    "eventCoding": {
+      "system": "http://terminology.hl7.org/CodeSystem/v2-0003",
+      "code": "A08",
+      "display": "ADT^A08"
+    },
+    "destination": [
+      {
+        "_endpoint": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+              "valueCode": "unknown"
+            }
+          ]
+        },
+        "receiver": {
+          "reference": "Organization/59c886a9-ff74-c0ae-a6ed-4df38e799a15"
+        }
+      }
+    ],
+    "sender": {
+      "reference": "Organization/fef40381-271e-99e6-601e-6bbd0edfde7b"
+    },
+    "source": {
+      "name": "HEALTHSHARE",
+      "_endpoint": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "unknown"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "resourceType": "MessageHeader",
+    "id": "13e70721-d670-c8a3-8fdf-c2795d03317a",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2022-03-29T18:36:35.813+00:00",
+      "tag": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0103",
+          "code": "P"
+        }
+      ]
+    },
+    "eventCoding": {
+      "system": "http://terminology.hl7.org/CodeSystem/v2-0003",
+      "code": "A04",
+      "display": "ADT^A04"
+    },
+    "destination": [
+      {
+        "_endpoint": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+              "valueCode": "unknown"
+            }
+          ]
+        },
+        "receiver": {
+          "reference": "Organization/59c886a9-ff74-c0ae-a6ed-4df38e799a15"
+        }
+      }
+    ],
+    "sender": {
+      "reference": "Organization/c09e6b13-1442-cb25-d17d-d0c3fb4b5e21"
+    },
+    "source": {
+      "name": "HEALTHSHARE",
+      "_endpoint": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "unknown"
+          }
+        ]
+      }
+    }
+  }
+]

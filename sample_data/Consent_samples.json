@@ -1,0 +1,614 @@
+[
+  {
+    "resourceType": "Consent",
+    "id": "53c4ef58-aa96-4234-91bb-be5f58affbaa",
+    "meta": {
+      "versionId": "18",
+      "lastUpdated": "2022-05-17T23:16:31.414+00:00"
+    },
+    "extension": [
+      {
+        "valueString": "{\"willParticipate\":false,\"isDetailedMessage\":true,\"fullname0\":\"Martina Jackson\",\"fullname1\":\"\",\"relationship0\":\"Care Navigator\",\"relationship1\":\"Authorized Representative\",\"willParticipateToRPM\":false,\"willParticipateDate\":\"2022-05-17T16:16:10-07:00\",\"willParticipateToRPMDate\":\"2022-05-17T16:16:10-07:00\"}"
+      }
+    ],
+    "status": "rejected",
+    "scope": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "patient-privacy"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "59284-0"
+          }
+        ]
+      },
+      {
+        "coding": [
+          {
+            "system": "enrollment-type"
+          }
+        ]
+      }
+    ],
+    "patient": {
+      "reference": "Patient/b27a732a-8506-48b3-960c-05fd521c0b1c"
+    },
+    "dateTime": "2022-05-17T16:16:27-07:00",
+    "performer": [
+      {
+        "reference": "Practitioner/ad73660b-4ead-46c0-9833-09141242d4be",
+        "display": "Martina Jackson"
+      }
+    ],
+    "sourceReference": {
+      "reference": "DocumentReference/888221f2-d386-4c5c-8b43-81361ce22e4b"
+    },
+    "policyRule": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "OPTIN"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Consent",
+    "id": "ae803d1f-5b9e-4ee5-9936-59f022d53818",
+    "meta": {
+      "versionId": "9",
+      "lastUpdated": "2022-06-09T21:24:04.321+00:00"
+    },
+    "extension": [
+      {
+        "valueString": "{\"willParticipate\":false,\"isDetailedMessage\":true,\"fullname0\":\"Jasmin Samaniego\",\"fullname1\":\"\",\"relationship0\":\"Care Navigator\",\"relationship1\":\"\",\"willParticipateToRPM\":false,\"willParticipateDate\":\"2022-06-09T14:23:46-07:00\",\"willParticipateToRPMDate\":\"2022-06-09T14:23:46-07:00\"}"
+      }
+    ],
+    "status": "rejected",
+    "scope": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "patient-privacy"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "59284-0"
+          }
+        ]
+      },
+      {
+        "coding": [
+          {
+            "system": "enrollment-type"
+          }
+        ]
+      }
+    ],
+    "patient": {
+      "reference": "Patient/3aa50810-56e2-444b-8308-07a70c683201"
+    },
+    "dateTime": "2022-06-09T14:23:59-07:00",
+    "performer": [
+      {
+        "reference": "Practitioner/4125b71b-169e-48e1-8849-c0d17782e712",
+        "display": "Jasmin Samaniego"
+      }
+    ],
+    "sourceReference": {
+      "reference": "DocumentReference/a0e6e5cb-217f-41d4-bc58-f32308ee21c0"
+    },
+    "policyRule": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "OPTIN"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Consent",
+    "id": "38bfd9e8-2d7a-4050-a52c-884fcdc1d295",
+    "meta": {
+      "versionId": "12",
+      "lastUpdated": "2022-06-09T22:35:33.684+00:00"
+    },
+    "extension": [
+      {
+        "valueString": "{\"willParticipate\":false,\"willParticipateToRPM\":false,\"isDetailedMessage\":true,\"fullname0\":\"Jasmin Samaniego\",\"fullname1\":\"\",\"relationship0\":\"Care Navigator\",\"relationship1\":\"Care Navigator\",\"willParticipateToPCM\":false,\"willParticipateToPCMDate\":\"2022-06-09T15:35:10-07:00\",\"willParticipateDate\":\"2022-06-09T15:35:10-07:00\",\"willParticipateToRPMDate\":\"2022-06-09T15:35:10-07:00\"}"
+      }
+    ],
+    "status": "rejected",
+    "scope": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "patient-privacy"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "59284-0"
+          }
+        ]
+      },
+      {
+        "coding": [
+          {
+            "system": "enrollment-type"
+          }
+        ]
+      }
+    ],
+    "patient": {
+      "reference": "Patient/ab1e7fe4-15c8-4c08-9e56-c9c6c67237d7"
+    },
+    "dateTime": "2022-06-09T15:35:28-07:00",
+    "performer": [
+      {
+        "reference": "Practitioner/4125b71b-169e-48e1-8849-c0d17782e712",
+        "display": "Jasmin Samaniego"
+      }
+    ],
+    "sourceReference": {
+      "reference": "DocumentReference/3758c42c-ec34-454c-abea-bb39e240a8cb"
+    },
+    "policyRule": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "OPTIN"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Consent",
+    "id": "0ba53650-342f-4027-91e5-2a76553841c8",
+    "meta": {
+      "versionId": "8",
+      "lastUpdated": "2021-08-03T15:44:41.504+00:00"
+    },
+    "extension": [
+      {
+        "valueString": "{\"willParticipate\":false,\"willParticipateToRPM\":false,\"isDetailedMessage\":true,\"fullname0\":\"Martina Jackson\",\"fullname1\":\"Iliana Martinez\",\"relationship0\":\"Care Navigator\",\"relationship1\":\"Authorized Representative\",\"willParticipateToPCM\":false,\"willParticipateToVirtualVisitConsent\":false,\"willParticipateToDisclosePatientInfo\":false,\"willParticipateDate\":\"2021-07-27T09:41:13-07:00\",\"willParticipateToPCMDate\":\"2021-07-27T09:41:13-07:00\",\"willParticipateToRPMDate\":\"2021-07-27T09:41:13-07:00\"}"
+      }
+    ],
+    "status": "rejected",
+    "scope": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "patient-privacy"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "59284-0"
+          }
+        ]
+      },
+      {
+        "coding": [
+          {
+            "system": "enrollment-type"
+          }
+        ]
+      }
+    ],
+    "patient": {
+      "reference": "Patient/f2f8e62e-6374-4aee-b9bd-ce816da25f6c"
+    },
+    "dateTime": "2021-08-03T08:44:36-07:00",
+    "performer": [
+      {
+        "reference": "Practitioner/ad73660b-4ead-46c0-9833-09141242d4be",
+        "display": "Martina Jackson"
+      }
+    ],
+    "sourceReference": {
+      "reference": "DocumentReference/fc68de87-7cd7-4a35-9f18-a3619b24f8d4"
+    },
+    "policyRule": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "OPTIN"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Consent",
+    "id": "9f81a20c-6a17-40dd-b522-19e77972fc08",
+    "meta": {
+      "versionId": "5",
+      "lastUpdated": "2022-06-10T16:09:55.687+00:00"
+    },
+    "extension": [
+      {
+        "valueString": "{\"willParticipate\":false,\"willParticipateToRPM\":false,\"isDetailedMessage\":true,\"fullname0\":\"Jasmin Samaniego\",\"fullname1\":\"\",\"relationship0\":\"Care Navigator\",\"relationship1\":\"\",\"willParticipateDate\":\"2022-06-10T09:09:39-07:00\",\"willParticipateToRPMDate\":\"2022-06-10T09:09:39-07:00\"}"
+      }
+    ],
+    "status": "rejected",
+    "scope": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "patient-privacy"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "59284-0"
+          }
+        ]
+      },
+      {
+        "coding": [
+          {
+            "system": "enrollment-type"
+          }
+        ]
+      }
+    ],
+    "patient": {
+      "reference": "Patient/45a4e043-3401-4615-a802-7f9b134c8c08"
+    },
+    "dateTime": "2022-06-10T09:09:52-07:00",
+    "performer": [
+      {
+        "reference": "Practitioner/4125b71b-169e-48e1-8849-c0d17782e712",
+        "display": "Jasmin Samaniego"
+      }
+    ],
+    "sourceReference": {
+      "reference": "DocumentReference/161a2839-b0c3-4f42-9306-d940f2ce77d2"
+    },
+    "policyRule": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "OPTIN"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Consent",
+    "id": "a6a9d1ed-9296-42f3-ad0b-4c0b0a3aae84",
+    "meta": {
+      "versionId": "51",
+      "lastUpdated": "2021-01-25T04:16:38.846+00:00"
+    },
+    "extension": [
+      {
+        "valueBase64Binary": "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"
+      },
+      {
+        "valueString": "{\"willParticipate\":true,\"willParticipateToRPM\":true,\"isDetailedMessage\":true,\"fullname0\":\"Akos Test\",\"fullname1\":\"Akos Test\",\"relationship0\":\"Care Giver Representative\",\"relationship1\":\"Care Navigator\"}"
+      }
+    ],
+    "identifier": [
+      {
+        "use": "usual",
+        "type": {
+          "coding": [
+            {
+              "system": "http://fhir-portal.akosmd.com",
+              "code": "consent"
+            }
+          ],
+          "text": "consent"
+        },
+        "system": "urn:oid:fhir-portal-consent",
+        "value": "RPM,CCM"
+      }
+    ],
+    "status": "active",
+    "scope": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "patient-privacy"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "59284-0"
+          }
+        ]
+      }
+    ],
+    "patient": {
+      "reference": "Patient/fb727989-f61e-4fb8-a500-9c4e262ac7d5"
+    },
+    "dateTime": "2021-01-25T12:16:32+08:00",
+    "performer": [
+      {
+        "reference": "Practitioner/5502fcab-eff8-4aa6-83e1-26480389b689",
+        "display": "IT Support"
+      }
+    ],
+    "sourceReference": {
+      "reference": "DocumentReference/aa5ddb2c-82b7-47dd-b369-716424c97331"
+    },
+    "policyRule": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "OPTIN"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Consent",
+    "id": "2d16efa7-27ed-4df9-a60e-1ceaf4f198fb",
+    "meta": {
+      "versionId": "6",
+      "lastUpdated": "2022-06-09T19:54:39.288+00:00"
+    },
+    "extension": [
+      {
+        "valueString": "{\"willParticipate\":false,\"willParticipateToRPM\":false,\"isDetailedMessage\":true,\"fullname0\":\"Jasmin Samaniego\",\"fullname1\":\"\",\"relationship0\":\"Care Navigator\",\"relationship1\":\"Care Navigator\",\"willParticipateDate\":\"2022-06-09T12:54:09-07:00\",\"willParticipateToRPMDate\":\"2022-06-09T12:54:09-07:00\"}"
+      }
+    ],
+    "status": "rejected",
+    "scope": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "patient-privacy"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "59284-0"
+          }
+        ]
+      },
+      {
+        "coding": [
+          {
+            "system": "enrollment-type"
+          }
+        ]
+      }
+    ],
+    "patient": {
+      "reference": "Patient/24b6884b-5b34-4272-9355-a7613c131a8f"
+    },
+    "dateTime": "2022-06-09T12:54:35-07:00",
+    "performer": [
+      {
+        "reference": "Practitioner/4125b71b-169e-48e1-8849-c0d17782e712",
+        "display": "Jasmin Samaniego"
+      }
+    ],
+    "sourceReference": {
+      "reference": "DocumentReference/2ffccbbb-88b3-4290-b8da-6a02ba18bf72"
+    },
+    "policyRule": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "OPTIN"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Consent",
+    "id": "c9757ab7-9549-4bf2-8bd1-559b9a7afe20",
+    "meta": {
+      "versionId": "5",
+      "lastUpdated": "2022-06-09T19:49:52.988+00:00"
+    },
+    "extension": [
+      {
+        "valueString": "{\"willParticipate\":false,\"willParticipateToRPM\":false,\"isDetailedMessage\":true,\"fullname0\":\"Jasmin Samaniego\",\"fullname1\":\"\",\"relationship0\":\"Care Navigator\",\"relationship1\":\"\",\"willParticipateDate\":\"2022-06-09T12:49:31-07:00\",\"willParticipateToRPMDate\":\"2022-06-09T12:49:31-07:00\"}"
+      }
+    ],
+    "status": "rejected",
+    "scope": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "patient-privacy"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "59284-0"
+          }
+        ]
+      },
+      {
+        "coding": [
+          {
+            "system": "enrollment-type"
+          }
+        ]
+      }
+    ],
+    "patient": {
+      "reference": "Patient/4ed01b74-6566-4a26-bbd4-7edd10b950fd"
+    },
+    "dateTime": "2022-06-09T12:49:47-07:00",
+    "performer": [
+      {
+        "reference": "Practitioner/4125b71b-169e-48e1-8849-c0d17782e712",
+        "display": "Jasmin Samaniego"
+      }
+    ],
+    "sourceReference": {
+      "reference": "DocumentReference/92162288-a72e-473f-8046-ad9d6e2f7fcb"
+    },
+    "policyRule": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "OPTIN"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Consent",
+    "id": "42c4f51e-2205-4df6-9956-bc48d05a34d2",
+    "meta": {
+      "versionId": "7",
+      "lastUpdated": "2022-06-09T18:22:23.175+00:00"
+    },
+    "extension": [
+      {
+        "valueString": "{\"willParticipate\":false,\"willParticipateToRPM\":false,\"isDetailedMessage\":true,\"fullname0\":\"Jasmin Samaniego\",\"fullname1\":\"\",\"relationship0\":\"Care Navigator\",\"relationship1\":\"\",\"willParticipateDate\":\"2022-06-09T11:20:43-07:00\",\"willParticipateToRPMDate\":\"2022-06-09T11:20:43-07:00\"}"
+      }
+    ],
+    "status": "rejected",
+    "scope": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "patient-privacy"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "59284-0"
+          }
+        ]
+      },
+      {
+        "coding": [
+          {
+            "system": "enrollment-type"
+          }
+        ]
+      }
+    ],
+    "patient": {
+      "reference": "Patient/29aa692e-0e17-45ff-a429-1fb04f562910"
+    },
+    "dateTime": "2022-06-09T11:22:17-07:00",
+    "performer": [
+      {
+        "reference": "Practitioner/4125b71b-169e-48e1-8849-c0d17782e712",
+        "display": "Jasmin Samaniego"
+      }
+    ],
+    "sourceReference": {
+      "reference": "DocumentReference/5bf93021-0652-485f-bb4e-8131ff6fdace"
+    },
+    "policyRule": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "OPTIN"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Consent",
+    "id": "dba83370-aade-4f86-aa9d-d22ee84dc3c3",
+    "meta": {
+      "versionId": "5",
+      "lastUpdated": "2022-06-09T22:25:58.26+00:00"
+    },
+    "extension": [
+      {
+        "valueString": "{\"willParticipate\":false,\"willParticipateToRPM\":false,\"isDetailedMessage\":true,\"fullname0\":\"Jasmin Samaniego\",\"fullname1\":\"\",\"relationship0\":\"Care Navigator\",\"relationship1\":\"\",\"willParticipateDate\":\"2022-06-09T15:25:15-07:00\",\"willParticipateToRPMDate\":\"2022-06-09T15:25:15-07:00\"}"
+      }
+    ],
+    "status": "rejected",
+    "scope": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "patient-privacy"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "59284-0"
+          }
+        ]
+      },
+      {
+        "coding": [
+          {
+            "system": "enrollment-type"
+          }
+        ]
+      }
+    ],
+    "patient": {
+      "reference": "Patient/ec068d6d-c1f5-46f8-b822-eb0fcb5afa2c"
+    },
+    "dateTime": "2022-06-09T15:25:53-07:00",
+    "performer": [
+      {
+        "reference": "Practitioner/4125b71b-169e-48e1-8849-c0d17782e712",
+        "display": "Jasmin Samaniego"
+      }
+    ],
+    "sourceReference": {
+      "reference": "DocumentReference/13aa8b2b-c3e1-4e78-a882-51f246f075ce"
+    },
+    "policyRule": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "OPTIN"
+        }
+      ]
+    }
+  }
+]

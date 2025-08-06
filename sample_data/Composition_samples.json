@@ -1,0 +1,342 @@
+[
+  {
+    "resourceType": "Composition",
+    "id": "5c537b81-3a62-4572-a4a2-de631da42ac9",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-03-17T14:18:27.788+00:00"
+    },
+    "text": {
+      "status": "generated",
+      "div": "<div><p>Test secure note</p></div>"
+    },
+    "status": "amended",
+    "type": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "34109-9",
+          "display": "Note"
+        }
+      ]
+    },
+    "subject": {
+      "reference": "Patient/4b5da9a0-bc12-4109-91b2-d45062ac034b",
+      "display": "Alice McCarthy"
+    },
+    "date": "2021-03-17",
+    "author": [
+      {
+        "reference": "Practitioner/21aff4e7-fbcb-4066-9a4c-acdb535b6cb4",
+        "display": "Geneva Flandez Nurse"
+      }
+    ],
+    "title": "Secure Note"
+  },
+  {
+    "resourceType": "Composition",
+    "id": "6ca8c1f8-c4fb-4ae7-a31d-2b6d6928623e",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-03-24T16:55:48.492+00:00"
+    },
+    "text": {
+      "status": "generated",
+      "div": "<div><p>patient has POA- wife </p><p>pt not allowed to make major decisions due to health conditions. </p><p><br></p></div>"
+    },
+    "status": "amended",
+    "type": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "34109-9",
+          "display": "Note"
+        }
+      ]
+    },
+    "subject": {
+      "reference": "Patient/30195306-330e-44ef-92b1-f52ee838e7a6",
+      "display": "Michael Brownen"
+    },
+    "date": "2021-03-24",
+    "author": [
+      {
+        "reference": "Practitioner/fe725189-f71c-4d9a-b882-dd09ed8b51fb",
+        "display": "Liliana Martinez"
+      }
+    ],
+    "title": "Secure Note"
+  },
+  {
+    "resourceType": "Composition",
+    "id": "7016b07e-127f-4975-83f5-e9a023d77ad9",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-03-31T23:36:09.868+00:00"
+    },
+    "text": {
+      "status": "generated",
+      "div": "<div><p>practice does not have CCM/RPM as of 3/31</p></div>"
+    },
+    "status": "amended",
+    "type": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "34109-9",
+          "display": "Note"
+        }
+      ]
+    },
+    "subject": {
+      "reference": "Patient/daac8c45-6054-4ced-8656-62c04f504fd6",
+      "display": "FRANK VUKUSICH"
+    },
+    "date": "2021-03-31",
+    "author": [
+      {
+        "reference": "Practitioner/af86562f-6245-48bc-baaa-b0431a8f8639",
+        "display": "Michelle Waller"
+      }
+    ],
+    "title": "Secure Note"
+  },
+  {
+    "resourceType": "Composition",
+    "id": "a757c668-1b32-4748-af24-8cdd38c43c04",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-03-31T23:37:27.452+00:00"
+    },
+    "text": {
+      "status": "generated",
+      "div": "<div><p>*** PRACTICE HAS NO CCM/RPM CONTRACT ***</p></div>"
+    },
+    "status": "amended",
+    "type": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "34109-9",
+          "display": "Note"
+        }
+      ]
+    },
+    "subject": {
+      "reference": "Patient/61395bfd-f5e7-4fca-949f-e078f80209c0",
+      "display": "CARMEN MARTINEZ"
+    },
+    "date": "2021-03-31",
+    "author": [
+      {
+        "reference": "Practitioner/af86562f-6245-48bc-baaa-b0431a8f8639",
+        "display": "Michelle Waller"
+      }
+    ],
+    "title": "Secure Note"
+  },
+  {
+    "resourceType": "Composition",
+    "id": "88d46923-67dd-4586-b471-51773dece38a",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-04-02T22:54:41.092+00:00"
+    },
+    "text": {
+      "status": "generated",
+      "div": "<div><p>NO CCM RPM CONTRACT</p></div>"
+    },
+    "status": "amended",
+    "type": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "34109-9",
+          "display": "Note"
+        }
+      ]
+    },
+    "subject": {
+      "reference": "Patient/c2eafb03-9aaa-42e0-9381-cc9f6aed251e",
+      "display": "ROBERT MCNEAL"
+    },
+    "date": "2021-04-02",
+    "author": [
+      {
+        "reference": "Practitioner/af86562f-6245-48bc-baaa-b0431a8f8639",
+        "display": "Michelle Waller"
+      }
+    ],
+    "title": "Secure Note"
+  },
+  {
+    "resourceType": "Composition",
+    "id": "3c289f44-6531-4a1c-be9b-a0344fef633e",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-05-03T22:47:58.147+00:00"
+    },
+    "text": {
+      "status": "generated",
+      "div": "<div><p>Received a call from VPC member Darin Laska, 715-340-7885, DOB 10/04/1968 with questions about billing.</p><p>Thnks, Pam</p></div>"
+    },
+    "status": "amended",
+    "type": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "34109-9",
+          "display": "Note"
+        }
+      ]
+    },
+    "subject": {
+      "reference": "Patient/82910a45-9b32-4ca1-8133-59c17584908d",
+      "display": "Darin Laska"
+    },
+    "date": "2021-05-03",
+    "author": [
+      {
+        "reference": "Practitioner/null",
+        "display": "Pam Battaly"
+      }
+    ],
+    "title": "Secure Note"
+  },
+  {
+    "resourceType": "Composition",
+    "id": "7574e3a8-0093-4ca1-8b1b-98d8c34990e7",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-07-16T16:53:54.868+00:00"
+    },
+    "text": {
+      "status": "generated",
+      "div": "<div><p>Pt has been put on hospice per dr Kapur</p></div>"
+    },
+    "status": "amended",
+    "type": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "34109-9",
+          "display": "Note"
+        }
+      ]
+    },
+    "subject": {
+      "reference": "Patient/227ee060-e48d-41f2-8476-25f318a9831d",
+      "display": "GREGORY B CARTER SR"
+    },
+    "date": "2021-07-16",
+    "author": [
+      {
+        "reference": "Practitioner/e83b0dea-8e5a-4757-9a26-f345f00a5e00",
+        "display": "Cynthia Khan"
+      }
+    ],
+    "title": "Secure Note"
+  },
+  {
+    "resourceType": "Composition",
+    "id": "aab3caa1-1771-4713-a654-543c3014adda",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-08-23T13:51:15.373+00:00"
+    },
+    "text": {
+      "status": "generated",
+      "div": "<div><p>Pt. called to inform of an appointment this morning with his pulmonologist at 0930. </p></div>"
+    },
+    "status": "amended",
+    "type": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "34109-9",
+          "display": "Note"
+        }
+      ]
+    },
+    "subject": {
+      "reference": "Patient/2d674c7a-c63f-47a3-bc82-80299771a250",
+      "display": "MICHAEL PHILLIPS"
+    },
+    "date": "2021-08-23",
+    "author": [
+      {
+        "reference": "Practitioner/1133efe9-7935-4c68-81be-c76df816651e",
+        "display": "Dawna Baxter"
+      }
+    ],
+    "title": "Secure Note"
+  },
+  {
+    "resourceType": "Composition",
+    "id": "effb4dad-5fec-4f7e-9930-1f1a4f95d338",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-09-10T00:01:48.938+00:00"
+    },
+    "text": {
+      "status": "generated",
+      "div": "<div><p>Test message to swave</p></div>"
+    },
+    "status": "amended",
+    "type": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "34109-9",
+          "display": "Note"
+        }
+      ]
+    },
+    "subject": {
+      "reference": "Patient/3274c142-4249-4666-901e-88dd3db39daf",
+      "display": "William Swavely"
+    },
+    "date": "2021-09-09",
+    "author": [
+      {
+        "reference": "Practitioner/833d2041-5ee5-4d6d-98d6-8b9ab90ddbe6",
+        "display": "Bill Swavely"
+      }
+    ],
+    "title": "Secure Note"
+  },
+  {
+    "resourceType": "Composition",
+    "id": "c7064fe7-3415-480e-8e50-7c81cc7f0bee",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-01-18T22:09:50.353+00:00"
+    },
+    "text": {
+      "status": "generated",
+      "div": "<div><p>confirm if Honor Physical Therapy is Honor Health Physical Therapy</p></div>"
+    },
+    "status": "amended",
+    "type": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "34109-9",
+          "display": "Note"
+        }
+      ]
+    },
+    "subject": {
+      "reference": "Patient/2967c08a-97a0-4549-beb5-1e8d1d0c37ce",
+      "display": "Lynda Faye"
+    },
+    "date": "2022-01-18",
+    "author": [
+      {
+        "reference": "Practitioner/38330e30-1587-4918-bf42-e79c960a262f",
+        "display": "Laurie Tureck"
+      }
+    ],
+    "title": "Secure Note"
+  }
+]

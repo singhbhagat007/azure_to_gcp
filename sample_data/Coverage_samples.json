@@ -1,0 +1,724 @@
+[
+  {
+    "resourceType": "Coverage",
+    "id": "35c17b53-c148-403e-8ab0-8a285e27fe70",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2021-04-22T04:43:37.597+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "identifier": [
+      {
+        "use": "usual",
+        "type": {
+          "coding": [
+            {
+              "system": "http://fhir-portal.akosmd.com",
+              "code": "insurance-type"
+            }
+          ],
+          "text": "insurance-type"
+        },
+        "system": "urn:oid:fhir-portal-insurance-type",
+        "value": "primary"
+      }
+    ],
+    "status": "active",
+    "subscriber": {
+      "reference": "Patient/652f3ce0-0433-4069-81ba-1f230630e5e0"
+    },
+    "beneficiary": {
+      "reference": "Patient/652f3ce0-0433-4069-81ba-1f230630e5e0"
+    },
+    "dependent": "0",
+    "relationship": {
+      "coding": [
+        {
+          "code": "self"
+        }
+      ]
+    },
+    "period": {
+      "start": "2000-03-01"
+    },
+    "payor": [
+      {
+        "reference": "Organization/99d8cef5-c240-4022-8db7-8320b908cb8d"
+      }
+    ],
+    "class": [
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "group"
+            }
+          ]
+        },
+        "name": "Medicare Apricus Health DCE"
+      },
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "plan"
+            }
+          ]
+        },
+        "value": "1J09GA7TN48",
+        "name": "Medicare Apricus Health DCE"
+      }
+    ]
+  },
+  {
+    "resourceType": "Coverage",
+    "id": "abaa5152-22df-4ca1-a1f9-1c0e47fbe154",
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "subscriber": {
+      "reference": "Patient/652f3ce0-0433-4069-81ba-1f230630e5e0"
+    },
+    "beneficiary": {
+      "reference": "Patient/652f3ce0-0433-4069-81ba-1f230630e5e0"
+    },
+    "dependent": "0",
+    "relationship": {
+      "coding": [
+        {
+          "code": "self"
+        }
+      ]
+    },
+    "period": {
+      "start": "2020-09-01"
+    },
+    "payor": [
+      {
+        "reference": "Organization/4a35a459-633d-4c73-be0e-4bf5772f541a"
+      }
+    ],
+    "class": [
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "group"
+            }
+          ]
+        },
+        "name": "UHC AARP"
+      },
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "plan"
+            }
+          ]
+        },
+        "value": "02851427612",
+        "name": "UHC AARP"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-16T19:47:41.125+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Coverage",
+    "id": "f492b683-0c0c-4c49-bb1e-8460ef2be5cc",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2021-04-22T10:25:21.277+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "identifier": [
+      {
+        "use": "usual",
+        "type": {
+          "coding": [
+            {
+              "system": "http://fhir-portal.akosmd.com",
+              "code": "insurance-type"
+            }
+          ],
+          "text": "insurance-type"
+        },
+        "system": "urn:oid:fhir-portal-insurance-type",
+        "value": "primary"
+      }
+    ],
+    "status": "active",
+    "subscriber": {
+      "reference": "Patient/7be601c5-9b26-4b0f-b0fb-035723f335d5"
+    },
+    "beneficiary": {
+      "reference": "Patient/7be601c5-9b26-4b0f-b0fb-035723f335d5"
+    },
+    "dependent": "0",
+    "relationship": {
+      "coding": [
+        {
+          "code": "self"
+        }
+      ]
+    },
+    "period": {
+      "start": "2019-11-01"
+    },
+    "payor": [
+      {
+        "reference": "Organization/99d8cef5-c240-4022-8db7-8320b908cb8d"
+      }
+    ],
+    "class": [
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "group"
+            }
+          ]
+        },
+        "name": "Medicare Apricus Health DCE"
+      },
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "plan"
+            }
+          ]
+        },
+        "value": "7T55W47WT70",
+        "name": "Medicare Apricus Health DCE"
+      }
+    ]
+  },
+  {
+    "resourceType": "Coverage",
+    "id": "bc21ef5a-b627-4531-a536-2027d56e3f7a",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2021-02-19T21:10:31.005+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "identifier": [
+      {
+        "use": "usual",
+        "type": {
+          "coding": [
+            {
+              "system": "http://fhir-portal.akosmd.com",
+              "code": "insurance-type"
+            }
+          ],
+          "text": "insurance-type"
+        },
+        "system": "urn:oid:fhir-portal-insurance-type",
+        "value": "primary"
+      }
+    ],
+    "status": "active",
+    "subscriber": {
+      "reference": "Patient/7be601c5-9b26-4b0f-b0fb-035723f335d5"
+    },
+    "beneficiary": {
+      "reference": "Patient/7be601c5-9b26-4b0f-b0fb-035723f335d5"
+    },
+    "dependent": "0",
+    "relationship": {
+      "coding": [
+        {
+          "code": "self"
+        }
+      ]
+    },
+    "period": {
+      "start": "2018-07-01",
+      "end": "2021-01-31"
+    },
+    "payor": [
+      {
+        "reference": "Organization/4a35a459-633d-4c73-be0e-4bf5772f541a"
+      }
+    ],
+    "class": [
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "group"
+            }
+          ]
+        },
+        "name": "MSE AARP"
+      },
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "plan"
+            }
+          ]
+        },
+        "value": "325620137-1",
+        "name": "MSE AARP"
+      }
+    ]
+  },
+  {
+    "resourceType": "Coverage",
+    "id": "137ce482-e78f-4d21-b76b-cb96420f8772",
+    "text": {
+      "status": "generated"
+    },
+    "status": "active",
+    "subscriber": {
+      "reference": "Patient/0f84155a-95af-401f-b852-c43410f821a8"
+    },
+    "beneficiary": {
+      "reference": "Patient/0f84155a-95af-401f-b852-c43410f821a8"
+    },
+    "dependent": "0",
+    "relationship": {
+      "coding": [
+        {
+          "code": "self"
+        }
+      ]
+    },
+    "period": {
+      "start": "2020-06-01"
+    },
+    "payor": [
+      {
+        "reference": "Organization/4a35a459-633d-4c73-be0e-4bf5772f541a"
+      }
+    ],
+    "class": [
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "group"
+            }
+          ]
+        },
+        "value": "HCFAH4",
+        "name": "UHC UNITEDHEALTHCARE LIFE PRINT"
+      },
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "plan"
+            }
+          ]
+        },
+        "value": "960860901",
+        "name": "UHC UNITEDHEALTHCARE LIFE PRINT"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T21:31:19.335+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Coverage",
+    "id": "e6d8ad2e-ff56-48f3-b6fd-110eeb1ac280",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2021-04-16T16:48:20.94+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "identifier": [
+      {
+        "use": "usual",
+        "type": {
+          "coding": [
+            {
+              "system": "http://fhir-portal.akosmd.com",
+              "code": "insurance-type"
+            }
+          ],
+          "text": "insurance-type"
+        },
+        "system": "urn:oid:fhir-portal-insurance-type",
+        "value": "primary"
+      }
+    ],
+    "status": "active",
+    "subscriber": {
+      "reference": "Patient/3b1a7f13-9cb0-4f03-8010-9757a7cbb991"
+    },
+    "beneficiary": {
+      "reference": "Patient/3b1a7f13-9cb0-4f03-8010-9757a7cbb991"
+    },
+    "dependent": "0",
+    "relationship": {
+      "coding": [
+        {
+          "code": "self"
+        }
+      ]
+    },
+    "period": {
+      "start": "2000-02-01"
+    },
+    "payor": [
+      {
+        "reference": "Organization/4a35a459-633d-4c73-be0e-4bf5772f541a"
+      }
+    ],
+    "class": [
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "group"
+            }
+          ]
+        },
+        "name": "medicare"
+      },
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "plan"
+            }
+          ]
+        },
+        "value": "8UR5QD1HV70",
+        "name": "medicare"
+      }
+    ]
+  },
+  {
+    "resourceType": "Coverage",
+    "id": "2fe7fa2b-92e5-4bbc-bc5f-96c3faaacbfe",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2021-04-16T16:48:38.402+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "identifier": [
+      {
+        "use": "usual",
+        "type": {
+          "coding": [
+            {
+              "system": "http://fhir-portal.akosmd.com",
+              "code": "insurance-type"
+            }
+          ],
+          "text": "insurance-type"
+        },
+        "system": "urn:oid:fhir-portal-insurance-type",
+        "value": "secondary"
+      }
+    ],
+    "status": "active",
+    "subscriber": {
+      "reference": "Patient/3b1a7f13-9cb0-4f03-8010-9757a7cbb991"
+    },
+    "beneficiary": {
+      "reference": "Patient/3b1a7f13-9cb0-4f03-8010-9757a7cbb991"
+    },
+    "dependent": "0",
+    "relationship": {
+      "coding": [
+        {
+          "code": "self"
+        }
+      ]
+    },
+    "period": {
+      "start": "2020-09-01"
+    },
+    "payor": [
+      {
+        "reference": "Organization/4a35a459-633d-4c73-be0e-4bf5772f541a"
+      }
+    ],
+    "class": [
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "group"
+            }
+          ]
+        },
+        "value": "131192M038",
+        "name": "PHCS Unicare"
+      },
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "plan"
+            }
+          ]
+        },
+        "value": "345M76579",
+        "name": "PHCS Unicare"
+      }
+    ]
+  },
+  {
+    "resourceType": "Coverage",
+    "id": "29f1c6fc-f49b-4316-8112-8f3ecb249fec",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2021-04-28T21:26:38.373+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "identifier": [
+      {
+        "use": "usual",
+        "type": {
+          "coding": [
+            {
+              "system": "http://fhir-portal.akosmd.com",
+              "code": "insurance-type"
+            }
+          ],
+          "text": "insurance-type"
+        },
+        "system": "urn:oid:fhir-portal-insurance-type",
+        "value": "primary"
+      }
+    ],
+    "status": "active",
+    "subscriber": {
+      "reference": "Patient/e60dc246-b0d1-409a-a151-4dc3590fedf2"
+    },
+    "beneficiary": {
+      "reference": "Patient/e60dc246-b0d1-409a-a151-4dc3590fedf2"
+    },
+    "dependent": "0",
+    "relationship": {
+      "coding": [
+        {
+          "code": "self"
+        }
+      ]
+    },
+    "period": {
+      "start": "2020-09-01"
+    },
+    "payor": [
+      {
+        "reference": "Organization/4a35a459-633d-4c73-be0e-4bf5772f541a"
+      }
+    ],
+    "class": [
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "group"
+            }
+          ]
+        },
+        "value": "HCFAH4",
+        "name": "United health Care Medicare Complete AARP"
+      },
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "plan"
+            }
+          ]
+        },
+        "value": "836066301",
+        "name": "United health Care Medicare Complete AARP"
+      }
+    ]
+  },
+  {
+    "resourceType": "Coverage",
+    "id": "6449f27d-5732-4a0b-a351-ab0b5da398b8",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2021-05-27T18:32:09.66+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "identifier": [
+      {
+        "use": "usual",
+        "type": {
+          "coding": [
+            {
+              "system": "http://fhir-portal.akosmd.com",
+              "code": "insurance-type"
+            }
+          ],
+          "text": "insurance-type"
+        },
+        "system": "urn:oid:fhir-portal-insurance-type",
+        "value": "primary"
+      }
+    ],
+    "status": "active",
+    "subscriber": {
+      "reference": "Patient/20cc8bbb-e59d-4fc0-afb3-a3e01e6087fe"
+    },
+    "beneficiary": {
+      "reference": "Patient/20cc8bbb-e59d-4fc0-afb3-a3e01e6087fe"
+    },
+    "dependent": "0",
+    "relationship": {
+      "coding": [
+        {
+          "code": "self"
+        }
+      ]
+    },
+    "period": {
+      "start": "2020-03-01"
+    },
+    "payor": [
+      {
+        "reference": "Organization/4a35a459-633d-4c73-be0e-4bf5772f541a"
+      }
+    ],
+    "class": [
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "group"
+            }
+          ]
+        },
+        "name": "MEDICARE"
+      },
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "plan"
+            }
+          ]
+        },
+        "value": "1EX6XU4WX74",
+        "name": "MEDICARE"
+      }
+    ]
+  },
+  {
+    "resourceType": "Coverage",
+    "id": "4e66ff38-76e7-491d-901f-eaa959450ce4",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2021-07-19T20:53:52.141+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "identifier": [
+      {
+        "use": "usual",
+        "type": {
+          "coding": [
+            {
+              "system": "http://fhir-portal.akosmd.com",
+              "code": "insurance-type"
+            }
+          ],
+          "text": "insurance-type"
+        },
+        "system": "urn:oid:fhir-portal-insurance-type",
+        "value": "primary"
+      }
+    ],
+    "status": "active",
+    "subscriber": {
+      "reference": "Patient/f3c0678e-b665-491d-8db7-033f40802b1b"
+    },
+    "beneficiary": {
+      "reference": "Patient/f3c0678e-b665-491d-8db7-033f40802b1b"
+    },
+    "dependent": "0",
+    "relationship": {
+      "coding": [
+        {
+          "code": "self"
+        }
+      ]
+    },
+    "period": {
+      "start": "2019-09-01"
+    },
+    "payor": [
+      {
+        "reference": "Organization/4a35a459-633d-4c73-be0e-4bf5772f541a"
+      }
+    ],
+    "class": [
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "group"
+            }
+          ]
+        },
+        "name": "medicare"
+      },
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/coverage-class",
+              "code": "plan"
+            }
+          ]
+        },
+        "value": "8W04C40VV84",
+        "name": "medicare"
+      }
+    ]
+  }
+]

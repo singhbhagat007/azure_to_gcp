@@ -1,0 +1,382 @@
+[
+  {
+    "resourceType": "Encounter",
+    "id": "c588d19a-3bb8-4128-936d-2c7747ac1647",
+    "text": {
+      "status": "generated",
+      "div": "<div><br><br>7-2-2020<br><br>7-2-2020:14:20:36<br>Patient approached for COVID19 assessment. <br> Age group is greater than 75.  Having conditions of none.  Had symptoms of none.  Without other symptoms such as chest pain, abdominal pain, nausea, vomiting, diarrhea, etc..  Status of exposure to COVID-19 in the past 2 weeks is known or highly likely.  Traveled to none.  RISK ASSESSMENT: MODERATE RISK</div>"
+    },
+    "identifier": [
+      {
+        "use": "official",
+        "system": "https://integration.akosmd.com/api/fhir/encounters",
+        "value": "f71bef6e-e196-40d9-a2ee-72025f374df9"
+      }
+    ],
+    "status": "finished",
+    "class": {
+      "system": "Akos Member Portal",
+      "code": "Chatbot"
+    },
+    "type": [
+      {
+        "coding": [
+          {
+            "system": "https://member.akosmd.com",
+            "code": "1",
+            "display": "Patient-initiated encounter"
+          }
+        ]
+      }
+    ],
+    "subject": {
+      "reference": "Patient/f71bef6e-e196-40d9-a2ee-72025f374df9"
+    },
+    "meta": {
+      "lastUpdated": "2020-07-02T14:21:43.639+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "951db2fe-8fe7-42d3-96c2-2ad3d11fe51d",
+    "text": {
+      "status": "generated",
+      "div": "<div><br><br>7-2-2020<br><br>7-2-2020:14:48:18<br>Patient approached for COVID19 assessment. <br> Age group is less than 60.  Having conditions of none.  Had symptoms of cough.  Without other symptoms such as chest pain, abdominal pain, nausea, vomiting, diarrhea, etc..  Status of exposure to COVID-19 in the past 2 weeks is unknown or unsure.  Traveled to none.  RISK ASSESSMENT: MODERATE RISK</div>"
+    },
+    "identifier": [
+      {
+        "use": "official",
+        "system": "https://integration.akosmd.com/api/fhir/encounters",
+        "value": "a3e00dd1-7f66-480a-9ac4-a96daf598639"
+      }
+    ],
+    "status": "finished",
+    "class": {
+      "system": "Akos Member Portal",
+      "code": "Chatbot"
+    },
+    "type": [
+      {
+        "coding": [
+          {
+            "system": "https://member.akosmd.com",
+            "code": "1",
+            "display": "Patient-initiated encounter"
+          }
+        ]
+      }
+    ],
+    "subject": {
+      "reference": "Patient/a3e00dd1-7f66-480a-9ac4-a96daf598639"
+    },
+    "meta": {
+      "lastUpdated": "2020-07-02T14:49:20.175+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "13416e17-8552-4b15-a5ed-7e971cdc9b8b",
+    "text": {
+      "status": "generated",
+      "div": "<div><br><br>7-2-2020<br><br>7-2-2020:15:19:52<br>Patient approached for COVID19 assessment. <br> Age group is less than 60.  Having conditions of none.  Had symptoms of fever,headache,body aches.  Without other symptoms such as chest pain, abdominal pain, nausea, vomiting, diarrhea, etc..  Status of exposure to COVID-19 in the past 2 weeks is possibly.  Traveled to none.  RISK ASSESSMENT: HIGH RISK</div>"
+    },
+    "identifier": [
+      {
+        "use": "official",
+        "system": "https://integration.akosmd.com/api/fhir/encounters",
+        "value": "0b98a426-c462-4819-b3dd-57b1231ee978"
+      }
+    ],
+    "status": "finished",
+    "class": {
+      "system": "Akos Member Portal",
+      "code": "Chatbot"
+    },
+    "type": [
+      {
+        "coding": [
+          {
+            "system": "https://member.akosmd.com",
+            "code": "1",
+            "display": "Patient-initiated encounter"
+          }
+        ]
+      }
+    ],
+    "subject": {
+      "reference": "Patient/0b98a426-c462-4819-b3dd-57b1231ee978"
+    },
+    "meta": {
+      "lastUpdated": "2020-07-02T15:20:59.001+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "db4c6433-6b74-408d-9ebe-e4b6fbb1f9eb",
+    "text": {
+      "status": "generated",
+      "div": "<div><br><br>7-2-2020<br><br>7-2-2020:15:26:13<br>Patient approached for COVID19 assessment. <br> Age group is less than 60.  Having conditions of none.  Had symptoms of none.  Without other symptoms such as chest pain, abdominal pain, nausea, vomiting, diarrhea, etc..  Status of exposure to COVID-19 in the past 2 weeks is known or highly likely.  Traveled to none.  RISK ASSESSMENT: LOW RISK</div>"
+    },
+    "identifier": [
+      {
+        "use": "official",
+        "system": "https://integration.akosmd.com/api/fhir/encounters",
+        "value": "2b27a18c-f680-4d0e-a916-33c41bd7da57"
+      }
+    ],
+    "status": "finished",
+    "class": {
+      "system": "Akos Member Portal",
+      "code": "Chatbot"
+    },
+    "type": [
+      {
+        "coding": [
+          {
+            "system": "https://member.akosmd.com",
+            "code": "1",
+            "display": "Patient-initiated encounter"
+          }
+        ]
+      }
+    ],
+    "subject": {
+      "reference": "Patient/2b27a18c-f680-4d0e-a916-33c41bd7da57"
+    },
+    "meta": {
+      "lastUpdated": "2020-07-02T15:26:30.906+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "9e86328b-e5b3-43a1-8666-0ac5e633c42b",
+    "text": {
+      "status": "generated",
+      "div": "<div><br><br>7-2-2020<br><br>7-2-2020:15:26:40<br>Patient approached for COVID19 assessment. <br> Age group is less than 60.  Having conditions of none.  Had symptoms of cough,headache,body aches.  With other symptoms such as chest pain, abdominal pain, nausea, vomiting, diarrhea, etc..  Status of exposure to COVID-19 in the past 2 weeks is possibly. </div>"
+    },
+    "identifier": [
+      {
+        "use": "official",
+        "system": "https://integration.akosmd.com/api/fhir/encounters",
+        "value": "4559ca8f-631c-4688-8b07-3bfb8107ab31"
+      }
+    ],
+    "status": "finished",
+    "class": {
+      "system": "Akos Member Portal",
+      "code": "Chatbot"
+    },
+    "type": [
+      {
+        "coding": [
+          {
+            "system": "https://member.akosmd.com",
+            "code": "1",
+            "display": "Patient-initiated encounter"
+          }
+        ]
+      }
+    ],
+    "subject": {
+      "reference": "Patient/4559ca8f-631c-4688-8b07-3bfb8107ab31"
+    },
+    "meta": {
+      "lastUpdated": "2020-07-02T15:27:41.184+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "e2dd6711-dd18-47fb-bcee-a4a570137579",
+    "text": {
+      "status": "generated",
+      "div": "<div><br><br>7-2-2020<br><br>7-2-2020:15:31:53<br>Patient approached for COVID19 assessment. <br> Age group is less than 60.  Having conditions of none.  Had symptoms of fever,cough,headache,body aches.  With other symptoms such as chest pain, abdominal pain, nausea, vomiting, diarrhea, etc..  Status of exposure to COVID-19 in the past 2 weeks is known or highly likely.  Traveled to none.  RISK ASSESSMENT: HIGH RISK</div>"
+    },
+    "identifier": [
+      {
+        "use": "official",
+        "system": "https://integration.akosmd.com/api/fhir/encounters",
+        "value": "392a34f5-d18e-4618-8d38-c1488c522a18"
+      }
+    ],
+    "status": "finished",
+    "class": {
+      "system": "Akos Member Portal",
+      "code": "Chatbot"
+    },
+    "type": [
+      {
+        "coding": [
+          {
+            "system": "https://member.akosmd.com",
+            "code": "1",
+            "display": "Patient-initiated encounter"
+          }
+        ]
+      }
+    ],
+    "subject": {
+      "reference": "Patient/392a34f5-d18e-4618-8d38-c1488c522a18"
+    },
+    "meta": {
+      "lastUpdated": "2020-07-02T15:32:30.395+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "9ddcf3d4-a0d6-4aad-a4c1-de219a6ce785",
+    "text": {
+      "status": "generated",
+      "div": "<div><br><br>7-2-2020<br><br>7-2-2020:15:35:29<br>Patient approached for COVID19 assessment. <br> Age group is less than 60.  Having conditions of asthma.  Had symptoms of headache.  Without other symptoms such as chest pain, abdominal pain, nausea, vomiting, diarrhea, etc..  Status of exposure to COVID-19 in the past 2 weeks is known or highly likely.  Traveled to none.  RISK ASSESSMENT: HIGH RISK</div>"
+    },
+    "identifier": [
+      {
+        "use": "official",
+        "system": "https://integration.akosmd.com/api/fhir/encounters",
+        "value": "c34a33a0-196b-4166-9459-df5a7989a9f5"
+      }
+    ],
+    "status": "finished",
+    "class": {
+      "system": "Akos Member Portal",
+      "code": "Chatbot"
+    },
+    "type": [
+      {
+        "coding": [
+          {
+            "system": "https://member.akosmd.com",
+            "code": "1",
+            "display": "Patient-initiated encounter"
+          }
+        ]
+      }
+    ],
+    "subject": {
+      "reference": "Patient/c34a33a0-196b-4166-9459-df5a7989a9f5"
+    },
+    "meta": {
+      "lastUpdated": "2020-07-02T15:36:10.492+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "13d98791-b35a-49cc-8077-32e54e0cbadb",
+    "text": {
+      "status": "generated",
+      "div": "<div><br><br>7-2-2020<br><br>7-2-2020:15:42:18<br>Patient approached for COVID19 assessment. <br> Age group is less than 60.  Having conditions of none.  Had symptoms of none.  Without other symptoms such as chest pain, abdominal pain, nausea, vomiting, diarrhea, etc..  Status of exposure to COVID-19 in the past 2 weeks is known or highly likely.  Traveled to none.  RISK ASSESSMENT: LOW RISK</div>"
+    },
+    "identifier": [
+      {
+        "use": "official",
+        "system": "https://integration.akosmd.com/api/fhir/encounters",
+        "value": "efac3851-c2ed-47df-a3d6-a5ec17056d07"
+      }
+    ],
+    "status": "finished",
+    "class": {
+      "system": "Akos Member Portal",
+      "code": "Chatbot"
+    },
+    "type": [
+      {
+        "coding": [
+          {
+            "system": "https://member.akosmd.com",
+            "code": "1",
+            "display": "Patient-initiated encounter"
+          }
+        ]
+      }
+    ],
+    "subject": {
+      "reference": "Patient/efac3851-c2ed-47df-a3d6-a5ec17056d07"
+    },
+    "meta": {
+      "lastUpdated": "2020-07-02T15:43:13.101+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "895641ab-637d-44a9-98d0-f6a46c3ff4d5",
+    "text": {
+      "status": "generated",
+      "div": "<div><br><br>7-2-2020<br><br>7-2-2020:15:45:13<br>Patient approached for COVID19 assessment. <br> Age group is less than 60.  Having conditions of asthma.  Had symptoms of cough,headache.  Without other symptoms such as chest pain, abdominal pain, nausea, vomiting, diarrhea, etc..  Status of exposure to COVID-19 in the past 2 weeks is known or highly likely.  Traveled to none.  RISK ASSESSMENT: HIGH RISK</div>"
+    },
+    "identifier": [
+      {
+        "use": "official",
+        "system": "https://integration.akosmd.com/api/fhir/encounters",
+        "value": "b76cc350-2f7e-4845-9fc5-f5ca0e5742fd"
+      }
+    ],
+    "status": "finished",
+    "class": {
+      "system": "Akos Member Portal",
+      "code": "Chatbot"
+    },
+    "type": [
+      {
+        "coding": [
+          {
+            "system": "https://member.akosmd.com",
+            "code": "1",
+            "display": "Patient-initiated encounter"
+          }
+        ]
+      }
+    ],
+    "subject": {
+      "reference": "Patient/b76cc350-2f7e-4845-9fc5-f5ca0e5742fd"
+    },
+    "meta": {
+      "lastUpdated": "2020-07-02T15:46:12.887+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "b006fe5a-be38-480c-9589-5f719d011a2c",
+    "text": {
+      "status": "generated",
+      "div": "<div><br><br>7-2-2020<br><br>7-2-2020:15:47:38<br>Patient approached for COVID19 assessment. <br> Age group is greater than 75.  Having conditions of none.  Had symptoms of headache,body aches.  With other symptoms such as chest pain, abdominal pain, nausea, vomiting, diarrhea, etc..  Status of exposure to COVID-19 in the past 2 weeks is possibly.  Traveled to none.  RISK ASSESSMENT: HIGH RISK</div>"
+    },
+    "identifier": [
+      {
+        "use": "official",
+        "system": "https://integration.akosmd.com/api/fhir/encounters",
+        "value": "6464f331-aa93-46d9-8db9-a6dc118396e0"
+      }
+    ],
+    "status": "finished",
+    "class": {
+      "system": "Akos Member Portal",
+      "code": "Chatbot"
+    },
+    "type": [
+      {
+        "coding": [
+          {
+            "system": "https://member.akosmd.com",
+            "code": "1",
+            "display": "Patient-initiated encounter"
+          }
+        ]
+      }
+    ],
+    "subject": {
+      "reference": "Patient/6464f331-aa93-46d9-8db9-a6dc118396e0"
+    },
+    "meta": {
+      "lastUpdated": "2020-07-02T15:48:18.819+00:00",
+      "versionId": "1"
+    }
+  }
+]

@@ -1,0 +1,516 @@
+{
+  "resourceType": "Bundle",
+  "id": "584ce15d-c006-4918-9532-725d7c12e278",
+  "meta": {
+    "lastUpdated": "2025-08-05T12:27:46.4851842+00:00"
+  },
+  "type": "searchset",
+  "link": [
+    {
+      "relation": "next",
+      "url": "https://akos.azurehealthcareapis.com/Patient?_count=10&ct=RFTLroM4Ev2Xe5eMBCGQC5F6UTaGAAnhlVyg1QuSEAMJ4f0I3T0%2FNov5pPmF4aqlbi%2BsqpLPo6yy%2F%2Fef%2Fw78H7%2F%2B%2FtGVj%2BT1sf1gXF3Z%2FjtB5AVWXGtoLuDv9csvn66%2FXX36Lt6uuE%2FdO2%2F5T50ctxtRFFefDla30qdq21ug9G8Q4Cv%2BSfR%2FKkukCMBI4IBjAowA6EB1NXVKMCiOQuQ9TVMH0SELSNKmHFqwUQrQLEdHxzQaoSdOKTaPhdaF7rJ5K93OO4YYOWAizXEAZgCaYUAAmIAL0FO4gPbjQ1m2A15fBVlb%2BK4IlIVZdxQH9hBEBw8f%2FZacyOlKfU0HnAFCUEI%2BKgRhHfrFO5DU8UYCoYPxX406OpDVwmuVix5g5wcFukHBwAs5NDit9MW3gQ5woqCroIQwChlecKinJkEnmRKMnuWOUKOHTMceqM4lHA8nuoiCNiqApR%2FfyN4x4ddcYlaXTvHkPzf8qgnkMfKYen3odPuWkTBYZLTkZUua9l756VkGYU6msvKF1jqqqijP0Vn2OiYxh72kn%2BWzrYSRNZhDPmbkReyKbDBfN0H%2BznOJVVfqpOvi7HECHaW9S5%2BE7u%2F4sTG%2FuGHvl%2Fu9KcDkX5KY1fmAqdj4SCPqu0V2HZ5lylzOxzW69htWT9Nwtu7mhjr%2BjpHrChVHMXTkRJHD0kimfH0OmHuJbJ%2BgS6vUY2W8Nt9Kv4ovfHC15oA9jC%2BqnSbb2kv8%2BeRGOVWYw%2BZu8uMyYxiiEGyKbaCha3GoH7i6dW7KFPK8V3HLXUXD2q9zll%2BtSdfVCc%2FmUcMd%2FWmyCuBoGPTKrr4qUn2WFVkWWhjC0D8NrDOv3Pds13KIjADUgwpautrnNHkt88gqSXh4swYKeDe%2FGzkxsT7tMqPStHXhrHwBTx2rhuJIMkFfBbundegCRzFQeQvXp9d113lCW1L9qcq5nT2P817%2BVvfIG9OGIrK%2FPkIpvpZfTdwWt%2FjJX3gwOqJERGzYo4RNvj2f5qJRpdV4e1269pwdmAcXPbAFhXybK%2BYy0qd32Xmbg6Bx%2FrC23W8vSu4yc7FYKNIKhQw4JdpTyMEZO%2BBsqnB%2BzsgBq5MMs2Bqxk%2BfM9GDVv3miBW48907cgWIj0gs0lOpqqrrItdZXg3ejSo5AXLcQd3cNmUmGYOiV99e2w448RBOBq5YxwJSd0w3Yemd6OfClvjbVzaJtVTG8e4pvxOTl1t03mlDxYeq2xRP%2FWInX9qrbK9kaESx9UvLb8y1FL6tOTw%2F1vfZoX4vi0ZM3rHJ5FIvH6%2Bx8JBuY%2F941XwXPofD%2Fou32Ot6OFt1ygweklrSu7WHDmmaVJt%2Bd0BG1mZfoilFKx0iRLUZ5b2nMG3QiNEpd630ZDS8xMvdl1JtrKnB52dv8XtWwUALevPc9Jg3lK99lZurqrAiUVOrlzgnZPSOtuNMSe1TsbOTcL5GS3P1SemwvLlCIPZS%2BeSFO2%2F6FzObKFLf8hxUjT3ze9fhM4eZZj7CMw1Qqg1P0S%2BuMZgCVultgz7%2B9dHEL5p8bH%2F%2FKLKfb3ypFPG0BJyIV4T7%2BPPP3%2F4PAAD%2F%2Fw%3D%3D"
+    },
+    {
+      "relation": "self",
+      "url": "https://akos.azurehealthcareapis.com/Patient?_count=10"
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Patient/3e27100a-d9bd-4a49-957f-ddb6284c33fd",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "3e27100a-d9bd-4a49-957f-ddb6284c33fd",
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Testing",
+            "given": [
+              "Dependent Akos"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "use": "home"
+          },
+          {
+            "system": "email",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2012-03-25",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "city": "Phoenix",
+            "state": "AZ",
+            "postalCode": "34567"
+          }
+        ],
+        "managingOrganization": {
+          "reference": "Organization/"
+        },
+        "meta": {
+          "lastUpdated": "2019-12-09T13:26:02.852+00:00",
+          "versionId": "1"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Patient/a7ac18c0-26be-4b39-9fd0-1b79759a1784",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "a7ac18c0-26be-4b39-9fd0-1b79759a1784",
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Testing",
+            "given": [
+              "Depend Akos2"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "use": "home"
+          },
+          {
+            "system": "email",
+            "use": "home"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2005-11-09",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "city": "Phoenix",
+            "state": "AZ",
+            "postalCode": "32432"
+          }
+        ],
+        "managingOrganization": {
+          "reference": "Organization/"
+        },
+        "meta": {
+          "lastUpdated": "2019-12-09T13:26:03.116+00:00",
+          "versionId": "1"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Patient/eb062645-07fb-44bf-b8c7-6fb9a2ed3649",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "eb062645-07fb-44bf-b8c7-6fb9a2ed3649",
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Dela Cuesta",
+            "given": [
+              "Majorie"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(767) 123-2234",
+            "use": "home"
+          },
+          {
+            "system": "email",
+            "value": "akostest003+96@gmail.com",
+            "use": "home"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1981-07-23",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "city": "Phoenix",
+            "state": "AZ",
+            "postalCode": "45678"
+          }
+        ],
+        "managingOrganization": {
+          "reference": "Organization/6919ae7a-1af7-47f2-86a6-f62ffb59ddaf"
+        },
+        "meta": {
+          "lastUpdated": "2019-12-10T00:44:57.322+00:00",
+          "versionId": "1"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Patient/9c790721-8886-4edc-8d9b-5f77dcb8f6fb",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "9c790721-8886-4edc-8d9b-5f77dcb8f6fb",
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Kuba",
+            "given": [
+              "Arihant"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "+917827410977",
+            "use": "home"
+          },
+          {
+            "system": "email",
+            "value": "arihant.kuba@mindstone.in",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1994-12-10",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "city": "New Delhi",
+            "state": "AZ",
+            "postalCode": "110029"
+          }
+        ],
+        "managingOrganization": {
+          "reference": "Organization/"
+        },
+        "meta": {
+          "lastUpdated": "2019-12-10T08:09:47.039+00:00",
+          "versionId": "1"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Patient/3cf4ff4b-9e4b-4de8-a08d-bc8bd7475c91",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "3cf4ff4b-9e4b-4de8-a08d-bc8bd7475c91",
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Banate",
+            "given": [
+              "Ric"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "7548484",
+            "use": "home"
+          },
+          {
+            "system": "email",
+            "value": "ricardo.banate+regular@gmail.com",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1900-12-10",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "city": "Phoenix",
+            "state": "AK",
+            "postalCode": "542636"
+          }
+        ],
+        "managingOrganization": {
+          "reference": "Organization/"
+        },
+        "meta": {
+          "lastUpdated": "2019-12-10T11:03:30.741+00:00",
+          "versionId": "1"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Patient/17a8cbd4-9356-42c1-a84b-2166217c428d",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "17a8cbd4-9356-42c1-a84b-2166217c428d",
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Iorillo",
+            "given": [
+              "John"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "4806509863",
+            "use": "home"
+          },
+          {
+            "system": "email",
+            "value": "heatlh@accelcg.com",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1966-07-09",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "city": "Scottsdale",
+            "state": "AZ",
+            "postalCode": "85255"
+          }
+        ],
+        "managingOrganization": {
+          "reference": "Organization/"
+        },
+        "meta": {
+          "lastUpdated": "2019-12-12T04:28:20.693+00:00",
+          "versionId": "1"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Patient/9e57c226-8e58-4059-a2dc-db673b524bb6",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "9e57c226-8e58-4059-a2dc-db673b524bb6",
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Kelly",
+            "given": [
+              "Kaitlin"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "6022921223",
+            "use": "home"
+          },
+          {
+            "system": "email",
+            "value": "kkreativerequests@gmail.com",
+            "use": "home"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1988-09-02",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "city": "Phoenix",
+            "state": "AZ",
+            "postalCode": "85018"
+          }
+        ],
+        "managingOrganization": {
+          "reference": "Organization/"
+        },
+        "meta": {
+          "lastUpdated": "2020-01-14T22:05:51.494+00:00",
+          "versionId": "1"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Patient/efde391d-7b4c-4f9e-9ad3-dbb52aee8876",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "efde391d-7b4c-4f9e-9ad3-dbb52aee8876",
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Banate",
+            "given": [
+              "Ric"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "3243242",
+            "use": "home"
+          },
+          {
+            "system": "email",
+            "value": "rbanate+1@akosmd.com",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1980-05-11",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "city": "Phoenix",
+            "state": "AZ",
+            "postalCode": "23423"
+          }
+        ],
+        "managingOrganization": {
+          "reference": "Organization/"
+        },
+        "meta": {
+          "lastUpdated": "2020-01-15T03:07:20.231+00:00",
+          "versionId": "1"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Patient/84100161-0a5d-441e-8710-691ec74fe72c",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "84100161-0a5d-441e-8710-691ec74fe72c",
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Maginness",
+            "given": [
+              "Lucinda"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "8285148294",
+            "use": "home"
+          },
+          {
+            "system": "email",
+            "value": "cyndi2123@yahoo.com",
+            "use": "home"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1971-03-21",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "city": "Statesville",
+            "state": "NC",
+            "postalCode": "28625"
+          }
+        ],
+        "managingOrganization": {
+          "reference": "Organization/f001f29a-2dae-4022-8cde-049250af6141"
+        },
+        "meta": {
+          "lastUpdated": "2020-01-22T20:34:08.639+00:00",
+          "versionId": "1"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://akos.azurehealthcareapis.com/Patient/ad7cc5f2-a0e3-4d3c-b5d8-d56a799c0ec8",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "ad7cc5f2-a0e3-4d3c-b5d8-d56a799c0ec8",
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Miller",
+            "given": [
+              "Marianne"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "6788587091",
+            "use": "home"
+          },
+          {
+            "system": "email",
+            "value": "mariannemiller189@yahoo.com",
+            "use": "home"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1959-03-16",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "city": "Cumming",
+            "state": "GA",
+            "postalCode": "30040"
+          }
+        ],
+        "managingOrganization": {
+          "reference": "Organization/f001f29a-2dae-4022-8cde-049250af6141"
+        },
+        "meta": {
+          "lastUpdated": "2020-01-23T11:22:13.725+00:00",
+          "versionId": "1"
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    }
+  ]
+}

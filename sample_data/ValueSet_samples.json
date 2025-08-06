@@ -1,0 +1,1258 @@
+[
+  {
+    "resourceType": "ValueSet",
+    "id": "8752a2b3-dee8-4a0c-bf31-ac7192078cb4",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-02-17T00:10:26.924+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://acme.com/identifiers/valuesets",
+        "value": "asthma-goals-interventions"
+      }
+    ],
+    "name": "asthma-goals-interventions",
+    "title": "Value set for Asthma Goals and Interventions",
+    "status": "active",
+    "date": "2021-01-27",
+    "publisher": "AkosMD Project Team",
+    "compose": {
+      "inactive": false,
+      "include": [
+        {
+          "system": "goals",
+          "concept": [
+            {
+              "code": "Decrease complications of asthma",
+              "display": "Decrease complications of asthma"
+            },
+            {
+              "code": "Patient will achieve goal weigh @ wt. loss of 4lb/mo.",
+              "display": "Patient will achieve goal weigh @ wt. loss of 4lb/mo."
+            },
+            {
+              "code": "Patient will achieve reduction of asthma episodes in designated timeframe",
+              "display": "Patient will achieve reduction of asthma episodes in designated timeframe"
+            },
+            {
+              "code": "Patient will attend regular physician visits as recommended by physician",
+              "display": "Patient will attend regular physician visits as recommended by physician"
+            },
+            {
+              "code": "Patient will decrease verbalize key elements of asthma action plan w/o cues.",
+              "display": "Patient will decrease verbalize key elements of asthma action plan w/o cues."
+            },
+            {
+              "code": "Patient will discuss flu/pneumonia vaccinations with MD if these have not been completed",
+              "display": "Patient will discuss flu/pneumonia vaccinations with MD if these have not been completed"
+            },
+            {
+              "code": "Patient will have updated medication list",
+              "display": "Patient will have updated medication list"
+            },
+            {
+              "code": "Patient will keep a food intake journal for 2 weeks/ then review with CN",
+              "display": "Patient will keep a food intake journal for 2 weeks/ then review with CN"
+            },
+            {
+              "code": "Patient will prepare/log fresh meals 3x or more/week",
+              "display": "Patient will prepare/log fresh meals 3x or more/week"
+            },
+            {
+              "code": "Patient will reduce alcohol amount/frequency by 2 days/week for 1 month",
+              "display": "Patient will reduce alcohol amount/frequency by 2 days/week for 1 month"
+            },
+            {
+              "code": "Patient will use relaxation App 3x/week for 1 month then review w/CN",
+              "display": "Patient will use relaxation App 3x/week for 1 month then review w/CN"
+            },
+            {
+              "code": "Patient will verbalize understanding of possible food triggers",
+              "display": "Patient will verbalize understanding of possible food triggers"
+            },
+            {
+              "code": "Per MD recommendation",
+              "display": "Per MD recommendation"
+            },
+            {
+              "code": "Reduction of feeling stressed out by 2 days/week prior to next callw/CN",
+              "display": "Reduction of feeling stressed out by 2 days/week prior to next callw/CN"
+            },
+            {
+              "code": "Start/maintain an activity log (activity allowed by physician)",
+              "display": "Start/maintain an activity log (activity allowed by physician)"
+            },
+            {
+              "code": "Start/maintain consistent log of asthma episodes including potential trigger exposure, rescue inhaler use",
+              "display": "Start/maintain consistent log of asthma episodes including potential trigger exposure, rescue inhaler use"
+            },
+            {
+              "code": "Start/maintain consistent peak flow testing as recommended by physician for 1 month",
+              "display": "Start/maintain consistent peak flow testing as recommended by physician for 1 month"
+            },
+            {
+              "code": "Verbalize good understanding of asthma medication: purpose, use and side effects",
+              "display": "Verbalize good understanding of asthma medication: purpose, use and side effects"
+            },
+            {
+              "code": "Verbalize key aspects of diagnosis/sequelae without cues",
+              "display": "Verbalize key aspects of diagnosis/sequelae without cues"
+            },
+            {
+              "code": "Verbalize key aspects of prolonged stress effects on asthma without cues",
+              "display": "Verbalize key aspects of prolonged stress effects on asthma without cues"
+            }
+          ]
+        },
+        {
+          "system": "interventions",
+          "concept": [
+            {
+              "code": "Arranged for patient to use RPM peak flow meter device that auto records peak flow readings",
+              "display": "Arranged for patient to use RPM peak flow meter device that auto records peak flow readings"
+            },
+            {
+              "code": "Discuss importance/tracking of physical activity with patient",
+              "display": "Discuss importance/tracking of physical activity with patient"
+            },
+            {
+              "code": "Discussed barriers to meeting goals with patient",
+              "display": "Discussed barriers to meeting goals with patient"
+            },
+            {
+              "code": "Enrolled patient in stop smoking/tobacco cessation program",
+              "display": "Enrolled patient in stop smoking/tobacco cessation program"
+            },
+            {
+              "code": "Introduction/recommended stress reducing Apps like \"Calm, aura,Relaxia\"",
+              "display": "Introduction/recommended stress reducing Apps like \"Calm, aura,Relaxia\""
+            },
+            {
+              "code": "Per MD recommendation",
+              "display": "Per MD recommendation"
+            },
+            {
+              "code": "Recommended food tracker app that shows macronutrients",
+              "display": "Recommended food tracker app that shows macronutrients"
+            },
+            {
+              "code": "Recommended stress reducing exercised, Yoga, breathing techniques, walking",
+              "display": "Recommended stress reducing exercised, Yoga, breathing techniques, walking"
+            },
+            {
+              "code": "Reviewed and documented medication list with patient",
+              "display": "Reviewed and documented medication list with patient"
+            },
+            {
+              "code": "Reviewed goal progress with patient",
+              "display": "Reviewed goal progress with patient"
+            },
+            {
+              "code": "Revised patient goals",
+              "display": "Revised patient goals"
+            },
+            {
+              "code": "Send patient information re: drug actions, uses and side effects.",
+              "display": "Send patient information re: drug actions, uses and side effects."
+            },
+            {
+              "code": "Sent manual activity recording sheets for patient not using a tracker",
+              "display": "Sent manual activity recording sheets for patient not using a tracker"
+            },
+            {
+              "code": "Sent manual dietary recording sheets for patient not using a tracker",
+              "display": "Sent manual dietary recording sheets for patient not using a tracker"
+            },
+            {
+              "code": "Sent manual peak flow recording sheets for patient using own peak flow meter",
+              "display": "Sent manual peak flow recording sheets for patient using own peak flow meter"
+            },
+            {
+              "code": "Sent patient additional information on asthma from asthma library, will discuss on next call with patient (document which PDF)",
+              "display": "Sent patient additional information on asthma from asthma library, will discuss on next call with patient (document which PDF)"
+            },
+            {
+              "code": "Sent patient CDC Asthma Action Plan from asthma library, review on next call",
+              "display": "Sent patient CDC Asthma Action Plan from asthma library, review on next call"
+            },
+            {
+              "code": "Sent patient information for aerobic exercise activities and classes in their geo area, if MD approved",
+              "display": "Sent patient information for aerobic exercise activities and classes in their geo area, if MD approved"
+            },
+            {
+              "code": "Sent patient information on adverse effects of alcohol on asthma",
+              "display": "Sent patient information on adverse effects of alcohol on asthma"
+            },
+            {
+              "code": "Sent patient information on adverse effects of stress on asthma",
+              "display": "Sent patient information on adverse effects of stress on asthma"
+            },
+            {
+              "code": "Sent resources for alcohol treatment to patient",
+              "display": "Sent resources for alcohol treatment to patient"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "ValueSet",
+    "id": "dfa6acac-9708-40a2-b0dd-cc05a7129053",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-02-17T00:10:41.472+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://acme.com/identifiers/valuesets",
+        "value": "diabetes-goals-interventions"
+      }
+    ],
+    "name": "diabetes-goals-interventions",
+    "title": "Value set for Diabetes Goals and Interventions",
+    "status": "active",
+    "date": "2021-01-27",
+    "publisher": "AkosMD Project Team",
+    "compose": {
+      "inactive": false,
+      "include": [
+        {
+          "system": "goals",
+          "concept": [
+            {
+              "code": "Abstinence or reduction of alcohol use.",
+              "display": "Abstinence or reduction of alcohol use."
+            },
+            {
+              "code": "Consistent recording of BG readings",
+              "display": "Consistent recording of BG readings"
+            },
+            {
+              "code": "Decrease complications of diabetes",
+              "display": "Decrease complications of diabetes"
+            },
+            {
+              "code": "Increase/maintain compliance",
+              "display": "Increase/maintain compliance"
+            },
+            {
+              "code": "Patient will achieve goal A1C in designated timeframe",
+              "display": "Patient will achieve goal A1C in designated timeframe"
+            },
+            {
+              "code": "Patient will achieve goal weigh @ wt. loss of 4lb/mo.",
+              "display": "Patient will achieve goal weigh @ wt. loss of 4lb/mo."
+            },
+            {
+              "code": "Patient will achieve goal weight of 165lbs @ wt. loss of 4lb/mo.",
+              "display": "Patient will achieve goal weight of 165lbs @ wt. loss of 4lb/mo."
+            },
+            {
+              "code": "Patient will begin to walk or some form of aerobic for 30 Minutes 3x/week",
+              "display": "Patient will begin to walk or some form of aerobic for 30 Minutes 3x/week"
+            },
+            {
+              "code": "Patient will begin to walk or some form of aerobic for 30 Minutes 3x/week and record",
+              "display": "Patient will begin to walk or some form of aerobic for 30 Minutes 3x/week and record"
+            },
+            {
+              "code": "Patient will engage in a smoking/tobacco cessation program prior to next call w/CN",
+              "display": "Patient will engage in a smoking/tobacco cessation program prior to next call w/CN"
+            },
+            {
+              "code": "Patient will engage in recommended number of sessions of diabetic teaching",
+              "display": "Patient will engage in recommended number of sessions of diabetic teaching"
+            },
+            {
+              "code": "Patient will have updated medication list",
+              "display": "Patient will have updated medication list"
+            },
+            {
+              "code": "Patient will keep a food intake journal for 2 weeks.",
+              "display": "Patient will keep a food intake journal for 2 weeks."
+            },
+            {
+              "code": "Patient will keep a food intake journal for 2 weeks/ then review with CN",
+              "display": "Patient will keep a food intake journal for 2 weeks/ then review with CN"
+            },
+            {
+              "code": "Patient will prepare fresh meals 3x or more/week",
+              "display": "Patient will prepare fresh meals 3x or more/week"
+            },
+            {
+              "code": "Patient will schedule an appointment for eye exam prior next call w/CN",
+              "display": "Patient will schedule an appointment for eye exam prior next call w/CN"
+            },
+            {
+              "code": "Patient will understand use, side effects and demonstrate compliance",
+              "display": "Patient will understand use, side effects and demonstrate compliance"
+            },
+            {
+              "code": "Patient will use relaxation App 3x/week for 1 month then review w/CN",
+              "display": "Patient will use relaxation App 3x/week for 1 month then review w/CN"
+            },
+            {
+              "code": "Patient will verbalize a good understanding of diagnosis,treatment and selfcare",
+              "display": "Patient will verbalize a good understanding of diagnosis,treatment and selfcare"
+            },
+            {
+              "code": "Per MD recommendation",
+              "display": "Per MD recommendation"
+            },
+            {
+              "code": "Reduction of feeling stressed out by 2 days/week prior to next callw/CN",
+              "display": "Reduction of feeling stressed out by 2 days/week prior to next callw/CN"
+            },
+            {
+              "code": "Start/maintain consistent BG testing as recommended by physician for 1 month",
+              "display": "Start/maintain consistent BG testing as recommended by physician for 1 month"
+            },
+            {
+              "code": "Start/maintain consistent documentation of BG",
+              "display": "Start/maintain consistent documentation of BG"
+            },
+            {
+              "code": "Verbalize good understanding of diabetic medication: purpose, use and side effects",
+              "display": "Verbalize good understanding of diabetic medication: purpose, use and side effects"
+            },
+            {
+              "code": "Verbalize key aspects of alcohol effects on BS without cues",
+              "display": "Verbalize key aspects of alcohol effects on BS without cues"
+            },
+            {
+              "code": "Verbalize key aspects of diagnosis/sequelae without cues",
+              "display": "Verbalize key aspects of diagnosis/sequelae without cues"
+            },
+            {
+              "code": "Verbalize key aspects of prolonged stress effects on BS without cues",
+              "display": "Verbalize key aspects of prolonged stress effects on BS without cues"
+            },
+            {
+              "code": "Verbalize key aspects of the ADA diet without cues",
+              "display": "Verbalize key aspects of the ADA diet without cues"
+            }
+          ]
+        },
+        {
+          "system": "interventions",
+          "concept": [
+            {
+              "code": "Arrange for patient to use RPM glucometer that auto records BG readings",
+              "display": "Arrange for patient to use RPM glucometer that auto records BG readings"
+            },
+            {
+              "code": "CN or patient will set up appointment for eye exam per physician order",
+              "display": "CN or patient will set up appointment for eye exam per physician order"
+            },
+            {
+              "code": "CN will assist patient with stop smoking/tobacco program",
+              "display": "CN will assist patient with stop smoking/tobacco program"
+            },
+            {
+              "code": "Discuss importance/tracking of physical activity with patient",
+              "display": "Discuss importance/tracking of physical activity with patient"
+            },
+            {
+              "code": "Discussed barriers to meeting goals with patient",
+              "display": "Discussed barriers to meeting goals with patient"
+            },
+            {
+              "code": "Discussed important of compliant and risks associated w/non-compliance w/patient",
+              "display": "Discussed important of compliant and risks associated w/non-compliance w/patient"
+            },
+            {
+              "code": "Get recommendations from RN or VPC physician. Recommend an activity tracker.",
+              "display": "Get recommendations from RN or VPC physician. Recommend an activity tracker."
+            },
+            {
+              "code": "Introduction/recommended stress reducing Apps like \"Calm, aura,Relaxia\"",
+              "display": "Introduction/recommended stress reducing Apps like \"Calm, aura,Relaxia\""
+            },
+            {
+              "code": "Make additional appointment with diabetic educator/dietician.",
+              "display": "Make additional appointment with diabetic educator/dietician."
+            },
+            {
+              "code": "Per MD recommendation",
+              "display": "Per MD recommendation"
+            },
+            {
+              "code": "Recommend a food tracker app that shows macronutrients",
+              "display": "Recommend a food tracker app that shows macronutrients"
+            },
+            {
+              "code": "Recommend a food tracker app that shows macronutrients",
+              "display": "Recommend a food tracker app that shows macronutrients"
+            },
+            {
+              "code": "Recommended stress reducing exercised, Yoga, breathing techniques, walking",
+              "display": "Recommended stress reducing exercised, Yoga, breathing techniques, walking"
+            },
+            {
+              "code": "Reviewed and documented medication list with patient",
+              "display": "Reviewed and documented medication list with patient"
+            },
+            {
+              "code": "Reviewed goal progress with patient",
+              "display": "Reviewed goal progress with patient"
+            },
+            {
+              "code": "Revised patient goals",
+              "display": "Revised patient goals"
+            },
+            {
+              "code": "Send patient information to recommend an activity tracker",
+              "display": "Send patient information to recommend an activity tracker"
+            },
+            {
+              "code": "Send patient information re: drug actions, uses and side effects.",
+              "display": "Send patient information re: drug actions, uses and side effects."
+            },
+            {
+              "code": "Sent manual activity recording sheets for patient no using a tracker",
+              "display": "Sent manual activity recording sheets for patient no using a tracker"
+            },
+            {
+              "code": "Sent manual BG recording sheets for patient no using a tracker",
+              "display": "Sent manual BG recording sheets for patient no using a tracker"
+            },
+            {
+              "code": "Sent manual dietary recording sheets for patient no using a tracker",
+              "display": "Sent manual dietary recording sheets for patient no using a tracker"
+            },
+            {
+              "code": "Sent patient ADA link for further Dx information. CN will discuss w/patient on next call",
+              "display": "Sent patient ADA link for further Dx information. CN will discuss w/patient on next call"
+            },
+            {
+              "code": "Sent patient information for aerobic exercise activities and classes in their geo area",
+              "display": "Sent patient information for aerobic exercise activities and classes in their geo area"
+            },
+            {
+              "code": "Sent patient information on adverse effects of alcohol on BS",
+              "display": "Sent patient information on adverse effects of alcohol on BS"
+            },
+            {
+              "code": "Sent patient information on adverse effects of stress on BS",
+              "display": "Sent patient information on adverse effects of stress on BS"
+            },
+            {
+              "code": "Sent patient resources for ADA diet information",
+              "display": "Sent patient resources for ADA diet information"
+            },
+            {
+              "code": "Verbalize key aspects of prolonged stress effects on BS without cues",
+              "display": "Verbalize key aspects of prolonged stress effects on BS without cues"
+            },
+            {
+              "code": "Verbalize key aspects of the ADA diet without cues",
+              "display": "Verbalize key aspects of the ADA diet without cues"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "ValueSet",
+    "id": "e30d65b6-bed0-4032-981a-41e657c63bf2",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-02-17T00:11:07.212+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://acme.com/identifiers/valuesets",
+        "value": "hypertension-goals-interventions"
+      }
+    ],
+    "name": "hypertension-goals-interventions",
+    "title": "Value set for Hypertension Goals and Interventions",
+    "status": "active",
+    "date": "2021-01-27",
+    "publisher": "AkosMD Project Team",
+    "compose": {
+      "inactive": false,
+      "include": [
+        {
+          "system": "goals",
+          "concept": [
+            {
+              "code": "Abstinence or reduction of alcohol use.",
+              "display": "Abstinence or reduction of alcohol use."
+            },
+            {
+              "code": "Decrease complications of hypertension",
+              "display": "Decrease complications of hypertension"
+            },
+            {
+              "code": "Increase/maintain compliance",
+              "display": "Increase/maintain compliance"
+            },
+            {
+              "code": "Patient will achieve goal BP in designated timeframe",
+              "display": "Patient will achieve goal BP in designated timeframe"
+            },
+            {
+              "code": "Patient will achieve goal weigh @ wt. loss of 4lb/mo.",
+              "display": "Patient will achieve goal weigh @ wt. loss of 4lb/mo."
+            },
+            {
+              "code": "Patient will begin to walk or some form of aerobic for 30 Minutes 3x/week and record",
+              "display": "Patient will begin to walk or some form of aerobic for 30 Minutes 3x/week and record"
+            },
+            {
+              "code": "Patient will decrease caffeine serving by 1x/day prior to next call with CN",
+              "display": "Patient will decrease caffeine serving by 1x/day prior to next call with CN"
+            },
+            {
+              "code": "Patient will engage in a smoking/tobacco cessation program prior to next call w/CN",
+              "display": "Patient will engage in a smoking/tobacco cessation program prior to next call w/CN"
+            },
+            {
+              "code": "Patient will have updated medication list",
+              "display": "Patient will have updated medication list"
+            },
+            {
+              "code": "Patient will keep a food intake journal for 2 weeks/ then review with CN",
+              "display": "Patient will keep a food intake journal for 2 weeks/ then review with CN"
+            },
+            {
+              "code": "Patient will prepare fresh meals 3x or more/week",
+              "display": "Patient will prepare fresh meals 3x or more/week"
+            },
+            {
+              "code": "Patient will report initiation and participate in aerobic exercise activities or classes at least 3x/week",
+              "display": "Patient will report initiation and participate in aerobic exercise activities or classes at least 3x/week"
+            },
+            {
+              "code": "Patient will use relaxation App 3x/week for 1 month then review w/CN",
+              "display": "Patient will use relaxation App 3x/week for 1 month then review w/CN"
+            },
+            {
+              "code": "Per MD recommendation",
+              "display": "Per MD recommendation"
+            },
+            {
+              "code": "Reduction of feeling stressed out by 2 days/week prior to next callw/CN",
+              "display": "Reduction of feeling stressed out by 2 days/week prior to next callw/CN"
+            },
+            {
+              "code": "Start/maintain consistent BP testing as recommended by physician for 1 month",
+              "display": "Start/maintain consistent BP testing as recommended by physician for 1 month"
+            },
+            {
+              "code": "Start/maintain consistent documentation of BP",
+              "display": "Start/maintain consistent documentation of BP"
+            },
+            {
+              "code": "Verbalize good understanding of hypertension medication: purpose, use and side effects",
+              "display": "Verbalize good understanding of hypertension medication: purpose, use and side effects"
+            },
+            {
+              "code": "Verbalize key aspects of a low fat, low salt diet",
+              "display": "Verbalize key aspects of a low fat, low salt diet"
+            },
+            {
+              "code": "Verbalize key aspects of alcohol effects on BP without cues",
+              "display": "Verbalize key aspects of alcohol effects on BP without cues"
+            },
+            {
+              "code": "Verbalize key aspects of diagnosis/sequelae without cues",
+              "display": "Verbalize key aspects of diagnosis/sequelae without cues"
+            },
+            {
+              "code": "Verbalize key aspects of prolonged stress effects on BP without cues",
+              "display": "Verbalize key aspects of prolonged stress effects on BP without cues"
+            }
+          ]
+        },
+        {
+          "system": "interventions",
+          "concept": [
+            {
+              "code": "Arrange for patient to use RPM BP device that auto records BP readings",
+              "display": "Arrange for patient to use RPM BP device that auto records BP readings"
+            },
+            {
+              "code": "CN will assist patient with stop smoking/tobacco program",
+              "display": "CN will assist patient with stop smoking/tobacco program"
+            },
+            {
+              "code": "Discuss importance/tracking of physical activity with patient",
+              "display": "Discuss importance/tracking of physical activity with patient"
+            },
+            {
+              "code": "Discussed barriers to meeting goals with patient",
+              "display": "Discussed barriers to meeting goals with patient"
+            },
+            {
+              "code": "Discussed important of compliant and risks associated w/non-compliance w/patient",
+              "display": "Discussed important of compliant and risks associated w/non-compliance w/patient"
+            },
+            {
+              "code": "Discussed the importance of using CPAP regularly",
+              "display": "Discussed the importance of using CPAP regularly"
+            },
+            {
+              "code": "Introduction/recommended stress reducing Apps like \"Calm, aura,Relaxia\"",
+              "display": "Introduction/recommended stress reducing Apps like \"Calm, aura,Relaxia\""
+            },
+            {
+              "code": "Per MD recommendation",
+              "display": "Per MD recommendation"
+            },
+            {
+              "code": "Recommended food tracker app that shows macronutrients",
+              "display": "Recommended food tracker app that shows macronutrients"
+            },
+            {
+              "code": "Recommended stress reducing exercised, Yoga, breathing techniques, walking",
+              "display": "Recommended stress reducing exercised, Yoga, breathing techniques, walking"
+            },
+            {
+              "code": "Reviewed and documented medication list with patient",
+              "display": "Reviewed and documented medication list with patient"
+            },
+            {
+              "code": "Reviewed goal progress with patient",
+              "display": "Reviewed goal progress with patient"
+            },
+            {
+              "code": "Revised patient goals",
+              "display": "Revised patient goals"
+            },
+            {
+              "code": "Send patient information for recommended an activity tracker App",
+              "display": "Send patient information for recommended an activity tracker App"
+            },
+            {
+              "code": "Send patient information re: drug actions, uses and side effects.",
+              "display": "Send patient information re: drug actions, uses and side effects."
+            },
+            {
+              "code": "Sent manual activity recording sheets for patient not using a tracker",
+              "display": "Sent manual activity recording sheets for patient not using a tracker"
+            },
+            {
+              "code": "Sent manual BP recording sheets for patient no using a tracker",
+              "display": "Sent manual BP recording sheets for patient no using a tracker"
+            },
+            {
+              "code": "Sent manual dietary recording sheets for patient not using a tracker",
+              "display": "Sent manual dietary recording sheets for patient not using a tracker"
+            },
+            {
+              "code": "Sent patient additional information on hypertension, will discuss on next call with patient",
+              "display": "Sent patient additional information on hypertension, will discuss on next call with patient"
+            },
+            {
+              "code": "Sent patient information for aerobic exercise activities and classes in their geo area",
+              "display": "Sent patient information for aerobic exercise activities and classes in their geo area"
+            },
+            {
+              "code": "Sent patient information for low fat/low salt diet",
+              "display": "Sent patient information for low fat/low salt diet"
+            },
+            {
+              "code": "Sent patient information on adverse effects of alcohol on BP",
+              "display": "Sent patient information on adverse effects of alcohol on BP"
+            },
+            {
+              "code": "Sent patient information on adverse effects of stress on BP",
+              "display": "Sent patient information on adverse effects of stress on BP"
+            },
+            {
+              "code": "Sent patient link to NIH BP wellness and management",
+              "display": "Sent patient link to NIH BP wellness and management"
+            },
+            {
+              "code": "Sent resources for alcohol treatment to patient",
+              "display": "Sent resources for alcohol treatment to patient"
+            },
+            {
+              "code": "Set up call with VPC to discuss other option for OSA management",
+              "display": "Set up call with VPC to discuss other option for OSA management"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "ValueSet",
+    "id": "15b92a00-889a-4b3c-bb18-ea5bbe2439c1",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-02-17T00:11:32.651+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://acme.com/identifiers/valuesets",
+        "value": "obesity-goals-interventions"
+      }
+    ],
+    "name": "obesity-goals-interventions",
+    "title": "Value set for Obesity Goals and Interventions",
+    "status": "active",
+    "date": "2021-01-27",
+    "publisher": "AkosMD Project Team",
+    "compose": {
+      "inactive": false,
+      "include": [
+        {
+          "system": "goals",
+          "concept": [
+            {
+              "code": "Increase/maintain compliance",
+              "display": "Increase/maintain compliance"
+            },
+            {
+              "code": "Patient will achieve goal weight of (x) lbs @ wt. loss of 4lb/mo. by (date).",
+              "display": "Patient will achieve goal weight of (x) lbs @ wt. loss of 4lb/mo. by (date)."
+            },
+            {
+              "code": "Patient will begin to walk or some form of aerobic for 30 Minutes 3x/week",
+              "display": "Patient will begin to walk or some form of aerobic for 30 Minutes 3x/week"
+            },
+            {
+              "code": "Patient will begin using activity tracker to record steps",
+              "display": "Patient will begin using activity tracker to record steps"
+            },
+            {
+              "code": "Patient will begin using food/nutrition App to track daily intake",
+              "display": "Patient will begin using food/nutrition App to track daily intake"
+            },
+            {
+              "code": "Patient will diary number of hours of sleep/night",
+              "display": "Patient will diary number of hours of sleep/night"
+            },
+            {
+              "code": "Patient will diary positive outcome of wt loss each month",
+              "display": "Patient will diary positive outcome of wt loss each month"
+            },
+            {
+              "code": "Patient will diary setbacks and circumstances for 1 mo.",
+              "display": "Patient will diary setbacks and circumstances for 1 mo."
+            },
+            {
+              "code": "Patient will keep a food intake journal and review monthly with CN",
+              "display": "Patient will keep a food intake journal and review monthly with CN"
+            },
+            {
+              "code": "Patient will log daily food and water intake for 1 mo.",
+              "display": "Patient will log daily food and water intake for 1 mo."
+            },
+            {
+              "code": "Patient will participate in setting up action plan for weight loss",
+              "display": "Patient will participate in setting up action plan for weight loss"
+            },
+            {
+              "code": "Patient will prepare fresh meals 3x or more/week",
+              "display": "Patient will prepare fresh meals 3x or more/week"
+            },
+            {
+              "code": "Patient will report reduction of alcohol use to 1x/week",
+              "display": "Patient will report reduction of alcohol use to 1x/week"
+            },
+            {
+              "code": "Patient will report initiation and participate in aerobic exercise activities or classes at least 3x/week",
+              "display": "Patient will report initiation and participate in aerobic exercise activities or classes at least 3x/week"
+            },
+            {
+              "code": "Patient will review and discuss \"healthy snack guide\" with CN",
+              "display": "Patient will review and discuss \"healthy snack guide\" with CN"
+            },
+            {
+              "code": "Patient will review and discuss \"How to dine out healthy\" with CN",
+              "display": "Patient will review and discuss \"How to dine out healthy\" with CN"
+            },
+            {
+              "code": "Patient will review and discuss \"My Plate guidelines\" with CN",
+              "display": "Patient will review and discuss \"My Plate guidelines\" with CN"
+            },
+            {
+              "code": "Patient will review and discuss \"Review Portion Size\" with CN",
+              "display": "Patient will review and discuss \"Review Portion Size\" with CN"
+            },
+            {
+              "code": "Patient will review and discuss \"Ways to get active\" with CN",
+              "display": "Patient will review and discuss \"Ways to get active\" with CN"
+            },
+            {
+              "code": "Patient will use a shopping list on every grocery store visit for 1 mo.",
+              "display": "Patient will use a shopping list on every grocery store visit for 1 mo."
+            },
+            {
+              "code": "Patient will use fitness tracker for monitoring sleep",
+              "display": "Patient will use fitness tracker for monitoring sleep"
+            },
+            {
+              "code": "Patient will verbalize a good understanding of the sleep on weight loss.",
+              "display": "Patient will verbalize a good understanding of the sleep on weight loss."
+            },
+            {
+              "code": "Patient will verbalize understanding of macro vs micro nutrients in diet and how to distinguish the two.",
+              "display": "Patient will verbalize understanding of macro vs micro nutrients in diet and how to distinguish the two."
+            },
+            {
+              "code": "Verbalize good understanding of diabetic medication: purpose, use and side effects",
+              "display": "Verbalize good understanding of diabetic medication: purpose, use and side effects"
+            }
+          ]
+        },
+        {
+          "system": "interventions",
+          "concept": [
+            {
+              "code": "Sent manual dietary recording sheets for patient not using a tracker",
+              "display": "Sent manual dietary recording sheets for patient not using a tracker"
+            },
+            {
+              "code": "Sent manual exercise recording sheets for patient not using a tracker",
+              "display": "Sent manual exercise recording sheets for patient not using a tracker"
+            },
+            {
+              "code": "Sent \"MyPlate guidelines\" to patient",
+              "display": "Sent \"MyPlate guidelines\" to patient"
+            },
+            {
+              "code": "Sent \"healthy snack guide\" to patient",
+              "display": "Sent \"healthy snack guide\" to patient"
+            },
+            {
+              "code": "Sent \"Review Portion Size\" to patient",
+              "display": "Sent \"Review Portion Size\" to patient"
+            },
+            {
+              "code": "Sent patient suggested shopping list",
+              "display": "Sent patient suggested shopping list"
+            },
+            {
+              "code": "Sent \"How to dine out healthy\" to patient",
+              "display": "Sent \"How to dine out healthy\" to patient"
+            },
+            {
+              "code": "Reviewed \"MyPlate guidelines\" with patient",
+              "display": "Reviewed \"MyPlate guidelines\" with patient"
+            },
+            {
+              "code": "Reviewed \"healthy snack guide\" with patient",
+              "display": "Reviewed \"healthy snack guide\" with patient"
+            },
+            {
+              "code": "Reviewed \"Review Portion Size\" with patient",
+              "display": "Reviewed \"Review Portion Size\" with patient"
+            },
+            {
+              "code": "Sent patient suggested shopping list",
+              "display": "Sent patient suggested shopping list"
+            },
+            {
+              "code": "Reviewed \"How to dine out healthy\" with patient",
+              "display": "Reviewed \"How to dine out healthy\" with patient"
+            },
+            {
+              "code": "Reviewed current weight with patient",
+              "display": "Reviewed current weight with patient"
+            },
+            {
+              "code": "Sent recommendations for activity trackers to patient",
+              "display": "Sent recommendations for activity trackers to patient"
+            },
+            {
+              "code": "Sent recommendations for food/water tracker App to patient",
+              "display": "Sent recommendations for food/water tracker App to patient"
+            },
+            {
+              "code": "Discussed setback and triggers with patient and how to get back on track",
+              "display": "Discussed setback and triggers with patient and how to get back on track"
+            },
+            {
+              "code": "Reviewed food tracking with patient",
+              "display": "Reviewed food tracking with patient"
+            },
+            {
+              "code": "Reviewed fluid intake with patient",
+              "display": "Reviewed fluid intake with patient"
+            },
+            {
+              "code": "Sent \"Ways to get active\" with patient.",
+              "display": "Sent \"Ways to get active\" with patient."
+            },
+            {
+              "code": "Discussed positive changes to helth/life as a result of weight loss.",
+              "display": "Discussed positive changes to helth/life as a result of weight loss."
+            },
+            {
+              "code": "Sent healthy recipes to patient using dietary preferences.",
+              "display": "Sent healthy recipes to patient using dietary preferences."
+            },
+            {
+              "code": "Discusses importance of good sleep and it's impact on weight loss with patient",
+              "display": "Discusses importance of good sleep and it's impact on weight loss with patient"
+            },
+            {
+              "code": "Disussed importance of reducing alcohol intake and effects on weight loss.",
+              "display": "Disussed importance of reducing alcohol intake and effects on weight loss."
+            },
+            {
+              "code": "Discussed benefits of using a diet/fitness/sleep tracker.",
+              "display": "Discussed benefits of using a diet/fitness/sleep tracker."
+            },
+            {
+              "code": "Discussed macro vs micro nutrients in diet",
+              "display": "Discussed macro vs micro nutrients in diet"
+            },
+            {
+              "code": "Action plan discussed and set-up with patient",
+              "display": "Action plan discussed and set-up with patient"
+            },
+            {
+              "code": "Reviewed action plan with patient",
+              "display": "Reviewed action plan with patient"
+            },
+            {
+              "code": "Revised action plan with patient",
+              "display": "Revised action plan with patient"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "ValueSet",
+    "id": "2855a9f0-997a-4597-8e24-16fdbec8d1d7",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-06-09T05:33:10.809+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://acme.com/identifiers/valuesets",
+        "value": "OutcomeTask360-member-follow-up"
+      }
+    ],
+    "name": "OutcomeTask360-member-follow-up",
+    "title": "Value set for OutcomeTask360-member-follow-up",
+    "status": "active",
+    "publisher": "AkosMD Project Team",
+    "compose": {
+      "inactive": false,
+      "include": [
+        {
+          "system": "http://hl7.org/fhir/R4/v3/RouteOfAdministration/cs.html",
+          "concept": [
+            {
+              "code": "appointment-scheduled",
+              "display": "Appointment scheduled"
+            },
+            {
+              "code": "consent-declined",
+              "display": "Consent declined"
+            },
+            {
+              "code": "consent-obtained",
+              "display": "Consent obtained"
+            },
+            {
+              "code": "follow-up-encounter",
+              "display": "Follow-up encounter"
+            },
+            {
+              "code": "follow-up-appointment-scheduled",
+              "display": "Follow-up appointment scheduled"
+            },
+            {
+              "code": "hra-scheduled",
+              "display": "HRA scheduled"
+            },
+            {
+              "code": "hra-completed",
+              "display": "HRA completed"
+            },
+            {
+              "code": "left-vm-message",
+              "display": "Left VM message"
+            },
+            {
+              "code": "no-answer",
+              "display": "No answer"
+            },
+            {
+              "code": "provider-referral-completed",
+              "display": "Provider referral completed"
+            },
+            {
+              "code": "update-with-patient",
+              "display": "Update with patient"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "ValueSet",
+    "id": "3bf3dd4a-5422-4215-b975-e59bf1661e28",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-06-09T05:35:34.109+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://acme.com/identifiers/valuesets",
+        "value": "OutcomeTask360-welcome-kit-sent"
+      }
+    ],
+    "name": "OutcomeTask360-welcome-kit-sent",
+    "title": "Value set for OutcomeTask360-welcome-kit-sent",
+    "status": "active",
+    "publisher": "AkosMD Project Team",
+    "compose": {
+      "inactive": false,
+      "include": [
+        {
+          "system": "http://hl7.org/fhir/R4/v3/RouteOfAdministration/cs.html",
+          "concept": [
+            {
+              "code": "patient-chart-updated",
+              "display": "Patient chart updated"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "ValueSet",
+    "id": "fa968750-dea1-4cb3-8a86-b0bd7ce31fc4",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-06-09T05:36:30.687+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://acme.com/identifiers/valuesets",
+        "value": "OutcomeTask360-telehealth-visit"
+      }
+    ],
+    "name": "OutcomeTask360-telehealth-visit",
+    "title": "Value set for OutcomeTask360-telehealth-visit",
+    "status": "active",
+    "publisher": "AkosMD Project Team",
+    "compose": {
+      "inactive": false,
+      "include": [
+        {
+          "system": "http://hl7.org/fhir/R4/v3/RouteOfAdministration/cs.html",
+          "concept": [
+            {
+              "code": "appointment-scheduled",
+              "display": "Appointment scheduled"
+            },
+            {
+              "code": "lab-or-imaging-results-received/documented",
+              "display": "Lab or imaging results received/documented"
+            },
+            {
+              "code": "telemed-visit-completed",
+              "display": "Telemed visit completed"
+            },
+            {
+              "code": "VPC-visit-completed",
+              "display": "VPC visit completed"
+            },
+            {
+              "code": "prescription-called-to-pharmacy",
+              "display": "Prescription called to pharmacy"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "ValueSet",
+    "id": "51867698-529b-44fd-938a-92c30d6f96e5",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-06-09T05:49:03.697+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://acme.com/identifiers/valuesets",
+        "value": "Diagnoses-verificationStatusData"
+      }
+    ],
+    "name": "Diagnoses-verificationStatusData",
+    "title": "Value set for Diagnoses-verificationStatusData",
+    "status": "active",
+    "publisher": "AkosMD Project Team",
+    "compose": {
+      "inactive": false,
+      "include": [
+        {
+          "system": "http://hl7.org/fhir/R4/v3/RouteOfAdministration/cs.html",
+          "concept": [
+            {
+              "code": "confirmed",
+              "display": "Confirmed"
+            },
+            {
+              "code": "differential",
+              "display": "Differential"
+            },
+            {
+              "code": "provisional",
+              "display": "Provisional"
+            },
+            {
+              "code": "refuted",
+              "display": "Refuted"
+            },
+            {
+              "code": "unconfirmed",
+              "display": "Unconfirmed"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "ValueSet",
+    "id": "fe1beb6c-e8bb-473d-a5c1-ca704b11d43b",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-06-09T05:49:40.714+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://acme.com/identifiers/valuesets",
+        "value": "Diagnoses-severityData"
+      }
+    ],
+    "name": "Diagnoses-severityData",
+    "title": "Value set for Diagnoses-severityData",
+    "status": "active",
+    "publisher": "AkosMD Project Team",
+    "compose": {
+      "inactive": false,
+      "include": [
+        {
+          "system": "http://hl7.org/fhir/R4/v3/RouteOfAdministration/cs.html",
+          "concept": [
+            {
+              "code": "Unassigned",
+              "display": "Unassigned"
+            },
+            {
+              "code": "Mild",
+              "display": "Mild"
+            },
+            {
+              "code": "Mild to moderate",
+              "display": "Mild to moderate"
+            },
+            {
+              "code": "Moderate",
+              "display": "Moderate"
+            },
+            {
+              "code": "Moderate to severe",
+              "display": "Moderate to severe"
+            },
+            {
+              "code": "Severe",
+              "display": "Severe"
+            },
+            {
+              "code": "Life threatening severity",
+              "display": "Life threatening severity"
+            },
+            {
+              "code": "Fatal",
+              "display": "Fatal"
+            },
+            {
+              "code": "Stable",
+              "display": "Stable"
+            },
+            {
+              "code": "Worsening",
+              "display": "Worsening"
+            },
+            {
+              "code": "Unchanged",
+              "display": "Unchanged"
+            },
+            {
+              "code": "New",
+              "display": "New"
+            },
+            {
+              "code": "Improving",
+              "display": "Improving"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "ValueSet",
+    "id": "d4912c0d-581c-4558-8ce8-5721be1be7f1",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2021-06-09T05:54:03.263+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://acme.com/identifiers/valuesets",
+        "value": "Allergies-occurenceData"
+      }
+    ],
+    "name": "Allergies-occurenceData",
+    "title": "Value set for Allergies-occurenceData",
+    "status": "active",
+    "publisher": "AkosMD Project Team",
+    "compose": {
+      "inactive": false,
+      "include": [
+        {
+          "system": "http://hl7.org/fhir/R4/v3/RouteOfAdministration/cs.html",
+          "concept": [
+            {
+              "code": "Chronic/Recurrent",
+              "display": "Chronic/Recurrent"
+            },
+            {
+              "code": "Delayed Recurrence (>12 Mo)",
+              "display": "Delayed Recurrence (>12 Mo)"
+            },
+            {
+              "code": "Early Recurrence (<2 Mo)",
+              "display": "Early Recurrence (<2 Mo)"
+            },
+            {
+              "code": "First",
+              "display": "First"
+            },
+            {
+              "code": "Late Recurrence (2-12 Mo)",
+              "display": "Late Recurrence (2-12 Mo)"
+            },
+            {
+              "code": "Unknown or N/A",
+              "display": "Unknown or N/A"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

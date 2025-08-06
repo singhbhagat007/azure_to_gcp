@@ -1,0 +1,194 @@
+[
+  {
+    "resourceType": "Location",
+    "id": "fc9192df-be88-0060-5881-08826b7b836a",
+    "meta": {
+      "versionId": "145",
+      "lastUpdated": "2022-04-12T15:28:58.341+00:00"
+    },
+    "name": "BALANCE PT",
+    "description": "BALANCE PT--001",
+    "mode": "instance",
+    "physicalType": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+          "code": "lvl"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Location",
+    "id": "09fc6ddf-fbd6-a06c-f3fd-28c74cb6ef34",
+    "meta": {
+      "versionId": "1083",
+      "lastUpdated": "2022-04-13T14:00:24.284+00:00"
+    },
+    "name": "MBOPHTH",
+    "description": "MBOPHTH--10",
+    "mode": "instance",
+    "physicalType": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+          "code": "lvl"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Location",
+    "id": "38261da6-4f6e-4cf1-c918-14f8926ac7cd",
+    "meta": {
+      "versionId": "4254",
+      "lastUpdated": "2022-04-13T14:00:34.44+00:00"
+    },
+    "name": "10",
+    "description": "MNRHEUM--10",
+    "mode": "instance",
+    "physicalType": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+          "code": "si"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Location",
+    "id": "d69be88e-1e3e-5125-34d3-683fac716268",
+    "meta": {
+      "versionId": "49",
+      "lastUpdated": "2022-03-30T13:49:25.257+00:00"
+    },
+    "name": "G.CTS",
+    "description": "G.CTS",
+    "mode": "instance",
+    "physicalType": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+          "code": "lvl"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Location",
+    "id": "a6acc8ab-3654-00d5-d5ae-40364ade21a1",
+    "meta": {
+      "versionId": "114",
+      "lastUpdated": "2022-04-12T15:28:35.197+00:00"
+    },
+    "name": "MNNEURO",
+    "description": "MNNEURO--10",
+    "mode": "instance",
+    "physicalType": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+          "code": "lvl"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Location",
+    "id": "8d7ded5b-0b34-322f-7aef-bed1da928835",
+    "meta": {
+      "versionId": "180",
+      "lastUpdated": "2022-04-13T13:46:28.266+00:00"
+    },
+    "identifier": [
+      {
+        "value": "HOME"
+      }
+    ],
+    "physicalType": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+          "code": "si"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Location",
+    "id": "6cdce5f7-5286-0fcb-3e30-7299be5afa3b",
+    "meta": {
+      "versionId": "32",
+      "lastUpdated": "2022-04-11T15:08:37.936+00:00"
+    },
+    "name": "BC ANES",
+    "description": "BC ANES--10",
+    "mode": "instance",
+    "physicalType": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+          "code": "lvl"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Location",
+    "id": "a5958b09-c444-983f-2e29-b9e2eca10049",
+    "meta": {
+      "versionId": "39",
+      "lastUpdated": "2022-04-13T13:26:32.313+00:00"
+    },
+    "name": "HLC",
+    "description": "HLC--SLEH--SLEHDEP",
+    "mode": "instance",
+    "physicalType": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+          "code": "lvl"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Location",
+    "id": "9a98e676-b613-b57a-7294-5410455c6f2c",
+    "meta": {
+      "versionId": "12",
+      "lastUpdated": "2022-04-12T14:44:55.86+00:00"
+    },
+    "name": "WET",
+    "description": "WET--WDG--SLEHDEP",
+    "mode": "instance",
+    "physicalType": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+          "code": "lvl"
+        }
+      ]
+    }
+  },
+  {
+    "resourceType": "Location",
+    "id": "154fd707-21be-2028-174e-9f6e4b5f8c4a",
+    "meta": {
+      "versionId": "58",
+      "lastUpdated": "2022-04-12T14:44:55.875+00:00"
+    },
+    "name": "WDG",
+    "description": "WET--WDG--SLEHDEP",
+    "mode": "instance",
+    "physicalType": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+          "code": "si"
+        }
+      ]
+    }
+  }
+]

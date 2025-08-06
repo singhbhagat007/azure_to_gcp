@@ -1,0 +1,885 @@
+[
+  {
+    "resourceType": "MedicationAdministration",
+    "id": "845a715f-f298-4c3d-bba0-74475f580df0",
+    "text": {
+      "status": "generated"
+    },
+    "contained": [
+      {
+        "resourceType": "Medication",
+        "id": "1600699483649",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "308047",
+              "display": "folic acid 0.8 MG Oral Tablet [Folacin]"
+            }
+          ]
+        }
+      }
+    ],
+    "status": "in-progress",
+    "medicationReference": {
+      "reference": "1600699483649"
+    },
+    "subject": {
+      "reference": "Patient/30d45c3b-f3c5-4739-a3fd-af776bc22fbb"
+    },
+    "effectivePeriod": {
+      "start": "2017-03-15"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/med-admin-perform-function",
+              "code": "performer",
+              "display": "Performer"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/8daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+          "display": "Kami Stein"
+        }
+      }
+    ],
+    "reasonCode": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/reason-medication-given",
+            "code": "b",
+            "display": "Given as Ordered"
+          }
+        ]
+      }
+    ],
+    "dosage": {
+      "text": "daily <-->capsule<--><-->",
+      "route": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "47625008",
+            "display": "Swallow, oral"
+          }
+        ]
+      },
+      "dose": {
+        "value": 0.8,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "g"
+      },
+      "rateQuantity": {
+        "value": 1,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+      }
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T14:44:47.309+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "MedicationAdministration",
+    "id": "46aa39bf-b9a5-47fd-979e-b57a473dc43d",
+    "text": {
+      "status": "generated"
+    },
+    "contained": [
+      {
+        "resourceType": "Medication",
+        "id": "1600699656169",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "308047",
+              "display": "1 ML denosumab 60 MG/ML Prefilled Syringe [Prolia]"
+            }
+          ]
+        }
+      }
+    ],
+    "status": "in-progress",
+    "medicationReference": {
+      "reference": "1600699656169"
+    },
+    "subject": {
+      "reference": "Patient/30d45c3b-f3c5-4739-a3fd-af776bc22fbb"
+    },
+    "effectivePeriod": {
+      "start": "2017-08-30"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/med-admin-perform-function",
+              "code": "performer",
+              "display": "Performer"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/8daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+          "display": "Kami Stein"
+        }
+      }
+    ],
+    "reasonCode": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/reason-medication-given",
+            "code": "b",
+            "display": "Given as Ordered"
+          }
+        ]
+      }
+    ],
+    "dosage": {
+      "text": "UAD to inject q 6 months<-->subcutaneous injection<--><-->",
+      "route": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "47625008",
+            "display": "Injection, subcutaneous"
+          }
+        ]
+      },
+      "dose": {
+        "value": 60,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "g"
+      },
+      "rateQuantity": {
+        "value": 1,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+      }
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T14:47:39.547+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "MedicationAdministration",
+    "id": "604b0dd7-4e45-48f1-9276-228df1a51dc8",
+    "text": {
+      "status": "generated"
+    },
+    "contained": [
+      {
+        "resourceType": "Medication",
+        "id": "1600699725932",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "308047",
+              "display": "thyroid (USP) 90 MG Oral Tablet [Armour Thyroid]"
+            }
+          ]
+        }
+      }
+    ],
+    "status": "in-progress",
+    "medicationReference": {
+      "reference": "1600699725932"
+    },
+    "subject": {
+      "reference": "Patient/30d45c3b-f3c5-4739-a3fd-af776bc22fbb"
+    },
+    "effectivePeriod": {
+      "start": "2020-09-01"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/med-admin-perform-function",
+              "code": "performer",
+              "display": "Performer"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/8daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+          "display": "Kami Stein"
+        }
+      }
+    ],
+    "reasonCode": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/reason-medication-given",
+            "code": "b",
+            "display": "Given as Ordered"
+          }
+        ]
+      }
+    ],
+    "dosage": {
+      "text": "daily<-->tablet<--><-->",
+      "route": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "47625008",
+            "display": "Swallow, oral"
+          }
+        ]
+      },
+      "dose": {
+        "value": 90,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "g"
+      },
+      "rateQuantity": {
+        "value": 1,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+      }
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T14:48:48.961+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "MedicationAdministration",
+    "id": "e3be3150-0172-40e3-b747-c9a17a77269a",
+    "text": {
+      "status": "generated"
+    },
+    "contained": [
+      {
+        "resourceType": "Medication",
+        "id": "1600701640045",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "308047",
+              "display": "metoprolol tartrate 50 MG Oral Tablet [Lopressor]"
+            }
+          ]
+        }
+      }
+    ],
+    "status": "in-progress",
+    "medicationReference": {
+      "reference": "1600701640045"
+    },
+    "subject": {
+      "reference": "Patient/fe2a9546-f854-4e01-9867-f5bc3c9ff217"
+    },
+    "effectivePeriod": {
+      "start": "2020-06-01"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/med-admin-perform-function",
+              "code": "performer",
+              "display": "Performer"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/8daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+          "display": "Kami Stein"
+        }
+      }
+    ],
+    "reasonCode": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/reason-medication-given",
+            "code": "b",
+            "display": "Given as Ordered"
+          }
+        ]
+      }
+    ],
+    "dosage": {
+      "text": "daily <-->tablet<--><-->",
+      "route": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "47625008",
+            "display": "Swallow, oral"
+          }
+        ]
+      },
+      "dose": {
+        "value": 50,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "g"
+      },
+      "rateQuantity": {
+        "value": 1,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+      }
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T15:20:42.973+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "MedicationAdministration",
+    "id": "46e90725-6cd1-4683-8dbe-16bdb550f2af",
+    "text": {
+      "status": "generated"
+    },
+    "contained": [
+      {
+        "resourceType": "Medication",
+        "id": "1600703440946",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "308047",
+              "display": "alprazolam 0.5 MG Oral Tablet [Xanax]"
+            }
+          ]
+        }
+      }
+    ],
+    "status": "in-progress",
+    "medicationReference": {
+      "reference": "1600703440946"
+    },
+    "subject": {
+      "reference": "Patient/20cc8bbb-e59d-4fc0-afb3-a3e01e6087fe"
+    },
+    "effectivePeriod": {
+      "start": "2020-01-27"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/med-admin-perform-function",
+              "code": "performer",
+              "display": "Performer"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/8daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+          "display": "Kami Stein"
+        }
+      }
+    ],
+    "reasonCode": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/reason-medication-given",
+            "code": "b",
+            "display": "Given as Ordered"
+          }
+        ]
+      }
+    ],
+    "dosage": {
+      "text": "as needed <-->tablet<--><-->",
+      "route": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "47625008",
+            "display": "Swallow, oral"
+          }
+        ]
+      },
+      "dose": {
+        "value": 1,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "g"
+      },
+      "rateQuantity": {
+        "value": 1,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+      }
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T15:50:43.897+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "MedicationAdministration",
+    "id": "bcfe6d89-437a-4edd-8ec1-aa08a4bc157b",
+    "text": {
+      "status": "generated"
+    },
+    "contained": [
+      {
+        "resourceType": "Medication",
+        "id": "1600707151586",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "308047",
+              "display": "rosuvastatin calcium 20 MG Oral Tablet [Crestor]"
+            }
+          ]
+        }
+      }
+    ],
+    "status": "in-progress",
+    "medicationReference": {
+      "reference": "1600707151586"
+    },
+    "subject": {
+      "reference": "Patient/7be601c5-9b26-4b0f-b0fb-035723f335d5"
+    },
+    "effectivePeriod": {
+      "start": "2020-07-29"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/med-admin-perform-function",
+              "code": "performer",
+              "display": "Performer"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/8daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+          "display": "Kami Stein"
+        }
+      }
+    ],
+    "reasonCode": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/reason-medication-given",
+            "code": "b",
+            "display": "Given as Ordered"
+          }
+        ]
+      }
+    ],
+    "dosage": {
+      "text": "1 at bedtime<-->tablet <--><-->",
+      "route": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "47625008",
+            "display": "Swallow, oral"
+          }
+        ]
+      },
+      "dose": {
+        "value": 20,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "g"
+      },
+      "rateQuantity": {
+        "value": 1,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+      }
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T16:52:34.498+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "MedicationAdministration",
+    "id": "9fa37f8a-50f8-4112-9821-212d61107c11",
+    "text": {
+      "status": "generated"
+    },
+    "contained": [
+      {
+        "resourceType": "Medication",
+        "id": "1600707214274",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "308047",
+              "display": "ondansetron 4 MG Disintegrating Oral Tablet [Zofran]"
+            }
+          ]
+        }
+      }
+    ],
+    "status": "in-progress",
+    "medicationReference": {
+      "reference": "1600707214274"
+    },
+    "subject": {
+      "reference": "Patient/7be601c5-9b26-4b0f-b0fb-035723f335d5"
+    },
+    "effectivePeriod": {
+      "start": "2020-08-17"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/med-admin-perform-function",
+              "code": "performer",
+              "display": "Performer"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/8daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+          "display": "Kami Stein"
+        }
+      }
+    ],
+    "reasonCode": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/reason-medication-given",
+            "code": "b",
+            "display": "Given as Ordered"
+          }
+        ]
+      }
+    ],
+    "dosage": {
+      "text": "1 every 8 hours as needed<-->tablet<--><-->",
+      "route": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "47625008",
+            "display": "Swallow, oral"
+          }
+        ]
+      },
+      "dose": {
+        "value": 4,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "g"
+      },
+      "rateQuantity": {
+        "value": 1,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+      }
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T16:53:37.297+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "MedicationAdministration",
+    "id": "580dc708-c57a-4fc3-ae19-9ab42ab68b89",
+    "text": {
+      "status": "generated"
+    },
+    "contained": [
+      {
+        "resourceType": "Medication",
+        "id": "1600709868729",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "308047",
+              "display": "cardizem CD"
+            }
+          ]
+        }
+      }
+    ],
+    "status": "in-progress",
+    "medicationReference": {
+      "reference": "1600709868729"
+    },
+    "subject": {
+      "reference": "Patient/30d45c3b-f3c5-4739-a3fd-af776bc22fbb"
+    },
+    "effectivePeriod": {
+      "start": "2020-09-01"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/med-admin-perform-function",
+              "code": "performer",
+              "display": "Performer"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/8daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+          "display": "Kami Stein"
+        }
+      }
+    ],
+    "reasonCode": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/reason-medication-given",
+            "code": "b",
+            "display": "Given as Ordered"
+          }
+        ]
+      }
+    ],
+    "dosage": {
+      "text": "daily<-->capsule<--><-->",
+      "route": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "47625008",
+            "display": "Swallow, oral"
+          }
+        ]
+      },
+      "dose": {
+        "value": 120,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "g"
+      },
+      "rateQuantity": {
+        "value": 1,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+      }
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T17:37:51.747+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "MedicationAdministration",
+    "id": "0e7c1e7c-29f9-4969-8646-3ab918347af6",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2020-09-28T17:34:21.983+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "contained": [
+      {
+        "resourceType": "Medication",
+        "id": "1601314455968",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "308047",
+              "display": "warfarin"
+            }
+          ]
+        }
+      }
+    ],
+    "status": "in-progress",
+    "medicationReference": {
+      "reference": "1601314455968"
+    },
+    "subject": {
+      "reference": "Patient/783fac59-b765-49c4-bf16-86b89bf2b4a9"
+    },
+    "effectivePeriod": {
+      "start": "2014-01-07"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/med-admin-perform-function",
+              "code": "performer",
+              "display": "Performer"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "display": "Lydia Lydia, VPC MA"
+        }
+      }
+    ],
+    "reasonCode": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/reason-medication-given",
+            "code": "b",
+            "display": "Given as Ordered"
+          }
+        ]
+      }
+    ],
+    "dosage": {
+      "text": "daily <-->tablet<--><-->",
+      "route": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "47625008",
+            "display": "Swallow, oral"
+          }
+        ]
+      },
+      "method": {
+        "text": "<p>5 days a week (1 daily) 2 days (half a pill a day) </p>"
+      },
+      "dose": {
+        "value": 5,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "g"
+      },
+      "rateQuantity": {
+        "value": 1,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+      }
+    }
+  },
+  {
+    "resourceType": "MedicationAdministration",
+    "id": "c4c15dad-4189-4553-a556-05fcdca6b208",
+    "text": {
+      "status": "generated"
+    },
+    "contained": [
+      {
+        "resourceType": "Medication",
+        "id": "1600714701967",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "308047",
+              "display": "amLODIPine"
+            }
+          ]
+        }
+      }
+    ],
+    "status": "in-progress",
+    "medicationReference": {
+      "reference": "1600714701967"
+    },
+    "subject": {
+      "reference": "Patient/783fac59-b765-49c4-bf16-86b89bf2b4a9"
+    },
+    "effectivePeriod": {
+      "start": "2019-05-17"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/med-admin-perform-function",
+              "code": "performer",
+              "display": "Performer"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "display": "Lydia Lydia, VPC MA"
+        }
+      }
+    ],
+    "reasonCode": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/reason-medication-given",
+            "code": "b",
+            "display": "Given as Ordered"
+          }
+        ]
+      }
+    ],
+    "dosage": {
+      "text": "1 every morning<-->tablet<--><-->",
+      "route": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "47625008",
+            "display": "Swallow, oral"
+          }
+        ]
+      },
+      "dose": {
+        "value": 5,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "g"
+      },
+      "rateQuantity": {
+        "value": 1,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+      }
+    },
+    "meta": {
+      "lastUpdated": "2020-09-21T18:58:25.242+00:00",
+      "versionId": "4"
+    }
+  }
+]

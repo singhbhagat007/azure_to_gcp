@@ -1,0 +1,4 @@
+BlobEndpoint=https://akosmdstorage.blob.core.windows.net/;QueueEndpoint=https://akosmdstorage.queue.core.windows.net/;FileEndpoint=https://akosmdstorage.file.core.windows.net/;TableEndpoint=https://akosmdstorage.table.core.windows.net/;SharedAccessSignature=sv=2024-11-04&ss=bfqt&srt=co&sp=rwdlacupiytfx&se=2027-08-01T21:27:31Z&st=2025-08-01T13:12:31Z&sip=168.62.162.39&spr=https&sig=iOmjkY3vTQfzxMhEYm53f1J9uiaNBflws4QZULnOKnA%3D
+sv=2024-11-04&ss=bfqt&srt=co&sp=rwdlacupiytfx&se=2027-08-01T21:27:31Z&st=2025-08-01T13:12:31Z&sip=168.62.162.39&spr=https&sig=iOmjkY3vTQfzxMhEYm53f1J9uiaNBflws4QZULnOKnA%3D
+https://akosmdstorage.blob.core.windows.net/?sv=2024-11-04&ss=bfqt&srt=co&sp=rwdlacupiytfx&se=2027-08-01T21:27:31Z&st=2025-08-01T13:12:31Z&sip=168.62.162.39&spr=https&sig=iOmjkY3vTQfzxMhEYm53f1J9uiaNBflws4QZULnOKnA%3D
+

@@ -1,0 +1,182 @@
+[
+  {
+    "resourceType": "Schedule",
+    "id": "c6aa1282-1a4d-4d8e-9967-44471a0e64ff",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-04-29T18:47:58.084+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "active": true,
+    "actor": [
+      {
+        "reference": "Practitioner/0ba7f140-eb59-49c0-9c1b-030a4265b373",
+        "display": "Bhaghat Singh"
+      }
+    ]
+  },
+  {
+    "resourceType": "Schedule",
+    "id": "1f565e03-5052-434e-985c-706b75c62e40",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-04-29T19:08:08.625+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "active": true,
+    "actor": [
+      {
+        "reference": "Practitioner/66e5d0a1-c969-41a6-a988-e4f4da11bc7c",
+        "display": "Dhananjay Kolte"
+      }
+    ]
+  },
+  {
+    "resourceType": "Schedule",
+    "id": "7a28fb0f-cbf8-4214-9a5d-0cb937ca6cb4",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-05-02T15:24:07.442+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "active": true,
+    "actor": [
+      {
+        "reference": "Practitioner/c10e0d10-712b-4a73-86ee-6c16ee695b24",
+        "display": "Swaraj Singh"
+      }
+    ]
+  },
+  {
+    "resourceType": "Schedule",
+    "id": "a621b981-eb25-4f23-97a0-a7ba339eb8f8",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-05-10T17:48:41.977+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "active": true,
+    "actor": [
+      {
+        "reference": "Practitioner/1099c21e-82aa-46e1-a250-3324b086dce1",
+        "display": "Travon Williams"
+      }
+    ]
+  },
+  {
+    "resourceType": "Schedule",
+    "id": "33908870-dd11-4da5-8f01-eb3fd7447989",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-05-11T17:32:55.148+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "active": true,
+    "actor": [
+      {
+        "reference": "Practitioner/d1163bb5-fa91-4a33-9f50-7119c05738ec",
+        "display": "Tricia LaChat"
+      }
+    ]
+  },
+  {
+    "resourceType": "Schedule",
+    "id": "b2e1b901-5a6a-4692-a356-db9b4ce1a759",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-05-31T20:44:49.066+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "active": true,
+    "actor": [
+      {
+        "reference": "Practitioner/undefined",
+        "display": "undefined"
+      }
+    ]
+  },
+  {
+    "resourceType": "Schedule",
+    "id": "6a13f686-77fc-4b0f-a976-c2e8e001dfb5",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-05-31T21:55:58.654+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "active": true,
+    "actor": [
+      {
+        "reference": "Practitioner/undefined",
+        "display": "undefined"
+      }
+    ]
+  },
+  {
+    "resourceType": "Schedule",
+    "id": "4578c855-d1aa-4a6f-ad0c-986642af4c42",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-06-03T18:04:13.641+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "active": true,
+    "actor": [
+      {
+        "reference": "Practitioner/1ef5b881-f0f9-48ec-90f1-8c59a007387b",
+        "display": "Maria Shah"
+      }
+    ]
+  },
+  {
+    "resourceType": "Schedule",
+    "id": "2c2b06c0-0589-47d9-906f-ec9b68d30b3a",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-06-10T19:08:38.521+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "active": true,
+    "actor": [
+      {
+        "reference": "Practitioner/eae9eb68-3728-4d19-9568-2e92d044e111",
+        "display": "Brianna Cosme"
+      }
+    ]
+  },
+  {
+    "resourceType": "Schedule",
+    "id": "26dd79ec-f73d-475c-bb9a-22c74255e397",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-06-14T06:59:39.131+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "active": true,
+    "actor": [
+      {
+        "reference": "Practitioner/1133efe9-7935-4c68-81be-c76df816651e",
+        "display": "Dawna Baxter"
+      }
+    ]
+  }
+]

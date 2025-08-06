@@ -1,0 +1,208 @@
+[
+  {
+    "resourceType": "Account",
+    "id": "c7c3edb8-448d-a3e0-5f23-de5d953b58ff",
+    "meta": {
+      "versionId": "140",
+      "lastUpdated": "2022-04-11T14:33:14.988+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://example.com/v2-to-fhir-converter/assigning-authority-local-system-2.16.840.1.113883.3.615.0.101",
+        "value": "395677657511"
+      }
+    ],
+    "status": "active",
+    "subject": [
+      {
+        "reference": "Patient/0bb8b2b9-715a-4226-9035-f991a3f1cd93"
+      }
+    ]
+  },
+  {
+    "resourceType": "Account",
+    "id": "dc4d39b4-c76a-bf98-e9fe-f560e2f54061",
+    "meta": {
+      "versionId": "3",
+      "lastUpdated": "2022-03-29T18:36:21.642+00:00"
+    },
+    "identifier": [
+      {
+        "value": "2100115433304"
+      }
+    ],
+    "status": "active",
+    "subject": [
+      {
+        "reference": "Patient/00408002-17a5-44be-b116-3e9ff0a0172c"
+      }
+    ]
+  },
+  {
+    "resourceType": "Account",
+    "id": "8d20f10f-20db-7e2c-b5ac-eee44c57fc6a",
+    "meta": {
+      "versionId": "7",
+      "lastUpdated": "2022-03-30T13:48:52.686+00:00"
+    },
+    "identifier": [
+      {
+        "value": "K00303705264"
+      }
+    ],
+    "status": "active",
+    "subject": [
+      {
+        "reference": "Patient/0046e95a-3285-4a37-be02-d83d6e1c297d"
+      }
+    ],
+    "guarantor": [
+      {
+        "party": {
+          "reference": "RelatedPerson/85c14cab-ae98-2356-5b29-7edb32034081"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Account",
+    "id": "19a0539a-aaed-c0f3-b3e1-e3cfaf2b50a8",
+    "meta": {
+      "versionId": "20",
+      "lastUpdated": "2022-03-30T13:49:04.106+00:00"
+    },
+    "identifier": [
+      {
+        "value": "2100120312132"
+      }
+    ],
+    "status": "active",
+    "subject": [
+      {
+        "reference": "Patient/0051f661-8adb-4a95-9678-4a3eda360ee0"
+      }
+    ]
+  },
+  {
+    "resourceType": "Account",
+    "id": "86e82140-b379-09c9-8e37-6a0db8e00ac3",
+    "meta": {
+      "versionId": "43",
+      "lastUpdated": "2022-04-07T19:39:31.435+00:00"
+    },
+    "identifier": [
+      {
+        "value": "2100119724524"
+      }
+    ],
+    "status": "active",
+    "subject": [
+      {
+        "reference": "Patient/012fd9dc-eac3-4c6e-a080-1222b8c0cf09"
+      }
+    ]
+  },
+  {
+    "resourceType": "Account",
+    "id": "882b745b-d34b-115f-4535-6ed6e86bbf98",
+    "meta": {
+      "versionId": "6",
+      "lastUpdated": "2022-04-07T18:25:41.825+00:00"
+    },
+    "identifier": [
+      {
+        "system": "http://example.com/v2-to-fhir-converter/assigning-authority-local-system-001",
+        "value": "1001068482"
+      }
+    ],
+    "status": "active",
+    "subject": [
+      {
+        "reference": "Patient/016e1b59-a9e1-4c3f-b37b-5fff6a2992a9"
+      }
+    ],
+    "guarantor": [
+      {
+        "party": {
+          "reference": "Organization/bb78bf9f-11d1-4d32-95cb-e13b1e809342"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Account",
+    "id": "129bc674-be37-d895-8249-f9f7e7253650",
+    "meta": {
+      "versionId": "32",
+      "lastUpdated": "2022-04-07T21:33:15.521+00:00"
+    },
+    "identifier": [
+      {
+        "value": "630352"
+      }
+    ],
+    "status": "active",
+    "subject": [
+      {
+        "reference": "Patient/01c1cb61-857c-4a20-8972-04c3b89e33fe"
+      }
+    ]
+  },
+  {
+    "resourceType": "Account",
+    "id": "907755a6-7990-863d-3590-f6c79130cb0e",
+    "meta": {
+      "versionId": "2",
+      "lastUpdated": "2022-03-29T18:41:23.314+00:00"
+    },
+    "identifier": [
+      {
+        "value": "2100120829240"
+      }
+    ],
+    "status": "active",
+    "subject": [
+      {
+        "reference": "Patient/0205f047-b60d-4bc8-8173-376bc4385735"
+      }
+    ]
+  },
+  {
+    "resourceType": "Account",
+    "id": "4157800c-de05-3a11-4028-6798c27cf048",
+    "meta": {
+      "versionId": "10",
+      "lastUpdated": "2022-04-05T01:20:41.529+00:00"
+    },
+    "identifier": [
+      {
+        "value": "2100121168571"
+      }
+    ],
+    "status": "active",
+    "subject": [
+      {
+        "reference": "Patient/0277f06a-c7fd-4805-b310-b57a55e5b3e7"
+      }
+    ]
+  },
+  {
+    "resourceType": "Account",
+    "id": "ab844ccd-9976-8591-a85a-a7dfadde1e11",
+    "meta": {
+      "versionId": "83",
+      "lastUpdated": "2022-04-07T21:32:03.994+00:00"
+    },
+    "identifier": [
+      {
+        "value": "2100121997485"
+      }
+    ],
+    "status": "active",
+    "subject": [
+      {
+        "reference": "Patient/028a9399-fcc7-4c73-b991-73c3cb3dfc0b"
+      }
+    ]
+  }
+]

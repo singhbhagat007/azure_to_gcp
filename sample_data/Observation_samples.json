@@ -1,0 +1,1644 @@
+[
+  {
+    "resourceType": "Observation",
+    "id": "6945858d-ac3b-43af-b3e1-d0b73410cd0a",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+            "code": "temperature",
+            "display": "temperature"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "4544-3",
+          "display": "COVID-19 Daily Temperature tracking"
+        }
+      ],
+      "text": "Temperature Day 1 of 14"
+    },
+    "subject": {
+      "reference": "Patient/94afa0e2-a6ce-4af4-8d4c-8b5f2b88ddd1"
+    },
+    "encounter": {
+      "reference": "Encounter/d104f8e6-8b21-436d-9ac9-627c6397392f"
+    },
+    "effectiveDateTime": "2020-08-02T05:22:12+08:00",
+    "issued": "2020-08-02T05:22:12+08:00",
+    "valueQuantity": {
+      "value": 101.6,
+      "unit": "F",
+      "system": "http://unitsofmeasure.org",
+      "code": "F"
+    },
+    "meta": {
+      "lastUpdated": "2020-08-01T21:22:17.523+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "61c54a58-0427-4036-b6e5-9576909a7be2",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+            "code": "temperature",
+            "display": "temperature"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "4544-3",
+          "display": "COVID-19 Daily Temperature tracking"
+        }
+      ],
+      "text": "Temperature Day 1 of 14"
+    },
+    "subject": {
+      "reference": "Patient/20b62839-da6f-4857-a375-1d2239ec4a37"
+    },
+    "encounter": {
+      "reference": "Encounter/d104f8e6-8b21-436d-9ac9-627c6397392f"
+    },
+    "effectiveDateTime": "2020-08-04T12:24:03-07:00",
+    "issued": "2020-08-04T12:24:03-07:00",
+    "valueQuantity": {
+      "value": 98.6,
+      "unit": "F",
+      "system": "http://unitsofmeasure.org",
+      "code": "F"
+    },
+    "meta": {
+      "lastUpdated": "2020-08-04T19:24:06.339+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "d517ac60-3db0-4c18-8594-48f29c7b1c2b",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+            "code": "temperature",
+            "display": "temperature"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "4544-3",
+          "display": "COVID-19 Daily Temperature tracking"
+        }
+      ],
+      "text": "Temperature Day 1 of 14"
+    },
+    "subject": {
+      "reference": "Patient/ebf51d00-7d5b-4caa-b61b-32e544bd4515"
+    },
+    "encounter": {
+      "reference": "Encounter/d104f8e6-8b21-436d-9ac9-627c6397392f"
+    },
+    "effectiveDateTime": "2020-08-06T10:45:39+08:00",
+    "issued": "2020-08-06T10:45:39+08:00",
+    "valueQuantity": {
+      "value": 100.3,
+      "unit": "F",
+      "system": "http://unitsofmeasure.org",
+      "code": "F"
+    },
+    "meta": {
+      "lastUpdated": "2020-08-06T02:47:19.317+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "43f703ad-b7cc-4085-9e85-6828282b8648",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+            "code": "temperature",
+            "display": "temperature"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "4544-3",
+          "display": "COVID-19 Daily Temperature tracking"
+        }
+      ],
+      "text": "Temperature Day 1 of 14"
+    },
+    "subject": {
+      "reference": "Patient/8a37d00d-9bf9-4428-bc5a-18bfc07da467"
+    },
+    "encounter": {
+      "reference": "Encounter/d104f8e6-8b21-436d-9ac9-627c6397392f"
+    },
+    "effectiveDateTime": "2020-08-10T08:47:34-07:00",
+    "issued": "2020-08-10T08:47:34-07:00",
+    "valueQuantity": {
+      "value": 97.5,
+      "unit": "F",
+      "system": "http://unitsofmeasure.org",
+      "code": "F"
+    },
+    "meta": {
+      "lastUpdated": "2020-08-10T15:47:37.948+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "22b72039-3064-4f61-9e4f-0b2cb44a131a",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-09-30T07:11:33.949+00:00",
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/vitalsigns"
+      ]
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+            "code": "vital-signs",
+            "display": "Vital Signs"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "85354-9",
+          "display": "Blood pressure panel with all children optional"
+        }
+      ],
+      "text": "Blood pressure systolic & diastolic"
+    },
+    "subject": {
+      "reference": "Patient/fb727989-f61e-4fb8-a500-9c4e262ac7d5"
+    },
+    "effectiveDateTime": "2020-09-30",
+    "performer": [
+      {
+        "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+        "display": "IT Support"
+      }
+    ],
+    "component": [
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8480-6",
+              "display": "Systolic blood pressure"
+            }
+          ],
+          "text": "bpSystolic"
+        },
+        "valueString": "100"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Diastolic blood pressure"
+            }
+          ],
+          "text": "bpDiastolic"
+        },
+        "valueString": "90"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Body Temperature"
+            }
+          ],
+          "text": "temperature"
+        },
+        "valueString": "104"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body Weight"
+            }
+          ],
+          "text": "weight"
+        },
+        "valueString": "120"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightInch"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightFeet"
+        },
+        "valueString": "5.3"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Pulse"
+            }
+          ],
+          "text": "pulse"
+        },
+        "valueString": "123"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Respiration"
+            }
+          ],
+          "text": "respiration"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Temperature Location"
+            }
+          ],
+          "text": "temperatureLocation"
+        },
+        "valueString": "temple"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Oxygen Saturation"
+            }
+          ],
+          "text": "oxygenSaturation"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI"
+            }
+          ],
+          "text": "bmi"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI Status"
+            }
+          ],
+          "text": "bmiStatus"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "otherNotes"
+        },
+        "valueString": "<p>tst</p>"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "takenBy"
+        },
+        "valueString": "Nurse"
+      }
+    ]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "b1528e66-e2a4-45db-8999-2aa4327e84ea",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-01T00:55:03.643+00:00",
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/vitalsigns"
+      ]
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+            "code": "vital-signs",
+            "display": "Vital Signs"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "85354-9",
+          "display": "Blood pressure panel with all children optional"
+        }
+      ],
+      "text": "Blood pressure systolic & diastolic"
+    },
+    "subject": {
+      "reference": "Patient/fb727989-f61e-4fb8-a500-9c4e262ac7d5"
+    },
+    "effectiveDateTime": "2020-10-01",
+    "performer": [
+      {
+        "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+        "display": "IT Support"
+      }
+    ],
+    "component": [
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8480-6",
+              "display": "Systolic blood pressure"
+            }
+          ],
+          "text": "bpSystolic"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Diastolic blood pressure"
+            }
+          ],
+          "text": "bpDiastolic"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Body Temperature"
+            }
+          ],
+          "text": "temperature"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body Weight"
+            }
+          ],
+          "text": "weight"
+        },
+        "valueString": "100"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightInch"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightFeet"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Pulse"
+            }
+          ],
+          "text": "pulse"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Respiration"
+            }
+          ],
+          "text": "respiration"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Temperature Location"
+            }
+          ],
+          "text": "temperatureLocation"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Oxygen Saturation"
+            }
+          ],
+          "text": "oxygenSaturation"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI"
+            }
+          ],
+          "text": "bmi"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI Status"
+            }
+          ],
+          "text": "bmiStatus"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "otherNotes"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "takenBy"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "535ab04c-f64d-4d8e-9e5b-4044b2be70b2",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-02T14:03:28.111+00:00",
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/vitalsigns"
+      ]
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+            "code": "vital-signs",
+            "display": "Vital Signs"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "85354-9",
+          "display": "Blood pressure panel with all children optional"
+        }
+      ],
+      "text": "Blood pressure systolic & diastolic"
+    },
+    "subject": {
+      "reference": "Patient/fb727989-f61e-4fb8-a500-9c4e262ac7d5"
+    },
+    "effectiveDateTime": "2020-10-02",
+    "performer": [
+      {
+        "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+        "display": "IT Support"
+      }
+    ],
+    "component": [
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8480-6",
+              "display": "Systolic blood pressure"
+            }
+          ],
+          "text": "bpSystolic"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Diastolic blood pressure"
+            }
+          ],
+          "text": "bpDiastolic"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Body Temperature"
+            }
+          ],
+          "text": "temperature"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body Weight"
+            }
+          ],
+          "text": "weight"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightInch"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightFeet"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Pulse"
+            }
+          ],
+          "text": "pulse"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Respiration"
+            }
+          ],
+          "text": "respiration"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Temperature Location"
+            }
+          ],
+          "text": "temperatureLocation"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Oxygen Saturation"
+            }
+          ],
+          "text": "oxygenSaturation"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI"
+            }
+          ],
+          "text": "bmi"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI Status"
+            }
+          ],
+          "text": "bmiStatus"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Waist to Hip Ratio"
+            }
+          ],
+          "text": "waistToHipRatio"
+        },
+        "valueString": "0.9"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Inbody (Visceral Fat)"
+            }
+          ],
+          "text": "inbodyVisceralFat"
+        },
+        "valueString": "10"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Inbody (Body Fat Percent)"
+            }
+          ],
+          "text": "inbodyFatPercentage"
+        },
+        "valueString": "10"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "otherNotes"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "takenBy"
+        },
+        "valueString": "Nurse"
+      }
+    ]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "c0b2cf23-6bb4-4497-9294-26a45195aa1c",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-02T14:16:34.123+00:00",
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/vitalsigns"
+      ]
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+            "code": "vital-signs",
+            "display": "Vital Signs"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "85354-9",
+          "display": "Blood pressure panel with all children optional"
+        }
+      ],
+      "text": "Blood pressure systolic & diastolic"
+    },
+    "subject": {
+      "reference": "Patient/3b398e7f-22a0-4404-ad06-a6546153b8a9"
+    },
+    "effectiveDateTime": "2020-10-02",
+    "performer": [
+      {
+        "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+        "display": "IT Support"
+      }
+    ],
+    "component": [
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8480-6",
+              "display": "Systolic blood pressure"
+            }
+          ],
+          "text": "bpSystolic"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Diastolic blood pressure"
+            }
+          ],
+          "text": "bpDiastolic"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Body Temperature"
+            }
+          ],
+          "text": "temperature"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body Weight"
+            }
+          ],
+          "text": "weight"
+        },
+        "valueString": "130"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightInch"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightFeet"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Pulse"
+            }
+          ],
+          "text": "pulse"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Respiration"
+            }
+          ],
+          "text": "respiration"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Temperature Location"
+            }
+          ],
+          "text": "temperatureLocation"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Oxygen Saturation"
+            }
+          ],
+          "text": "oxygenSaturation"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI"
+            }
+          ],
+          "text": "bmi"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI Status"
+            }
+          ],
+          "text": "bmiStatus"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Waist to Hip Ratio"
+            }
+          ],
+          "text": "waistToHipRatio"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Inbody (Visceral Fat)"
+            }
+          ],
+          "text": "inbodyVisceralFat"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Inbody (Body Fat Percent)"
+            }
+          ],
+          "text": "inbodyFatPercentage"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "otherNotes"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "takenBy"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "9c3c5690-890b-4e6d-af3b-54cd0c705b6d",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-20T03:05:36.094+00:00",
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/vitalsigns"
+      ]
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+            "code": "vital-signs",
+            "display": "Vital Signs"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "85354-9",
+          "display": "Blood pressure panel with all children optional"
+        }
+      ],
+      "text": "Blood pressure systolic & diastolic"
+    },
+    "subject": {
+      "reference": "Patient/fb727989-f61e-4fb8-a500-9c4e262ac7d5"
+    },
+    "effectiveDateTime": "2020-10-20",
+    "performer": [
+      {
+        "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+        "display": "IT Support"
+      }
+    ],
+    "component": [
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8480-6",
+              "display": "Systolic blood pressure"
+            }
+          ],
+          "text": "bpSystolic"
+        },
+        "valueString": "20"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Diastolic blood pressure"
+            }
+          ],
+          "text": "bpDiastolic"
+        },
+        "valueString": "20"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Body Temperature"
+            }
+          ],
+          "text": "temperature"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body Weight"
+            }
+          ],
+          "text": "weight"
+        },
+        "valueString": "50"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightInch"
+        },
+        "valueString": "160"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightFeet"
+        },
+        "valueString": "6"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Pulse"
+            }
+          ],
+          "text": "pulse"
+        },
+        "valueString": "20"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Respiration"
+            }
+          ],
+          "text": "respiration"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Temperature Location"
+            }
+          ],
+          "text": "temperatureLocation"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Oxygen Saturation"
+            }
+          ],
+          "text": "oxygenSaturation"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI"
+            }
+          ],
+          "text": "bmi"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI Status"
+            }
+          ],
+          "text": "bmiStatus"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Waist to Hip Ratio"
+            }
+          ],
+          "text": "waistToHipRatio"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Inbody (Visceral Fat)"
+            }
+          ],
+          "text": "inbodyVisceralFat"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Inbody (Body Fat Percent)"
+            }
+          ],
+          "text": "inbodyFatPercentage"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "otherNotes"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "takenBy"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "1143f417-5ed7-467e-aa45-2189f19eb310",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2020-10-20T03:08:39.923+00:00",
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/vitalsigns"
+      ]
+    },
+    "text": {
+      "status": "generated"
+    },
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+            "code": "vital-signs",
+            "display": "Vital Signs"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "85354-9",
+          "display": "Blood pressure panel with all children optional"
+        }
+      ],
+      "text": "Blood pressure systolic & diastolic"
+    },
+    "subject": {
+      "reference": "Patient/fb727989-f61e-4fb8-a500-9c4e262ac7d5"
+    },
+    "effectiveDateTime": "2020-10-20",
+    "performer": [
+      {
+        "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+        "display": "IT Support"
+      }
+    ],
+    "component": [
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8480-6",
+              "display": "Systolic blood pressure"
+            }
+          ],
+          "text": "bpSystolic"
+        },
+        "valueString": "30"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Diastolic blood pressure"
+            }
+          ],
+          "text": "bpDiastolic"
+        },
+        "valueString": "30"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Body Temperature"
+            }
+          ],
+          "text": "temperature"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body Weight"
+            }
+          ],
+          "text": "weight"
+        },
+        "valueString": "30"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightInch"
+        },
+        "valueString": "30"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            }
+          ],
+          "text": "heightFeet"
+        },
+        "valueString": "30"
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Pulse"
+            }
+          ],
+          "text": "pulse"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Respiration"
+            }
+          ],
+          "text": "respiration"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Temperature Location"
+            }
+          ],
+          "text": "temperatureLocation"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Oxygen Saturation"
+            }
+          ],
+          "text": "oxygenSaturation"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI"
+            }
+          ],
+          "text": "bmi"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "BMI Status"
+            }
+          ],
+          "text": "bmiStatus"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Waist to Hip Ratio"
+            }
+          ],
+          "text": "waistToHipRatio"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Inbody (Visceral Fat)"
+            }
+          ],
+          "text": "inbodyVisceralFat"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Inbody (Body Fat Percent)"
+            }
+          ],
+          "text": "inbodyFatPercentage"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "otherNotes"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8889-8",
+              "display": "Other Status"
+            }
+          ],
+          "text": "takenBy"
+        }
+      }
+    ]
+  }
+]

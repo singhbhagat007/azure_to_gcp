@@ -1,0 +1,362 @@
+[
+  {
+    "resourceType": "Slot",
+    "id": "f04b20b3-4930-4ba2-b237-1715dce7da1c",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-05-02T22:46:28.685+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "appointmentType": {
+      "coding": [
+        {
+          "display": "Patient/d7f88c1d-439f-429a-9e55-dfbc33cca217"
+        }
+      ],
+      "text": "Jane test"
+    },
+    "schedule": {
+      "reference": "Schedule/1e89fe6b-5cfe-4af1-8115-2892101114cb",
+      "display": "AKOS Swavely (AKOS)"
+    },
+    "status": "busy",
+    "start": "2022-05-02T01:00:00-04:00",
+    "end": "2022-05-02T01:19:00-04:00",
+    "overbooked": true
+  },
+  {
+    "resourceType": "Slot",
+    "id": "5b5bef4a-974b-4da9-a056-237c93855035",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-05-24T21:39:28.837+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "serviceCategory": [
+      {
+        "coding": [
+          {
+            "display": "Face-to-face / Virtual Visit"
+          }
+        ]
+      }
+    ],
+    "appointmentType": {
+      "coding": [
+        {
+          "display": "Patient/7b3aae72-956e-458f-ab2a-db27c3c6cd3e"
+        }
+      ],
+      "text": "SARA A KUYKENDALL"
+    },
+    "schedule": {
+      "reference": "Schedule/a621b981-eb25-4f23-97a0-a7ba339eb8f8",
+      "display": "Travon Williams"
+    },
+    "status": "busy",
+    "start": "2022-05-25T11:20:00-07:00",
+    "end": "2022-05-25T11:39:00-07:00",
+    "overbooked": true,
+    "comment": "<p>Exchange device </p>"
+  },
+  {
+    "resourceType": "Slot",
+    "id": "48c6a4ae-05ab-429d-8bf9-803a4292b1c3",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-06-10T08:30:53.295+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "serviceCategory": [
+      {
+        "coding": [
+          {
+            "display": "Miscellaneous"
+          }
+        ]
+      }
+    ],
+    "appointmentType": {
+      "coding": [
+        {
+          "display": "Patient/3dc5e39a-18f7-485a-a57b-9b2a8002a504"
+        }
+      ],
+      "text": "FRANCES THAL"
+    },
+    "schedule": {
+      "reference": "Schedule/c6aa1282-1a4d-4d8e-9967-44471a0e64ff",
+      "display": "Bhaghat Singh"
+    },
+    "status": "busy",
+    "start": "2022-06-11T03:00:00+00:00",
+    "end": "2022-06-11T03:19:00+00:00",
+    "overbooked": true,
+    "comment": "<p>test</p>"
+  },
+  {
+    "resourceType": "Slot",
+    "id": "1c29a5fe-f8eb-457b-bb48-6de53dc9658d",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-06-10T14:57:33.5+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "serviceCategory": [
+      {
+        "coding": [
+          {
+            "display": "Miscellaneous"
+          }
+        ]
+      }
+    ],
+    "appointmentType": {
+      "coding": [
+        {
+          "display": "Patient/3dc5e39a-18f7-485a-a57b-9b2a8002a504"
+        }
+      ],
+      "text": "FRANCES THAL"
+    },
+    "schedule": {
+      "reference": "Schedule/c6aa1282-1a4d-4d8e-9967-44471a0e64ff",
+      "display": "Bhaghat Singh"
+    },
+    "status": "busy",
+    "start": "2022-06-11T03:40:00+00:00",
+    "end": "2022-06-11T03:59:00+00:00",
+    "overbooked": true,
+    "comment": "<p>This is test</p>"
+  },
+  {
+    "resourceType": "Slot",
+    "id": "f904bbaa-b6fa-4ae5-9cc9-809eeeacd426",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-06-15T20:44:46.043+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "serviceCategory": [
+      {
+        "coding": [
+          {
+            "display": "Miscellaneous"
+          }
+        ]
+      }
+    ],
+    "appointmentType": {
+      "coding": [
+        {
+          "display": "Patient/68ab3288-e886-4e58-bbd7-823b39f28747"
+        }
+      ],
+      "text": "DONALD E PAYNE"
+    },
+    "schedule": {
+      "reference": "Schedule/2c2b06c0-0589-47d9-906f-ec9b68d30b3a",
+      "display": "Brianna Cosme"
+    },
+    "status": "busy",
+    "start": "2022-06-20T08:40:00-07:00",
+    "end": "2022-06-20T08:59:00-07:00",
+    "overbooked": true,
+    "comment": "<p>Send glucose/BP report to nephrologist</p>"
+  },
+  {
+    "resourceType": "Slot",
+    "id": "ef7d90a8-810f-4bd8-8c46-c955bd84869a",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-06-15T20:50:52.057+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "serviceCategory": [
+      {
+        "coding": [
+          {
+            "display": "Miscellaneous"
+          }
+        ]
+      }
+    ],
+    "appointmentType": {
+      "coding": [
+        {
+          "display": "Patient/68ab3288-e886-4e58-bbd7-823b39f28747"
+        }
+      ],
+      "text": "DONALD E PAYNE"
+    },
+    "schedule": {
+      "reference": "Schedule/2c2b06c0-0589-47d9-906f-ec9b68d30b3a",
+      "display": "Brianna Cosme"
+    },
+    "status": "busy",
+    "start": "2022-06-20T09:20:00-07:00",
+    "end": "2022-06-20T09:39:00-07:00",
+    "overbooked": true,
+    "comment": "<p>Send Glucose reports to nephrologist</p>"
+  },
+  {
+    "resourceType": "Slot",
+    "id": "f6571760-79da-4329-a4b0-482a00d715dc",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-06-15T20:59:04.911+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "serviceCategory": [
+      {
+        "coding": [
+          {
+            "display": "Miscellaneous"
+          }
+        ]
+      }
+    ],
+    "appointmentType": {
+      "coding": [
+        {
+          "display": "Patient/4b5da9a0-bc12-4109-91b2-d45062ac034b"
+        }
+      ],
+      "text": "Alice McCarthy"
+    },
+    "schedule": {
+      "reference": "Schedule/2c2b06c0-0589-47d9-906f-ec9b68d30b3a",
+      "display": "Brianna Cosme"
+    },
+    "status": "busy",
+    "start": "2022-06-20T10:00:00-07:00",
+    "end": "2022-06-20T10:19:00-07:00",
+    "overbooked": true,
+    "comment": "<p>Test</p>"
+  },
+  {
+    "resourceType": "Slot",
+    "id": "991089cd-e97e-4478-9e2e-6268176b8b7e",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-06-23T18:21:53.188+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "serviceCategory": [
+      {
+        "coding": [
+          {
+            "display": "Miscellaneous"
+          }
+        ]
+      }
+    ],
+    "appointmentType": {
+      "coding": [
+        {
+          "display": "Patient/4001a835-414c-4d16-a455-e9db30ffafd4"
+        }
+      ],
+      "text": "JOAN M AIGNER"
+    },
+    "schedule": {
+      "reference": "Schedule/2c2b06c0-0589-47d9-906f-ec9b68d30b3a",
+      "display": "Brianna Cosme"
+    },
+    "status": "busy",
+    "start": "2022-07-01T09:40:00-07:00",
+    "end": "2022-07-01T09:59:00-07:00",
+    "overbooked": true,
+    "comment": "<p>Monthly CCM follow up</p>"
+  },
+  {
+    "resourceType": "Slot",
+    "id": "f5574ca0-391e-4a2d-8535-a8c0f0ac0576",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-06-23T22:34:18.678+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "serviceCategory": [
+      {
+        "coding": [
+          {
+            "display": "Face-to-face / Virtual Visit"
+          }
+        ]
+      }
+    ],
+    "appointmentType": {
+      "coding": [
+        {
+          "display": "Patient/7a4dcb37-5a05-4974-b86a-cd07f8ec5904"
+        }
+      ],
+      "text": "CLARISSE E RAPPE"
+    },
+    "schedule": {
+      "reference": "Schedule/6d7cad2d-8104-43f1-ad12-5cacc8d2cf01",
+      "display": "Janine Huggard"
+    },
+    "status": "busy",
+    "start": "2022-06-24T21:20:00-07:00",
+    "end": "2022-06-24T21:39:00-07:00",
+    "overbooked": true,
+    "comment": "<p>New Enrollment RPM</p>"
+  },
+  {
+    "resourceType": "Slot",
+    "id": "f9808ce6-d927-4eea-8a65-eecc4ff03c04",
+    "meta": {
+      "versionId": "1",
+      "lastUpdated": "2022-06-24T20:50:39.24+00:00"
+    },
+    "text": {
+      "status": "generated"
+    },
+    "serviceCategory": [
+      {
+        "coding": [
+          {
+            "display": "Face-to-face / Virtual Visit"
+          }
+        ]
+      }
+    ],
+    "appointmentType": {
+      "coding": [
+        {
+          "display": "Patient/47c5b80f-dbe2-4c0c-a44b-5b00f77447a4"
+        }
+      ],
+      "text": "DESMOND L HOOEY"
+    },
+    "schedule": {
+      "reference": "Schedule/6d7cad2d-8104-43f1-ad12-5cacc8d2cf01",
+      "display": "Janine Huggard"
+    },
+    "status": "busy",
+    "start": "2022-06-28T13:20:00-07:00",
+    "end": "2022-06-28T13:39:00-07:00",
+    "overbooked": true,
+    "comment": "<p>RPM Device</p>"
+  }
+]

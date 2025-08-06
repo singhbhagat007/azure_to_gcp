@@ -1,0 +1,297 @@
+[
+  {
+    "resourceType": "DocumentReference",
+    "id": "d1c73e70-bcc9-4882-ad81-29cdec9d27ef",
+    "status": "current",
+    "content": [
+      {
+        "attachment": {
+          "contentType": "application/pdf",
+          "url": "BrokerUploads/18/companyExternalPlans-PVpuUaClient Gram_vol 26_COVID-19_Antibody Testing_4.24.20.pdf",
+          "title": "Client Gram_vol 26_COVID-19_Antibody Testing_4.24.20.pdf"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-04-29T21:14:59.89+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "DocumentReference",
+    "id": "c1727abd-b02a-4a89-aabb-726c18805b97",
+    "status": "current",
+    "content": [
+      {
+        "attachment": {
+          "contentType": "application/pdf",
+          "url": "BrokerUploads/29/companyExternalPlans-5EdegHNo SBC.pdf",
+          "title": "No SBC.pdf"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-05-27T10:35:11.954+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "DocumentReference",
+    "id": "bf25ded2-e904-40a1-99fd-6f558dcbe8ef",
+    "status": "current",
+    "content": [
+      {
+        "attachment": {
+          "contentType": "application/pdf",
+          "url": "BrokerUploads/30/companyExternalPlans-Mm05qYNo SBC.pdf",
+          "title": "No SBC.pdf"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-06-17T00:56:55.647+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "DocumentReference",
+    "id": "80651edf-daac-4107-9c73-ea79c658f701",
+    "status": "current",
+    "content": [
+      {
+        "attachment": {
+          "contentType": "application/pdf",
+          "url": "BrokerUploads/31/companyExternalPlans-7zmRfPNo SBC.pdf",
+          "title": "No SBC.pdf"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-06-17T01:01:11.196+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "DocumentReference",
+    "id": "5285914f-00c2-4fbe-b222-ad14919b90e9",
+    "status": "current",
+    "content": [
+      {
+        "attachment": {
+          "contentType": "application/pdf",
+          "url": "BrokerUploads/34/companyExternalPlans-m5LsbyNo SBC.pdf",
+          "title": "No SBC.pdf"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-07-03T09:29:31.201+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "DocumentReference",
+    "id": "53bb1655-3f39-4615-b631-00c339174611",
+    "status": "current",
+    "category": [
+      {
+        "coding": [
+          {
+            "code": "assessment",
+            "display": "Assessment"
+          }
+        ],
+        "text": "Assessment"
+      }
+    ],
+    "subject": {
+      "reference": "Patient/7c6020bd-1744-4024-9bd8-dcaef09ce112"
+    },
+    "author": [
+      {
+        "reference": "Patient/7c6020bd-1744-4024-9bd8-dcaef09ce112"
+      },
+      {
+        "reference": "#kvr7MFWCJQjDs5v4k7XswJIw2lG1HTkuPWJkAqkaOEW1vc5Q6gqZQRj3x2tMgYz8"
+      }
+    ],
+    "description": "Health Risk Assessment - Sep 16, 2020",
+    "content": [
+      {
+        "attachment": {
+          "contentType": "application/pdf",
+          "url": "patients/7c6020bd-1744-4024-9bd8-dcaef09ce112/20200916062845-Health_Risk_Assessment_September162020062827.pdf",
+          "title": "Health_Risk_Assessment_September162020062827.pdf"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-16T06:28:45.932+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "DocumentReference",
+    "id": "fb6b9603-8e74-4db7-a791-dd99ef49debc",
+    "status": "current",
+    "category": [
+      {
+        "coding": [
+          {
+            "code": "assessment",
+            "display": "Assessment"
+          }
+        ],
+        "text": "Assessment"
+      }
+    ],
+    "subject": {
+      "reference": "Patient/20cc8bbb-e59d-4fc0-afb3-a3e01e6087fe"
+    },
+    "author": [
+      {
+        "reference": "Patient/20cc8bbb-e59d-4fc0-afb3-a3e01e6087fe"
+      },
+      {
+        "reference": "#s05Cx8uA76zBKblNZSzH6j09Jeb3rhX0BUIjHWOwzqfzMFHUTaMMQ7TNOnIIUhBP"
+      }
+    ],
+    "description": "Health Risk Assessment - Sep 16, 2020",
+    "content": [
+      {
+        "attachment": {
+          "contentType": "application/pdf",
+          "url": "patients/20cc8bbb-e59d-4fc0-afb3-a3e01e6087fe/20200916151939-Health_Risk_Assessment_September162020151928.pdf",
+          "title": "Health_Risk_Assessment_September162020151928.pdf"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-16T15:19:40.793+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "DocumentReference",
+    "id": "116bfab5-a4d4-4f6e-a196-22c5d4a42000",
+    "status": "current",
+    "category": [
+      {
+        "coding": [
+          {
+            "code": "assessment",
+            "display": "Assessment"
+          }
+        ],
+        "text": "Assessment"
+      }
+    ],
+    "subject": {
+      "reference": "Patient/1e34d122-4843-40df-a573-e303049314ca"
+    },
+    "author": [
+      {
+        "reference": "Patient/1e34d122-4843-40df-a573-e303049314ca"
+      },
+      {
+        "reference": "#aSyS15fCwwW8KclachsrL6cHxU2PPMflnTZPosDGkQ6a5bazoCuxdPt5CpK9SWHm"
+      }
+    ],
+    "description": "Health Risk Assessment - Sep 17, 2020",
+    "content": [
+      {
+        "attachment": {
+          "contentType": "application/pdf",
+          "url": "patients/1e34d122-4843-40df-a573-e303049314ca/20200917023601-Health_Risk_Assessment_September172020023551.pdf",
+          "title": "Health_Risk_Assessment_September172020023551.pdf"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-17T02:36:02.347+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "DocumentReference",
+    "id": "c9469fed-5e90-4445-8aa5-962633ea5e72",
+    "status": "current",
+    "category": [
+      {
+        "coding": [
+          {
+            "code": "assessment",
+            "display": "Assessment"
+          }
+        ],
+        "text": "Assessment"
+      }
+    ],
+    "subject": {
+      "reference": "Patient/0769eb0e-3829-4bf7-bf59-c01c3f070ea5"
+    },
+    "author": [
+      {
+        "reference": "Patient/0769eb0e-3829-4bf7-bf59-c01c3f070ea5"
+      },
+      {
+        "reference": "#b3FEthFlnkpdmahE5c0O5F71F0ZwcwaNvFkPyRGc6tLXrSU6zBUm6bkRmryAUH0b"
+      }
+    ],
+    "description": "Health Risk Assessment - Sep 17, 2020",
+    "content": [
+      {
+        "attachment": {
+          "contentType": "application/pdf",
+          "url": "patients/0769eb0e-3829-4bf7-bf59-c01c3f070ea5/20200917044545-Health_Risk_Assessment_September172020044534.pdf",
+          "title": "Health_Risk_Assessment_September172020044534.pdf"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-17T04:45:46.19+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "DocumentReference",
+    "id": "4cf8d9a5-9bb8-4cad-85cf-81ac7b5fb8fc",
+    "status": "current",
+    "category": [
+      {
+        "coding": [
+          {
+            "code": "assessment",
+            "display": "Assessment"
+          }
+        ],
+        "text": "Assessment"
+      }
+    ],
+    "subject": {
+      "reference": "Patient/1bb92c5e-7801-4a5e-9b7c-483bf5899357"
+    },
+    "author": [
+      {
+        "reference": "Patient/1bb92c5e-7801-4a5e-9b7c-483bf5899357"
+      },
+      {
+        "reference": "#uITG6a5gKYwAqHbYxJSDIFK5Ajof5CVYnir78ZlTO3mlwTlm8YAdN7LLH3VfSntm"
+      }
+    ],
+    "description": "Health Risk Assessment - Sep 17, 2020",
+    "content": [
+      {
+        "attachment": {
+          "contentType": "application/pdf",
+          "url": "patients/1bb92c5e-7801-4a5e-9b7c-483bf5899357/20200917045521-Health_Risk_Assessment_September172020045507.pdf",
+          "title": "Health_Risk_Assessment_September172020045507.pdf"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-17T04:55:21.871+00:00",
+      "versionId": "1"
+    }
+  }
+]

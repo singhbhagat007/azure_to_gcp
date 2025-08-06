@@ -1,0 +1,492 @@
+[
+  {
+    "resourceType": "Condition",
+    "id": "28e3f774-3d42-42ef-b18a-40c71a15ec6b",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        }
+      ]
+    },
+    "severity": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Mild to moderate"
+        }
+      ]
+    },
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "M25.511 | Pain in right shoulder"
+        }
+      ],
+      "text": "M25.511 | Pain in right shoulder"
+    },
+    "subject": {
+      "reference": "Patient/d56734f1-a282-41df-bc8b-eab37c1dc512"
+    },
+    "onsetDateTime": "2020-08-07",
+    "recordedDate": "2020-08-07",
+    "recorder": {
+      "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+      "display": "Maria Carrillo"
+    },
+    "note": [
+      {
+        "text": "<p>.</p>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T16:31:12.336+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Condition",
+    "id": "6f14f72d-42b1-4a84-994e-0d01a8836964",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        }
+      ]
+    },
+    "severity": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Unassigned"
+        }
+      ]
+    },
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "Q85.00 | Neurofibromatosis, unspecified"
+        }
+      ],
+      "text": "Q85.00 | Neurofibromatosis, unspecified"
+    },
+    "subject": {
+      "reference": "Patient/d56734f1-a282-41df-bc8b-eab37c1dc512"
+    },
+    "onsetDateTime": "2020-08-07",
+    "recordedDate": "2020-09-21",
+    "recorder": {
+      "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+      "display": "Maria Carrillo"
+    },
+    "note": [
+      {
+        "text": "<p>.</p>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T17:17:11.671+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Condition",
+    "id": "64ac3edf-9989-4c0f-a3de-5633b124aef3",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        }
+      ]
+    },
+    "severity": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Unassigned"
+        }
+      ]
+    },
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "E78.2 | Mixed hyperlipidemia"
+        }
+      ],
+      "text": "E78.2 | Mixed hyperlipidemia"
+    },
+    "subject": {
+      "reference": "Patient/d56734f1-a282-41df-bc8b-eab37c1dc512"
+    },
+    "onsetDateTime": "2016-01-06",
+    "recordedDate": "2020-09-21",
+    "recorder": {
+      "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+      "display": "Maria Carrillo"
+    },
+    "note": [
+      {
+        "text": "<p>Stable</p>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T17:21:26.592+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Condition",
+    "id": "74f60bb0-86bb-47d5-999e-65917907e7dd",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        }
+      ]
+    },
+    "severity": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Unassigned"
+        }
+      ]
+    },
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "K21.9 | Gastro-esophageal reflux disease without esophagitis"
+        }
+      ],
+      "text": "K21.9 | Gastro-esophageal reflux disease without esophagitis"
+    },
+    "subject": {
+      "reference": "Patient/7be601c5-9b26-4b0f-b0fb-035723f335d5"
+    },
+    "onsetDateTime": "2020-07-29",
+    "recordedDate": "2020-09-21",
+    "recorder": {
+      "reference": "Practitioner/8daf2dd2-88b6-4d0c-afbb-f167d97f6141",
+      "display": "Kami Stein"
+    },
+    "note": [
+      {
+        "text": "<p>Gastro-esophageal Reflux Disease Without Esophagitis</p>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T17:28:32.155+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Condition",
+    "id": "a5d8af38-753d-4c8d-a4c7-5fcc79e0f6bf",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        }
+      ]
+    },
+    "severity": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Unassigned"
+        }
+      ]
+    },
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "K21.9 | Gastro-esophageal reflux disease without esophagitis"
+        }
+      ],
+      "text": "K21.9 | Gastro-esophageal reflux disease without esophagitis"
+    },
+    "subject": {
+      "reference": "Patient/783fac59-b765-49c4-bf16-86b89bf2b4a9"
+    },
+    "onsetDateTime": "2020-08-15",
+    "recordedDate": "2020-09-21",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "note": [
+      {
+        "text": "<p>Stable</p>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T17:44:13.422+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Condition",
+    "id": "4bf893d0-a49e-4de4-acc2-22b1b591b900",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        }
+      ]
+    },
+    "severity": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Unassigned"
+        }
+      ]
+    },
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "M81.0 | Age-related osteoporosis without current pathological fracture"
+        }
+      ],
+      "text": "M81.0 | Age-related osteoporosis without current pathological fracture"
+    },
+    "subject": {
+      "reference": "Patient/783fac59-b765-49c4-bf16-86b89bf2b4a9"
+    },
+    "onsetDateTime": "2018-04-09",
+    "recordedDate": "2020-09-21",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "note": [
+      {
+        "text": "<p>Stable</p>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T17:47:35.888+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Condition",
+    "id": "ac171b7c-3507-4fde-a06c-9decaf278a15",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        }
+      ]
+    },
+    "severity": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Unassigned"
+        }
+      ]
+    },
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "I70.0 | Atherosclerosis of aorta"
+        }
+      ],
+      "text": "I70.0 | Atherosclerosis of aorta"
+    },
+    "subject": {
+      "reference": "Patient/783fac59-b765-49c4-bf16-86b89bf2b4a9"
+    },
+    "onsetDateTime": "2018-04-06",
+    "recordedDate": "2020-09-21",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "note": [
+      {
+        "text": "<p>Unchanged</p>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T17:51:34.527+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Condition",
+    "id": "e22576b4-51fc-44cc-b3b3-ab725f973800",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        }
+      ]
+    },
+    "severity": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Unassigned"
+        }
+      ]
+    },
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "I70.203 | Unspecified atherosclerosis of native arteries of extremities, bilateral legs"
+        }
+      ],
+      "text": "I70.203 | Unspecified atherosclerosis of native arteries of extremities, bilateral legs"
+    },
+    "subject": {
+      "reference": "Patient/783fac59-b765-49c4-bf16-86b89bf2b4a9"
+    },
+    "onsetDateTime": "2018-04-06",
+    "recordedDate": "2020-09-21",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "note": [
+      {
+        "text": "<p>Unchanged</p>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T17:53:07.54+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Condition",
+    "id": "e5d16733-e0e0-49da-bc17-0a62214bb53c",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        }
+      ]
+    },
+    "severity": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Unassigned"
+        }
+      ]
+    },
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "R79.82 | Elevated C-reactive protein (CRP)"
+        }
+      ],
+      "text": "R79.82 | Elevated C-reactive protein (CRP)"
+    },
+    "subject": {
+      "reference": "Patient/783fac59-b765-49c4-bf16-86b89bf2b4a9"
+    },
+    "onsetDateTime": "2014-02-10",
+    "recordedDate": "2020-09-21",
+    "recorder": {
+      "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+      "display": "Lydia Lydia, VPC MA"
+    },
+    "note": [
+      {
+        "text": "<p>Unchanged</p>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T17:55:44.662+00:00",
+      "versionId": "1"
+    }
+  },
+  {
+    "resourceType": "Condition",
+    "id": "28eab5f6-b5d0-41c4-acc4-dd3974f7f6c0",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        }
+      ]
+    },
+    "severity": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Unassigned"
+        }
+      ]
+    },
+    "code": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "M25.549 | Pain in joints of unspecified hand"
+        }
+      ],
+      "text": "M25.549 | Pain in joints of unspecified hand"
+    },
+    "subject": {
+      "reference": "Patient/d56734f1-a282-41df-bc8b-eab37c1dc512"
+    },
+    "onsetDateTime": "2017-01-31",
+    "recordedDate": "2020-09-21",
+    "recorder": {
+      "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+      "display": "Maria Carrillo"
+    },
+    "note": [
+      {
+        "text": "<p>.</p>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "2020-09-21T18:22:26.418+00:00",
+      "versionId": "1"
+    }
+  }
+]

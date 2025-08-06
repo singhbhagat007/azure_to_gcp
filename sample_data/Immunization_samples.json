@@ -1,0 +1,612 @@
+[
+  {
+    "resourceType": "Immunization",
+    "id": "f7b72f76-eb45-4a05-bf40-7b8d4aad06b4",
+    "meta": {
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/Immunization"
+      ],
+      "lastUpdated": "2020-09-22T16:52:04.017+00:00",
+      "versionId": "1"
+    },
+    "identifier": [
+      {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:187e0c12-8dd2-67e2-99b2-bf273c878281"
+      }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+      "text": "Influenza"
+    },
+    "patient": {
+      "reference": "Patient/f3c0678e-b665-491d-8db7-033f40802b1b"
+    },
+    "occurrenceDateTime": "2020-09-16",
+    "site": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActSite"
+        }
+      ]
+    },
+    "route": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",
+          "display": "Injection, intramuscular"
+        }
+      ]
+    },
+    "doseQuantity": {
+      "value": 0,
+      "system": "http://unitsofmeasure.org"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0443",
+              "code": "CLP"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "display": "Lydia Lydia, VPC MA"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Immunization",
+    "id": "b3f4ef11-2807-4d5c-ae8d-0adc7cab4244",
+    "meta": {
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/Immunization"
+      ],
+      "lastUpdated": "2020-09-22T16:57:10.75+00:00",
+      "versionId": "1"
+    },
+    "identifier": [
+      {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:187e0c12-8dd2-67e2-99b2-bf273c878281"
+      }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+      "text": "Tetanus"
+    },
+    "patient": {
+      "reference": "Patient/0f84155a-95af-401f-b852-c43410f821a8"
+    },
+    "occurrenceDateTime": "2016-03-01",
+    "site": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActSite"
+        }
+      ]
+    },
+    "route": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",
+          "display": "Injection, intramuscular"
+        }
+      ]
+    },
+    "doseQuantity": {
+      "value": 0,
+      "system": "http://unitsofmeasure.org"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0443",
+              "code": "CLP"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "display": "Lydia Lydia, VPC MA"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Immunization",
+    "id": "1aaec6ff-520f-448e-aa6e-d88649eeb399",
+    "meta": {
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/Immunization"
+      ],
+      "lastUpdated": "2020-09-22T17:37:31.415+00:00",
+      "versionId": "1"
+    },
+    "identifier": [
+      {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:187e0c12-8dd2-67e2-99b2-bf273c878281"
+      }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+      "text": "Influenza"
+    },
+    "patient": {
+      "reference": "Patient/0769eb0e-3829-4bf7-bf59-c01c3f070ea5"
+    },
+    "occurrenceDateTime": "2020-09-17",
+    "site": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActSite"
+        }
+      ]
+    },
+    "route": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",
+          "display": "Injection, intramuscular"
+        }
+      ]
+    },
+    "doseQuantity": {
+      "value": 0,
+      "system": "http://unitsofmeasure.org"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0443",
+              "code": "CLP"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "display": "Lydia Lydia, VPC MA"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Immunization",
+    "id": "8640d14c-499c-40ee-a609-8682b59a07d5",
+    "meta": {
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/Immunization"
+      ],
+      "lastUpdated": "2020-09-22T17:38:07.793+00:00",
+      "versionId": "2"
+    },
+    "identifier": [
+      {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:187e0c12-8dd2-67e2-99b2-bf273c878281"
+      }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+      "text": "Pneumovax"
+    },
+    "patient": {
+      "reference": "Patient/0769eb0e-3829-4bf7-bf59-c01c3f070ea5"
+    },
+    "occurrenceDateTime": "2015-11-02",
+    "site": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActSite"
+        }
+      ]
+    },
+    "route": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",
+          "display": "Injection, intramuscular"
+        }
+      ]
+    },
+    "doseQuantity": {
+      "value": 0,
+      "system": "http://unitsofmeasure.org"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0443",
+              "code": "CLP"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "display": "Lydia Lydia, VPC MA"
+        }
+      }
+    ],
+    "note": [
+      {
+        "text": "<p>#1,2</p>"
+      }
+    ]
+  },
+  {
+    "resourceType": "Immunization",
+    "id": "d1746137-f3de-445f-8217-3eaa2f1d8073",
+    "meta": {
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/Immunization"
+      ],
+      "lastUpdated": "2020-09-22T18:07:27.779+00:00",
+      "versionId": "1"
+    },
+    "identifier": [
+      {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:187e0c12-8dd2-67e2-99b2-bf273c878281"
+      }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+      "text": "Tetanus"
+    },
+    "patient": {
+      "reference": "Patient/aac69fae-8ff6-40c8-9dee-29351e4b13ea"
+    },
+    "occurrenceDateTime": "2012-08-13",
+    "site": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActSite"
+        }
+      ]
+    },
+    "route": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",
+          "display": "Injection, intramuscular"
+        }
+      ]
+    },
+    "doseQuantity": {
+      "value": 0,
+      "system": "http://unitsofmeasure.org"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0443",
+              "code": "CLP"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "display": "Lydia Lydia, VPC MA"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Immunization",
+    "id": "5a5f56f8-afa8-4c47-b99d-23c09c7d0d8c",
+    "meta": {
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/Immunization"
+      ],
+      "lastUpdated": "2020-09-22T19:10:31.93+00:00",
+      "versionId": "1"
+    },
+    "identifier": [
+      {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:187e0c12-8dd2-67e2-99b2-bf273c878281"
+      }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+      "text": "Influenza"
+    },
+    "patient": {
+      "reference": "Patient/00eea33b-e194-4362-a43c-5638b9146a4e"
+    },
+    "occurrenceDateTime": "2018-10-17",
+    "site": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActSite"
+        }
+      ]
+    },
+    "route": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",
+          "display": "Injection, intramuscular"
+        }
+      ]
+    },
+    "doseQuantity": {
+      "value": 0,
+      "system": "http://unitsofmeasure.org"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0443",
+              "code": "CLP"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "display": "Lydia Lydia, VPC MA"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Immunization",
+    "id": "31265809-c636-4f67-98f8-c4f80874ed15",
+    "meta": {
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/Immunization"
+      ],
+      "lastUpdated": "2020-09-22T21:43:05.898+00:00",
+      "versionId": "1"
+    },
+    "identifier": [
+      {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:187e0c12-8dd2-67e2-99b2-bf273c878281"
+      }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+      "text": "IPV"
+    },
+    "patient": {
+      "reference": "Patient/e60dc246-b0d1-409a-a151-4dc3590fedf2"
+    },
+    "occurrenceDateTime": "2019-05-21",
+    "site": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActSite"
+        }
+      ]
+    },
+    "route": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",
+          "display": "Injection, intramuscular"
+        }
+      ]
+    },
+    "doseQuantity": {
+      "value": 0,
+      "system": "http://unitsofmeasure.org"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0443",
+              "code": "CLP"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+          "display": "Maria Carrillo"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Immunization",
+    "id": "b67ea20f-086c-4b8b-ae0f-ead1dcb8195c",
+    "meta": {
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/Immunization"
+      ],
+      "lastUpdated": "2020-09-22T21:45:04.426+00:00",
+      "versionId": "1"
+    },
+    "identifier": [
+      {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:187e0c12-8dd2-67e2-99b2-bf273c878281"
+      }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+      "text": "Pneumovax"
+    },
+    "patient": {
+      "reference": "Patient/e60dc246-b0d1-409a-a151-4dc3590fedf2"
+    },
+    "occurrenceDateTime": "2011-10-14",
+    "site": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActSite"
+        }
+      ]
+    },
+    "route": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",
+          "display": "Injection, intramuscular"
+        }
+      ]
+    },
+    "doseQuantity": {
+      "value": 0,
+      "system": "http://unitsofmeasure.org"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0443",
+              "code": "CLP"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+          "display": "Maria Carrillo"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Immunization",
+    "id": "3c0ced4f-91d1-4b17-b2fd-16a8bc6f0763",
+    "meta": {
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/Immunization"
+      ],
+      "lastUpdated": "2020-09-22T21:49:31.222+00:00",
+      "versionId": "1"
+    },
+    "identifier": [
+      {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:187e0c12-8dd2-67e2-99b2-bf273c878281"
+      }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+      "text": "Td (adult)"
+    },
+    "patient": {
+      "reference": "Patient/e60dc246-b0d1-409a-a151-4dc3590fedf2"
+    },
+    "occurrenceDateTime": "2005-10-20",
+    "site": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActSite"
+        }
+      ]
+    },
+    "route": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",
+          "display": "Injection, intramuscular"
+        }
+      ]
+    },
+    "doseQuantity": {
+      "value": 0,
+      "system": "http://unitsofmeasure.org"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0443",
+              "code": "CLP"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/7b1586d9-fa5d-418f-a053-9bb0b7e8edd0",
+          "display": "Maria Carrillo"
+        }
+      }
+    ]
+  },
+  {
+    "resourceType": "Immunization",
+    "id": "0c76da9b-2e9d-474f-8521-6634af62cff4",
+    "meta": {
+      "profile": [
+        "http://hl7.org/fhir/StructureDefinition/Immunization"
+      ],
+      "lastUpdated": "2020-09-22T22:02:13.624+00:00",
+      "versionId": "1"
+    },
+    "identifier": [
+      {
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:187e0c12-8dd2-67e2-99b2-bf273c878281"
+      }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+      "text": "Pneumovax"
+    },
+    "patient": {
+      "reference": "Patient/2cd4b5f0-e477-48fd-a8f4-74c39fd31840"
+    },
+    "occurrenceDateTime": "2014-08-25",
+    "site": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActSite"
+        }
+      ]
+    },
+    "route": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration",
+          "display": "Injection, intramuscular"
+        }
+      ]
+    },
+    "doseQuantity": {
+      "value": 0,
+      "system": "http://unitsofmeasure.org"
+    },
+    "performer": [
+      {
+        "function": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0443",
+              "code": "CLP"
+            }
+          ]
+        },
+        "actor": {
+          "reference": "Practitioner/735306c1-4431-403e-9411-e5150c689520",
+          "display": "Lydia Lydia, VPC MA"
+        }
+      }
+    ],
+    "note": [
+      {
+        "text": "<p>#1</p>"
+      }
+    ]
+  }
+]
