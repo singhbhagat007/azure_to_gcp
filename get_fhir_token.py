@@ -12,8 +12,8 @@ def get_fhir_bearer_token(use_production=False):
     
     # Your Azure AD credentials
     client_id = "29f2ea03-2629-43b6-902c-0848615fda14"
-    client_secret = "6WG8Q~cKpWk2lns02Yn_B_ysyzVyE~uj43loKdmW"
     tenant_id = "10265c15-f5be-409f-915c-0304f218d37e"
+    client_secret = ""
     
     # Token endpoint and scope
     token_url = f"https://login.microsoftonline.com/{tenant_id}/oauth2/v2.0/token"
